@@ -125,8 +125,9 @@
 
     groups.forEach(function (g) {
       var cat = g.category;
+      // 按课程序号数字升序（不能用字符串比较：'1000' 会排在 '999' 前面）
       var ready = g.readyLessons.slice().sort(function (a, b) {
-        return (a.num || '').localeCompare(b.num || '0');
+        return (parseInt(a.num, 10) || 0) - (parseInt(b.num, 10) || 0);
       });
       if (!ready.length) return; // 只展示有已上线课程的门类
 
