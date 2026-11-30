@@ -257,6 +257,7 @@ const targets = [
   ['1005', 'lessons/1005-li-chun-ou-cheng/index.html'],
   ['1006', 'lessons/1006-qing-ming/index.html'],
   ['1007', 'lessons/1007-han-shi/index.html'],
+  ['1008', 'lessons/1008-jiang-nan-chun/index.html'],
 ];
 
 (async () => {
