@@ -243,5 +243,13 @@ window.GUOXUE_CATEGORIES = [
         description: '《千家诗》名句精讲 · 一句记一人',
         status: 'ready',
         order: 29
+    },
+    {
+        key: 'siji',
+        label: '四季诗课堂',
+        num: '30',
+        description: '春夏秋冬 · 一季一组 · 读诗认时节',
+        status: 'ready',
+        order: 30
     }
 ];
