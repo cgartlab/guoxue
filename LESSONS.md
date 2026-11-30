@@ -84,3 +84,11 @@
 
 ### 讲义页行数是版面硬约束
 - 失误：新增课的 p3–p6 按「3 段、每段 3–4 条」写成长句，scrollHeight 759–788，页底最后一行被裁 → 规则：每页三段、段内 3/3/2 条（合计 17 行）时 scrollHeight 恰好 730，与既有课件一致；730 减去 clientHeight 678 的 52px 是底部 padding，不算裁切，超过 730 才是真裁
+
+### tests 里全局 sed 换课号会误伤视口尺寸
+- 失误：`sed -i 's/812/813/g' tests/homepage.spec.js` 把 `Mobile (375x812)`、`viewport: { width: 375, height: 812 }` 一并改成了 813（commit 91cbfd7 已修正）
+- 规则：换课号后必须 `grep -n 'x81\|height: 81\|width: 81' tests/homepage.spec.js` 复查三处视口常量（1470x910 / 780x1024 / 375x812）；或改用只匹配计数的精确替换
+
+### 新开门类时 tests 门类数硬编码分散
+- 失误：876 课新开「神童诗课堂」时只改了 875→876 与 chip 数组，漏改 Desktop sidebar 断言、Mobile groups 断言、iconTexts、subNavs、filter links 等 11 处 `28`，回归挂 2 项
+- 规则：新开门类后 `grep -n "28" tests/homepage.spec.js` 逐处核对（注意跳过公冶长 chip=28、序号 28、chip 数组里的 28），再跑 `npx playwright test --workers=1` 确认全绿

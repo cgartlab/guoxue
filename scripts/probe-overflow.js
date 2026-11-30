@@ -242,6 +242,16 @@ const targets = [
   ['824', 'lessons/824-kua-feng-cheng-long/index.html'],
   ['825', 'lessons/825-zai-zhi-ti-shan/index.html'],
   ['826', 'lessons/826-lu-yang-hong-xing/index.html'],
+  ['869', 'lessons/869-jiu-ren-yi-ming/index.html'],
+  ['870', 'lessons/870-ting-qian-sheng-rui-cao/index.html'],
+  ['871', 'lessons/871-ren-xin-si-tie/index.html'],
+  ['872', 'lessons/872-shui-zhi-qing/index.html'],
+  ['873', 'lessons/873-zai-jia-you-fu/index.html'],
+  ['874', 'lessons/874-shi-fei-zhong-ri-you/index.html'],
+  ['875', 'lessons/875-zhu-li-mao-she/index.html'],
+  ['1000', 'lessons/1000-chun-xiao/index.html'],
+  ['1001', 'lessons/1001-cheng-dong-zao-chun/index.html'],
+  ['1002', 'lessons/1002-chun-ye/index.html'],
 ];
 
 (async () => {
