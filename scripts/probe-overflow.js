@@ -253,6 +253,7 @@ const targets = [
   ['1001', 'lessons/1001-cheng-dong-zao-chun/index.html'],
   ['1002', 'lessons/1002-chun-ye/index.html'],
   ['1003', 'lessons/1003-chu-chun-xiao-yu/index.html'],
+  ['1004', 'lessons/1004-yuan-ri/index.html'],
 ];
 
 (async () => {
