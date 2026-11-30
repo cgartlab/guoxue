@@ -235,5 +235,13 @@ window.GUOXUE_CATEGORIES = [
         description: '《增广贤文》逐句精讲 · 读了《增广》会说话',
         status: 'ready',
         order: 28
+    },
+    {
+        key: 'qianjiashi',
+        label: '千家诗课堂',
+        num: '29',
+        description: '《千家诗》名句精讲 · 一句记一人',
+        status: 'ready',
+        order: 29
     }
 ];
