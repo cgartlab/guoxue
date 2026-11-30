@@ -13822,5 +13822,19 @@ window.GUOXUE_LESSONS = [
         subject: 'zengguangxianwen',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '987-zeng-guang-quan-shu-zong-jie',
+        num: '987',
+        title: '增广贤文 · 全书总结',
+        subtitle: '《增广贤文》全书总结 · 五层串讲 · 先做人后做事',
+        path: 'lessons/987-zeng-guang-quan-shu-zong-jie/index.html',
+        grade: '小学低中年级',
+        description: '《增广贤文》全书总结课（正文第一百五十二课）：这一课不学新句子，把整部书串一遍——一层读书立身，千经万典、孝义为先；二层一家和气，父子和而家不退；三层说话待人，利刀割体痕易合、恶语伤人恨不消；四层过日子，富从升合起、良田万顷日食一升；五层守心，人间私语天闻若雷、各宜守己。全书五层并作一句：先做人，后做事。要讲清的是：书里有些旧社会的说法，如「衙门八字开」「无衣懒出门」，那是当时的情形，今天要反过来讲，不能照着做。落点：做个让人放心的人。本门类第一百五十三课，《增广贤文》正文部分全部讲完。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'zengguangxianwen',
+        tier: 'core',
+        featured: false
     }
 ];
