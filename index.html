@@ -16,6 +16,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="assets/css/ds-design-system.css?v=yaoyue564">
+  <style>
+    .series-cover__actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+    .series-cover__cta--ghost{background:transparent;color:var(--ds-accent);border:1.5px solid var(--ds-accent);}
+    .series-cover__cta--ghost:hover{background:var(--ds-accent);color:#fff;}
+    @media (max-width:480px){.series-cover__actions{flex-direction:column;align-items:center;}}
+  </style>
 </head>
 <body class="scroll-mode">
 
@@ -53,7 +59,10 @@
           <h1 class="series-cover__title">国学课堂 · 系列课程总览</h1>
           <p class="series-cover__desc">《论语》学而 · 为政 · 八佾 · 里仁 · 公冶长 · 雍也 · 述而 · 泰伯 · 子罕 · 乡党 · 先进 · 颜渊 · 子路 · 宪问 · 卫灵公 · 季氏 · 阳货 · 微子 · 子张 · 尧曰篇目精讲 · 兼蒙学启蒙 · 三字经课堂 · 弟子规课堂 · 笠翁对韵课堂 · 增广贤文课堂 · 共 987 课</p>
           <div class="series-cover__stats" id="series-cover-stats"></div>
-          <a class="series-cover__cta" href="#lesson-cards">浏览课程 ↓</a>
+          <div class="series-cover__actions">
+            <a class="series-cover__cta" href="#lesson-cards">浏览课程 ↓</a>
+            <a class="series-cover__cta series-cover__cta--ghost" href="zengguangxianwen.html">《增广贤文》152 课总目录 →</a>
+          </div>
         </div>
       </section>
 

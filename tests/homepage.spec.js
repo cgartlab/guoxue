@@ -324,6 +324,19 @@ test.describe('Regression', () => {
     await expect(title).toContainText('关于本站');
   });
 
+  test('zengguangxianwen.html 目录页可用', async ({ page }) => {
+    await page.goto(`http://localhost:${PORT}/zengguangxianwen.html`, { waitUntil: 'domcontentloaded' });
+
+    await expect(page.locator('.zgw-layer')).toHaveCount(7);
+    await expect(page.locator('.zgw-card')).toHaveCount(153);
+    await expect(page.locator('.zgw-hero__title')).toContainText('五层复习目录');
+
+    // 点第一张卡能进课件
+    await page.locator('.zgw-card').first().click();
+    await page.waitForLoadState('domcontentloaded');
+    await expect(page.locator('.slide-viewport')).toBeVisible();
+  });
+
   test('lesson page still works', async ({ page }) => {
     await page.goto(`http://localhost:${PORT}/lessons/01-lunyu/index.html`, { waitUntil: 'domcontentloaded' });
 
