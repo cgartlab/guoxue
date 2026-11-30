@@ -260,6 +260,7 @@ const targets = [
   ['1008', 'lessons/1008-jiang-nan-chun/index.html'],
   ['1009', 'lessons/1009-jue-ju-zhi-nan/index.html'],
   ['1010', 'lessons/1010-you-yuan-bu-zhi/index.html'],
+  ['1011', 'lessons/1011-qing-quan-an-tao-hua/index.html'],
 ];
 
 (async () => {
