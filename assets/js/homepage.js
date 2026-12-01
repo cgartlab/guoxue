@@ -105,6 +105,10 @@
     var comingCount = LESSONS.filter(function (l) { return l.status === 'coming'; }).length;
     var catCount    = CATEGORIES.length;
 
+    // 简介文案末尾的「共 N 课」跟着清单走，避免手写数字与统计栏不一致
+    var totalEl = document.getElementById('series-cover-total');
+    if (totalEl) totalEl.textContent = '共 ' + readyCount + ' 课';
+
     var html = '<div class="series-cover__stats">' +
                '<div class="series-stat"><span class="series-stat__value">' + readyCount + '</span><span class="series-stat__label">已上线课程</span></div>' +
                '<div class="series-stat"><span class="series-stat__value">' + comingCount + '</span><span class="series-stat__label">筹备中</span></div>' +

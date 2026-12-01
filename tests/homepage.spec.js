@@ -160,6 +160,10 @@ test.describe('Desktop (1470x910)', () => {
     expect(vals[0]).toBe('1023'); // 已上线
     expect(vals[1]).toBe('0');  // 筹备中
     expect(vals[2]).toBe('30'); // 学科门类
+
+    // 简介文案末尾的「共 N 课」必须与统计栏一致（曾手写 1011 漏改，与 1021 打架）
+    const totalText = (await page.locator('#series-cover-total').innerText()).trim();
+    expect(totalText).toBe('共 ' + vals[0] + ' 课');
   });
 });
 
