@@ -367,6 +367,19 @@ test.describe('Regression', () => {
     await expect(page.locator('.slide-viewport')).toBeVisible();
   });
 
+  test('dizigui.html 目录页可用', async ({ page }) => {
+    await page.goto(`http://localhost:${PORT}/dizigui.html`, { waitUntil: 'domcontentloaded' });
+
+    await expect(page.locator('.dzg-layer')).toHaveCount(8);
+    await expect(page.locator('.dzg-card')).toHaveCount(47);
+    await expect(page.locator('.dzg-hero__title')).toContainText('七门复习目录');
+
+    // 点第一张卡能进课件
+    await page.locator('.dzg-card').first().click();
+    await page.waitForLoadState('domcontentloaded');
+    await expect(page.locator('.slide-viewport')).toBeVisible();
+  });
+
   test('lesson page still works', async ({ page }) => {
     await page.goto(`http://localhost:${PORT}/lessons/01-lunyu/index.html`, { waitUntil: 'domcontentloaded' });
 
