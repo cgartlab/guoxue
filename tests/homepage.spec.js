@@ -380,6 +380,19 @@ test.describe('Regression', () => {
     await expect(page.locator('.slide-viewport')).toBeVisible();
   });
 
+  test('lunyu.html 目录页可用', async ({ page }) => {
+    await page.goto(`http://localhost:${PORT}/lunyu.html`, { waitUntil: 'domcontentloaded' });
+
+    await expect(page.locator('.lyu-layer')).toHaveCount(21);
+    await expect(page.locator('.lyu-card')).toHaveCount(492);
+    await expect(page.locator('.lyu-hero__title')).toContainText('二十篇复习目录');
+
+    // 点第一张卡能进课件
+    await page.locator('.lyu-card').first().click();
+    await page.waitForLoadState('domcontentloaded');
+    await expect(page.locator('.slide-viewport')).toBeVisible();
+  });
+
   test('sanzijing.html 目录页可用', async ({ page }) => {
     await page.goto(`http://localhost:${PORT}/sanzijing.html`, { waitUntil: 'domcontentloaded' });
 
