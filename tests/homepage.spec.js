@@ -341,6 +341,19 @@ test.describe('Regression', () => {
     await expect(page.locator('.slide-viewport')).toBeVisible();
   });
 
+  test('siji.html 目录页可用', async ({ page }) => {
+    await page.goto(`http://localhost:${PORT}/siji.html`, { waitUntil: 'domcontentloaded' });
+
+    await expect(page.locator('.siji-layer')).toHaveCount(4);
+    await expect(page.locator('.siji-card')).toHaveCount(68);
+    await expect(page.locator('.siji-hero__title')).toContainText('四卷复习目录');
+
+    // 点第一张卡能进课件
+    await page.locator('.siji-card').first().click();
+    await page.waitForLoadState('domcontentloaded');
+    await expect(page.locator('.slide-viewport')).toBeVisible();
+  });
+
   test('lesson page still works', async ({ page }) => {
     await page.goto(`http://localhost:${PORT}/lessons/01-lunyu/index.html`, { waitUntil: 'domcontentloaded' });
 
