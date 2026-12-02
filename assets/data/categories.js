@@ -251,5 +251,13 @@ window.GUOXUE_CATEGORIES = [
         description: '春夏秋冬 · 一季一组 · 读诗认时节',
         status: 'ready',
         order: 30
+    },
+    {
+        key: 'qianziwen',
+        label: '千字文课堂',
+        num: '31',
+        description: '《千字文》逐段精讲 · 一千个字写尽天下',
+        status: 'ready',
+        order: 31
     }
 ];
