@@ -380,6 +380,19 @@ test.describe('Regression', () => {
     await expect(page.locator('.slide-viewport')).toBeVisible();
   });
 
+  test('sanzijing.html 目录页可用', async ({ page }) => {
+    await page.goto(`http://localhost:${PORT}/sanzijing.html`, { waitUntil: 'domcontentloaded' });
+
+    await expect(page.locator('.szj-layer')).toHaveCount(6);
+    await expect(page.locator('.szj-card')).toHaveCount(47);
+    await expect(page.locator('.szj-hero__title')).toContainText('六段复习目录');
+
+    // 点第一张卡能进课件
+    await page.locator('.szj-card').first().click();
+    await page.waitForLoadState('domcontentloaded');
+    await expect(page.locator('.slide-viewport')).toBeVisible();
+  });
+
   test('lesson page still works', async ({ page }) => {
     await page.goto(`http://localhost:${PORT}/lessons/01-lunyu/index.html`, { waitUntil: 'domcontentloaded' });
 
