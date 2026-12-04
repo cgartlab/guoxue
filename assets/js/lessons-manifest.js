@@ -15342,5 +15342,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1096-fei-lian-cen-xue',
+        num: '1096',
+        title: '百家姓 · 费廉岑薛',
+        subtitle: '百家姓课堂 · 第六课 · 费廉岑薛 雷贺倪汤 滕殷罗毕 郝邬安常',
+        path: 'lessons/1096-fei-lian-cen-xue/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第六课（百家姓课堂第六课）：开篇十六姓「费廉岑薛，雷贺倪汤。滕殷罗毕，郝邬安常」逐句讲来历。「岑」作姓读 cén（不读 qín）、「郝」读 hǎo（不读 hè）、「薛」读 xuē、「邬」读 wū。把前五课的得姓路走全：以国为氏（费古费国、廉古廉国、薛奚仲的薛国、滕周文王之子滕侯、殷商朝之后、罗古罗国、毕毕公高、郝古郝国、安西域安息国安清）、以邑为氏（岑、邬臧食邑、常）、以人为氏（雷公、商汤）；两样变化：贺本姓庆，东汉避汉安帝父刘庆之讳改贺；倪本作兒，加人旁成倪。薛与第四课的奚同出造车的奚仲，薛、滕同在今山东滕州；安有一支从丝绸之路上来。落点：一个姓，就是一张老地图——国换了，地名还活在姓里。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
