@@ -259,6 +259,7 @@ const targets = [
   ['1007', 'lessons/1007-han-shi/index.html'],
   ['1008', 'lessons/1008-jiang-nan-chun/index.html'],
   ['1009', 'lessons/1009-jue-ju-zhi-nan/index.html'],
+  ['1084', 'lessons/1084-bao-yu-peng-zai/index.html'],
   ['1083', 'lessons/1083-you-kun-du-yun/index.html'],
   ['1082', 'lessons/1082-xin-zou-lei-qian/index.html'],
   ['1081', 'lessons/1081-dai-ru-jin-chi/index.html'],
