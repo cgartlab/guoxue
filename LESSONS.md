@@ -34,6 +34,10 @@
 ### manifest subject 必须匹配 categories
 - 失误：新课程 `subject` 填了 `GUOXUE_CATEGORIES` 中不存在的 key，首页分类无此课程 → 规则：`subject` 必须匹配已有 key，新门类先加 categories（见 AGENTS.md「添加一门新课」）（commit a3c7e16 曾把 33-44 从 lunyu 重分配到 mengxue）
 
+### 本地 main 与远程分叉时先对齐再提交
+- 失误：远程已有 1075–1078 提交、本地同文件还是未跟踪状态，push 被拒后直接 rebase 报 "untracked files would be overwritten"，强推会毁掉远程提交
+- 规则：push 被拒先 `git fetch` + `git log HEAD..origin/main` 看差异；未跟踪文件与远程版本 diff 一致就备份后删除再变基；若本地历史与远程重复（同一批改动两边各提交过），改走 `git reset --hard origin/main` 后重新套用改动、重新提交
+
 ## 测试与构建
 
 ### 唯一有效命令 npx playwright test
