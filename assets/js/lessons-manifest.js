@@ -15412,5 +15412,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1101-mei-sheng-lin-diao',
+        num: '1101',
+        title: '百家姓 · 梅盛林刁',
+        subtitle: '百家姓课堂 · 第十一课 · 梅盛林刁 钟徐邱骆 高夏蔡田 樊胡凌霍',
+        path: 'lessons/1101-mei-sheng-lin-diao/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第十一课（百家姓课堂第十一课）：开篇十六姓「梅盛林刁，钟徐邱骆。高夏蔡田，樊胡凌霍」逐句讲来历。「盛」作姓读 shèng（不读 chéng）、「刁」读 diāo（不读 dāo）、「骆」读 luò。讲得姓第十条路「以赐姓为氏」：林出比干之后，周武王赐姓林；田出陈完之后，齐君赐田，以田为氏。又把前面的路走一遍：梅（商梅伯）、盛（本郕）、钟（钟离国）、徐（伯益之子若木）、夏（大禹之后）、蔡（蔡叔度）、霍（霍叔处）以国为氏；高（高傒）、樊（樊侯）以邑为氏；胡以陈胡公谥号为氏；凌出自周代掌冰的官「凌人」。两个变化：丘避孔子讳加耳旁成邱、雕简化成刁。钟子期知音、霍去病「匈奴未灭何以家为」皆出其中。落点：一个姓，有时是君王赐下的一份礼。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
