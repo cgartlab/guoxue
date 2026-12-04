@@ -259,5 +259,13 @@ window.GUOXUE_CATEGORIES = [
         description: '《千字文》逐段精讲 · 一千个字写尽天下',
         status: 'ready',
         order: 31
+    },
+    {
+        key: 'baijiaxing',
+        label: '百家姓课堂',
+        num: '32',
+        description: '《百家姓》识姓启蒙 · 五百六十八个姓',
+        status: 'ready',
+        order: 32
     }
 ];
