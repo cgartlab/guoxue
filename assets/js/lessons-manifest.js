@@ -15398,5 +15398,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1100-du-ruan-lan-min',
+        num: '1100',
+        title: '百家姓 · 杜阮蓝闵',
+        subtitle: '百家姓课堂 · 第十课 · 杜阮蓝闵 席季麻强 贾路娄危 江童颜郭',
+        path: 'lessons/1100-du-ruan-lan-min/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第十课（百家姓课堂第十课）：开篇十六姓「杜阮蓝闵，席季麻强。贾路娄危，江童颜郭」逐句讲来历。「阮」读 ruǎn、「贾」作姓读 jiǎ（不读 gǔ）、「强」作姓读 qiáng。讲得姓第九条路「以居住地为氏」：危出三危山、蓝出蓝田、麻出麻邑、娄出娄邑。又把前面的路走一遍：杜（杜伯之后，杜甫）、阮（古阮国，阮籍）、贾（贾国，贾谊）、江（伯益之后封于江，江淹）、郭（本虢国，音近写成郭，郭子仪）以国为氏；闵（鲁闵公谥号，闵子骞）、季（鲁桓公之子季友的字，季札挂剑）、童（颛顼之子老童之名）以名号为氏。两个改姓故事：籍避项羽（项籍）讳改席、虢音近成郭。落点：姓会变，根不变——字形会改，读音会变，祖上的来处丢不了。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
