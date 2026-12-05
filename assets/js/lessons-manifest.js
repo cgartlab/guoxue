@@ -15622,5 +15622,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1116-you-zhu-quan-lu',
+        num: '1116',
+        title: '百家姓 · 游竺权逯',
+        subtitle: '百家姓课堂 · 第二十六课 · 游竺权逯 盖益桓公 万俟司马 上官欧阳',
+        path: 'lessons/1116-you-zhu-quan-lu/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第二十六课（百家姓课堂第二十六课）：开篇十六姓「游竺权逯，盖益桓公。万俟司马，上官欧阳」逐句讲来历。八个单姓、四个复姓：万俟读 mò qí（不读 wàn sì）、盖作姓多读 gě（也读 gài，不读 hé）、竺 zhú、逯 lù、司马 sī mǎ、上官 shàng guān、欧阳 ōu yáng。三条路：字与名（游、益、公）、国与邑（竺、权、逯、盖）、官与封号（桓、司马、上官、欧阳）；万俟从鲜卑部落来。四个故事：竺道生顽石点头、伯益凿井、司马迁写《史记》、欧阳修画荻教子。落点：一个姓，可以有两个字。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
