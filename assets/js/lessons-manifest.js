@@ -15608,5 +15608,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1115-zeng-wu-sha-nie',
+        num: '1115',
+        title: '百家姓 · 曾毋沙乜',
+        subtitle: '百家姓课堂 · 第二十五课 · 曾毋沙乜 养鞠须丰 巢关蒯相 查后荆红',
+        path: 'lessons/1115-zeng-wu-sha-nie/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第二十五课（百家姓课堂第二十五课）：开篇十六姓「曾毋沙乜，养鞠须丰。巢关蒯相，查后荆红」逐句讲来历。「毋」读 wú（不读 mǔ）、「乜」作姓读 niè（乜斜读 miē）、「鞠」读 jū、「蒯」读 kuǎi、「相」作姓读 xiàng（不读 xiāng）、「查」作姓读 zhā（不读 chá）。去一笔（鄫→曾、酆→丰）、省一字（胡毋→毋、公沙→沙、楂→查）、留个名（鞠陶、关龙逢、蒯聩、熊挚红），都是一次改写。四个故事：曾子杀猪、养由基百步穿杨、关龙逢直谏、金庸拆字。落点：一个姓，有时就是一次改写。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
