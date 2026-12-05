@@ -15594,5 +15594,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1114-shi-gong-she-nie',
+        num: '1114',
+        title: '百家姓 · 师巩厍聂',
+        subtitle: '百家姓课堂 · 第二十四课 · 师巩厍聂 晁勾敖融 冷訾辛阚 那简饶空',
+        path: 'lessons/1114-shi-gong-she-nie/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第二十四课（百家姓课堂第二十四课）：开篇十六姓「师巩厍聂，晁勾敖融。冷訾辛阚，那简饶空」逐句讲来历。「厍」读 shè（不读 kù）、「晁」读 cháo、「勾」作姓读 gōu、「訾」作姓读 zī、「阚」读 kàn、「那」作姓多读 nā（不读 nà）、「空」作姓读 kōng。官名、封邑、先人的名、旧国的名，都能变成姓。四个故事：师旷劝学、晁错削藩、泠伦定律、那城迁客。落点：一个姓，就是一张老名片。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
