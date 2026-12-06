@@ -15748,5 +15748,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1125-shang-mou-she-nai',
+        num: '1125',
+        title: '百家姓 · 商牟佘佴',
+        subtitle: '百家姓课堂 · 第三十五课 · 商牟佘佴 伯赏南宫 墨哈谯笪 年爱阳佟',
+        path: 'lessons/1125-shang-mou-she-nai/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第三十五课（百家姓课堂第三十五课）：「商牟佘佴，伯赏南宫。墨哈谯笪，年爱阳佟」十五家姓，十四个单姓、一个复姓南宫。「牟」读 móu、「佘」读 shé、「佴」读 nài、「哈」读 hǎ、「谯」读 qiáo、「笪」读 dá。三条路：国名与封地（商、牟、谯、阳、南宫）、先人名与封号（伯、赏、年、佴）、部族与他姓演化（哈、爱、佟、笪、佘、墨）。四个故事：佘太君挂帅、南宫括孔子弟子、伯夷叔齐不食周粟、爱邪勿赐姓。落点：国名、人名、部族，都成了姓。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
