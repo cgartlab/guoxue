@@ -15636,5 +15636,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1117-xia-hou-zhu-ge',
+        num: '1117',
+        title: '百家姓 · 夏侯诸葛',
+        subtitle: '百家姓课堂 · 第二十七课 · 夏侯诸葛 闻人东方 赫连皇甫 尉迟公羊',
+        path: 'lessons/1117-xia-hou-zhu-ge/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第二十七课（百家姓课堂第二十七课）：「夏侯诸葛，闻人东方。赫连皇甫，尉迟公羊」八家全是复姓，逐句讲来历。「葛」读 gě、「皇甫」读 huáng fǔ（不读 pǔ）、「尉迟」读 yù chí（「尉」不读 wèi）。三条路：国与地（夏侯、诸葛、东方）、名与字（闻人、皇甫、公羊）、部族与号（赫连、尉迟）。四个故事：三顾茅庐、东方朔上书自荐、皇甫谧著《针灸甲乙经》、尉迟恭当门神。落点：复姓，是两个字的故事。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
