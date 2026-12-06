@@ -15762,5 +15762,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1126-di-wu-yan-fu',
+        num: '1126',
+        title: '百家姓 · 第五言福',
+        subtitle: '百家姓课堂 · 第三十六课 · 第五言福 百家姓终（收官总结）',
+        path: 'lessons/1126-di-wu-yan-fu/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第三十六课（百家姓课堂第三十六课 · 收官总结）：「第五言福，百家姓终。」三个姓、一句收尾——第五是复姓，出自汉初齐国田氏八支以次第为氏；言出自孔子弟子言偃（子游）；福出自春秋齐大夫福子丹，是《百家姓》正文最后一个姓。「百家姓终」四字不是姓，是全书收束。三十六课回顾：国名与封地、先人名与封号、部族与他姓。落点：一个姓，就是一个来历。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
