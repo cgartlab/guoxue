@@ -15706,5 +15706,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1122-tuo-ba-jia-gu',
+        num: '1122',
+        title: '百家姓 · 拓跋夹谷',
+        subtitle: '百家姓课堂 · 第三十二课 · 拓跋夹谷 宰父穀梁 晋楚闫法 汝鄢涂钦',
+        path: 'lessons/1122-tuo-ba-jia-gu/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第三十二课（百家姓课堂第三十二课）：「拓跋夹谷，宰父穀梁。晋楚闫法，汝鄢涂钦」十二家姓，前四家复姓、后八家单姓。「拓」读 tuò、「夹」读 jiá、「穀梁」读 gǔ liáng、「鄢」读 yān。三条路：部族与古国（拓跋、夹谷、晋、楚）、官名与封邑（宰父、穀梁、闫、鄢）、名字与水名（法、汝、涂、钦）。四个故事：孔子夹谷会盟、穀梁赤作《春秋》传、晋楚争霸、大禹三过家门不入。落点：姓有单复，都有来路。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
