@@ -15678,5 +15678,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1120-xian-yu-lv-qiu',
+        num: '1120',
+        title: '百家姓 · 鲜于闾丘',
+        subtitle: '百家姓课堂 · 第三十课 · 鲜于闾丘 司徒司空 亓官司寇 仉督子车',
+        path: 'lessons/1120-xian-yu-lv-qiu/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第三十课（百家姓课堂第三十课）：「鲜于闾丘，司徒司空。亓官司寇，仉督子车」八家复姓，其中四家直接来自官名。「闾」读 lǘ、「亓」读 qí、「仉」读 zhǎng、「子车」读 zǐ jū。三条路：官名做姓（司徒、司空、亓官、司寇）、封邑住地（鲜于、闾丘、督）、先人名字（仉督、子车）。四个故事：箕子见象箸而忧、契任司徒、孔子任司寇、子车三良《黄鸟》。落点：复姓，记着做过的官。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
