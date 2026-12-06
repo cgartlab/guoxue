@@ -15692,5 +15692,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1121-zhuan-sun-duan-mu',
+        num: '1121',
+        title: '百家姓 · 颛孙端木',
+        subtitle: '百家姓课堂 · 第三十一课 · 颛孙端木 巫马公西 漆雕乐正 壤驷公良',
+        path: 'lessons/1121-zhuan-sun-duan-mu/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第三十一课（百家姓课堂第三十一课）：「颛孙端木，巫马公西。漆雕乐正，壤驷公良」八家复姓，七家能在孔子弟子中找到。「颛」读 zhuān、「乐正」读 yuè zhèng、「驷」读 sì。三条路：先人名与字（颛孙、端木、壤驷、公良）、官名做姓（巫马、乐正）、封邑族名（公西、漆雕）。四个故事：子贡游说救鲁、公西赤愿为小相、漆雕开吾斯之未能信、公良孺仗剑护孔子。落点：复姓，记着孔门的脚步。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
