@@ -15734,5 +15734,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1124-yue-shuai-gou-kang',
+        num: '1124',
+        title: '百家姓 · 岳帅缑亢',
+        subtitle: '百家姓课堂 · 第三十四课 · 岳帅缑亢 况后有琴 梁丘左丘 东门西门',
+        path: 'lessons/1124-yue-shuai-gou-kang/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第三十四课（百家姓课堂第三十四课）：「岳帅缑亢，况后有琴。梁丘左丘，东门西门」十二家姓，前八个单姓、后四个复姓。「缑」读 gōu、「亢」读 kàng、「况」读 kuàng、「后」读 hòu。三条路：官名与封号（岳、帅、后）、封地与住地（缑、亢、况、梁丘、左丘、东门、西门）、先人名与字（有、琴）。四个故事：岳飞精忠报国、后土皇天后土、左丘明作《左传》、西门豹治邺。落点：官名、地名、人名，都成了姓。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
