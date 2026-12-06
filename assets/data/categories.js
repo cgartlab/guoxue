@@ -267,5 +267,13 @@ window.GUOXUE_CATEGORIES = [
         description: '《百家姓》识姓启蒙 · 五百六十八个姓',
         status: 'ready',
         order: 32
+    },
+    {
+        key: 'shenglvqimeng',
+        label: '声律启蒙课堂',
+        num: '33',
+        description: '《声律启蒙》逐韵精讲 · 云对雨，雪对风',
+        status: 'ready',
+        order: 33
     }
 ];

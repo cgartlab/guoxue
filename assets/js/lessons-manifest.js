@@ -15776,5 +15776,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1127-sheng-lv-qi-meng-jian-jie',
+        num: '1127',
+        title: '声律启蒙 · 云对雨，雪对风',
+        subtitle: '声律启蒙课堂 · 第一课 · 简介《声律启蒙》 · 清·车万育',
+        path: 'lessons/1127-sheng-lv-qi-meng-jian-jie/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第一课 · 新开声律启蒙门类：清代车万育（1632—1705，字双亭，号鹤田，湖南邵阳人，康熙三年进士、兵科给事中）所作，按南宋刘渊《平水韵》分上下卷、共三十韵部（上卷一东至十五删、下卷一先至十五咸），每韵三则对文、每则十对对语八个韵脚。从单字对到双字对、三字对、五字对、七字对乃至十一字对，层层属对；内容包罗天文地理、花木鸟兽、人物器物与三百多个典故。与《笠翁对韵》并称声律蒙书姊妹篇。落点：对的是字，通的是天地。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
