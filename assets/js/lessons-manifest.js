@@ -15664,5 +15664,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1119-gong-sun-zhong-sun',
+        num: '1119',
+        title: '百家姓 · 公孙仲孙',
+        subtitle: '百家姓课堂 · 第二十九课 · 公孙仲孙 轩辕令狐 钟离宇文 长孙慕容',
+        path: 'lessons/1119-gong-sun-zhong-sun/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第二十九课（百家姓课堂第二十九课）：「公孙仲孙，轩辕令狐。钟离宇文，长孙慕容」八家全是复姓，逐句讲来历。「令狐」读 líng hú、「长孙」读 zhǎng sūn。三条路：辈分与封号（公孙、仲孙、长孙）、地名与古国（轩辕、令狐、钟离）、部族之名（宇文、慕容）。四个故事：庆父不死鲁难未已、黄帝涿鹿之战、钟离春劝齐宣王、长孙皇后贤德。落点：复姓，连着中原与草原。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
