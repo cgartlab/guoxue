@@ -15650,5 +15650,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1118-dan-tai-gong-ye',
+        num: '1118',
+        title: '百家姓 · 澹台公冶',
+        subtitle: '百家姓课堂 · 第二十八课 · 澹台公冶 宗政濮阳 淳于单于 太叔申屠',
+        path: 'lessons/1118-dan-tai-gong-ye/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第二十八课（百家姓课堂第二十八课）：「澹台公冶，宗政濮阳。淳于单于，太叔申屠」八家全是复姓，逐句讲来历。「澹」读 tán、「濮」读 pú、「单于」读 chán yú。三条路：地名与封邑（澹台、濮阳、申屠）、字与号（公冶、太叔、单于）、官与国（宗政、淳于）。四个故事：澹台灭明以貌取人之戒、濮阳帝丘颛顼旧都、淳于髡一鸣惊人、申屠嘉刚直。落点：复姓，藏着一条来路。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
