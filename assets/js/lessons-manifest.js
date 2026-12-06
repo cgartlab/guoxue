@@ -15720,5 +15720,19 @@ window.GUOXUE_LESSONS = [
         subject: 'baijiaxing',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1123-duan-gan-bai-li',
+        num: '1123',
+        title: '百家姓 · 段干百里',
+        subtitle: '百家姓课堂 · 第三十三课 · 段干百里 东郭南门 呼延归海 羊舌微生',
+        path: 'lessons/1123-duan-gan-bai-li/index.html',
+        grade: '小学中高年级',
+        description: '《百家姓》第三十三课（百家姓课堂第三十三课）：「段干百里，东郭南门。呼延归海，羊舌微生」九家姓，七个复姓两个单姓。「段干」读 duàn gān、「东郭」读 dōng guō、「羊舌」读 yáng shé、「微生」读 wēi shēng。三条路：封地与住地（段干、百里、东郭、南门、羊舌）、部族与国名（呼延、归）、先人名与字（海、微生）。四个故事：百里奚五羖大夫、东郭先生与狼、海瑞海青天、微生高讨醋。落点：复姓，记着住过的地方。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'baijiaxing',
+        tier: 'core',
+        featured: false
     }
 ];
