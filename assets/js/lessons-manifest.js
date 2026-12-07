@@ -15958,5 +15958,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1140-lou-dui-ge-hu-dui-chuang',
+        num: '1140',
+        title: '声律启蒙 · 三江 · 楼对阁，户对窗',
+        subtitle: '声律启蒙课堂 · 第十四课 · 三江第一则开篇 · 建筑器物与家国对',
+        path: 'lessons/1140-lou-dui-ge-hu-dui-chuang/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第十四课 · 上卷三江第一则开篇逐句精讲：「楼对阁，户对窗，巨海对长江。蓉裳对蕙帐，玉斝对银釭。青布幔，碧油幢，宝剑对金缸。忠心安社稷，利口覆家邦。」讲透楼阁户窗的建筑对、巨海长江的水势对；蓉裳出《楚辞·离骚》「集芙蓉以为裳」，蕙帐出《北山移文》；玉斝是三足酒器（斝读 jiǎ），银釭是灯盏（釭读 gāng），碧油幢是青绿油布车帷（幢读 chuáng）；末联「忠心安社稷，利口覆家邦」本《论语·阳货》「恶利口之覆邦家者」，一安一覆，是治国警句。六个韵脚窗、江、釭、幢、缸、邦全属三江。落点：对的是物，见的是兴亡。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
