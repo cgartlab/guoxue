@@ -16126,5 +16126,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1152-lai-dui-wang-mi-dui-xi',
+        num: '1152',
+        title: '声律启蒙 · 五微 · 来对往，密对稀',
+        subtitle: '声律启蒙课堂 · 第二十六课 · 五微第一则开篇 · 换韵第一课',
+        path: 'lessons/1152-lai-dui-wang-mi-dui-xi/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第二十六课 · 上卷五微第一则开篇逐句精讲：「来对往，密对稀，燕舞对莺飞。风清对月朗，露重对烟微。霜菊瘦，雨梅肥，客路对渔矶。晚霞舒锦绣，朝露缀珠玑。」换韵第一课，从四支转入五微。讲透几处来历——「莺飞」用南朝丘迟《与陈伯之书》「群莺乱飞」；「霜菊瘦」取菊瓣细长、经霜更显清癯，李清照「人比黄花瘦」即用此意；「雨梅肥」指梅子经黄梅雨而饱满；「客路」用唐王湾《次北固山下》「客路青山外」，「渔矶」是水边可坐的钓石台，东汉严光隐于富春江严陵濑垂钓，为最著名的渔矶；「玑」据《说文》为珠之不圆者，珠玑合称珍珠。韵脚稀、飞、微、肥、矶、玑全属五微。落点：物各有态，人各有路。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
