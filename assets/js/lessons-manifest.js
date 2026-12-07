@@ -16042,5 +16042,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1146-cha-dui-jiu-fu-dui-shi',
+        num: '1146',
+        title: '声律启蒙 · 四支 · 茶对酒，赋对诗',
+        subtitle: '声律启蒙课堂 · 第二十课 · 四支第一则开篇 · 换韵首课与花鸟人物对',
+        path: 'lessons/1146-cha-dui-jiu-fu-dui-shi/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第二十课 · 上卷四支第一则开篇逐句精讲：「茶对酒，赋对诗，燕子对莺儿。栽花对种竹，落絮对游丝。四目颉，一足夔，鸲鹆对鹭鸶。半池红菡萏，一架白荼蘼。」讲透三江转四支的换韵，茶酒、赋诗、燕莺三组三字对；栽花种竹是人事，落絮游丝是飘浮之物；四目颉指仓颉（读 jié），传说他长四目而造字；一足夔读 kuí，本指虞舜乐官，孔子辨「夔一而足」是说有一个夔就够了，不是只有一只脚；鸲鹆读 qú yù 是八哥，鹭鸶是白鹭；菡萏读 hàn dàn 指荷花，荼蘼读 tú mí 是春末开的白花。六个韵脚诗、儿、丝、夔、鸶、蘼全属四支。落点：万物成对，字字有来历。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
