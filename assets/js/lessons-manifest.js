@@ -15902,5 +15902,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1136-ming-dui-an-dan-dui-nong',
+        num: '1136',
+        title: '声律启蒙 · 二冬 · 明对暗，淡对浓',
+        subtitle: '声律启蒙课堂 · 第十课 · 二冬第二则上半 · 日常器物对',
+        path: 'lessons/1136-ming-dui-an-dan-dui-nong/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第十课 · 上卷二冬第二则上半逐句精讲：「明对暗，淡对浓，上智对中庸。镜奁对衣笥，野杵对村舂。花灼烁，草蒙茸，九夏对三冬。台高名戏马，斋小号蟠龙。」讲透明暗淡浓的反义对、上智对中庸（中庸在此指中等才智之人，非书名）、镜奁（梳妆镜匣）对衣笥（盛衣竹箱）、野杵对村舂（舂米工具与臼）的日常器物对；再讲灼烁（花盛开）、蒙茸（草茂盛）两个联绵词，九夏（夏季三月九十天）对三冬（冬季三月）；最后讲戏马台（项羽在彭城驰马取乐，出《水经注·泗水》）与蟠龙斋（桓玄建斋画龙、刘毅小字蟠龙，出《晋书·刘毅传》）。六个韵脚浓、庸、舂、茸、冬、龙同属二冬。落点：对的是字，见的是日常。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
