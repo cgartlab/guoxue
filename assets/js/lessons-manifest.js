@@ -15986,5 +15986,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1142-jing-dui-pei-gai-dui-chuang',
+        num: '1142',
+        title: '声律启蒙 · 三江 · 旌对旆，盖对幢',
+        subtitle: '声律启蒙课堂 · 第十六课 · 三江第二则开篇 · 器物地理与叠字对',
+        path: 'lessons/1142-jing-dui-pei-gai-dui-chuang/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第十六课 · 上卷三江第二则开篇逐句精讲：「旌对旆，盖对幢，故国对他邦。千山对万水，九泽对三江。山岌岌，水淙淙，鼓振对钟撞。清风生酒舍，皓月照书窗。」讲透旌（五色羽饰旗）与旆（燕尾旗）、盖（车盖）与幢（车帷）的器物对；故国他邦、千山万水、九泽三江的地理对，九泽是古代九大泽薮，三江一说为娄江、东江、松江；岌岌写山高、淙淙写水声，鼓振对钟撞写声响；清风酒舍对皓月书窗，一热闹一清静。六个韵脚邦、江、幢、淙、撞、窗全属三江，撞在韵脚处读 chuáng。落点：山河有声，风月有情。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
