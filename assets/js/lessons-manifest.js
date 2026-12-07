@@ -16014,5 +16014,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1144-zhu-dui-liang-zhi-dui-shuang',
+        num: '1144',
+        title: '声律启蒙 · 三江 · 铢对两，只对双',
+        subtitle: '声律启蒙课堂 · 第十八课 · 三江第三则开篇 · 数量器物与宫室邦国',
+        path: 'lessons/1144-zhu-dui-liang-zhi-dui-shuang/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第十八课 · 上卷三江第三则开篇逐句精讲：「铢对两，只对双，华岳对湘江。朝车对禁鼓，宿火对寒缸。青琐闼，碧纱窗，汉社对周邦。笙箫鸣细细，钟鼓响摐摐。」讲透铢与两的重量换算（二十四铢为一两、十六两为一斤）、只（读 zhī，单只）与双；华岳即西岳华山（读 huà yuè），湘江在湖南属三湘；朝车是上朝坐的车，禁鼓是宫城宵禁报更的鼓；宿火是隔夜留下的火种，寒缸的「缸」通「釭」，指灯；青琐是宫门上刻连环形花纹涂青，闼是宫中小门；汉社对周邦是汉朝社稷对周朝邦国；细细写笙箫声清细，摐摐（读 chuāng）写钟鼓相击声。六个韵脚双、江、缸、窗、邦、摐全属三江。落点：小大相形，细响成章。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
