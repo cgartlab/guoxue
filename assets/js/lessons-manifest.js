@@ -15832,5 +15832,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1131-liang-di-jiang-jing',
+        num: '1131',
+        title: '声律启蒙 · 一东 · 梁帝讲经同泰寺',
+        subtitle: '声律启蒙课堂 · 第五课 · 一东第二则收官 · 扇面对',
+        path: 'lessons/1131-liang-di-jiang-jing/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第五课 · 上卷一东第二则后半逐句精讲：「梁帝讲经同泰寺，汉皇置酒未央宫。尘虑萦心，懒抚七弦绿绮；霜华满鬓，羞看百炼青铜。」讲透梁武帝萧衍舍身同泰寺讲经、汉高祖刘邦未央宫置酒两处宫寺对；再讲尘虑萦心（俗事缠心）、七弦绿绮（七弦琴，绿绮是司马相如名琴）、霜华满鬓（白发如霜）、百炼青铜（磨亮的铜镜）四组字词。重点看隔句相对的扇面对——尘虑萦心对霜华满鬓、懒抚七弦绿绮对羞看百炼青铜；一东第二则八个韵脚同、童、翁、东、穷、风、宫、铜至此齐全。落点：对的是字，见的是心境。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
