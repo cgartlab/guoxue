@@ -15944,5 +15944,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1139-chun-ri-zheng-yi-chao-kan-die',
+        num: '1139',
+        title: '声律启蒙 · 二冬 · 春日正宜朝看蝶',
+        subtitle: '声律启蒙课堂 · 第十三课 · 二冬第三则下半 · 时令与志趣对',
+        path: 'lessons/1139-chun-ri-zheng-yi-chao-kan-die/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第十三课 · 上卷二冬第三则下半逐句精讲：「春日正宜朝看蝶，秋风那更夜闻蛩。战士邀功，必借干戈成勇武；逸民适志，须凭诗酒养踈慵。」讲透春日看蝶、秋夜闻蛩的七字时令对，朝对夜、看对闻、蝶对蛩；干戈（盾与长柄兵器）代指战事，诗酒是文人安顿自己的两样东西；战士邀功对逸民适志，是四四长联层层相对。蛩、慵押二冬，与上一课的农、蓉、宗、龙、浓合为七韵，二冬第三则至此收官。踈同疏，异体字。落点：对的是字，见的是志。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
