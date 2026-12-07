@@ -16168,5 +16168,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1155-han-zhi-tai-ping-san-chi-jian',
+        num: '1155',
+        title: '声律启蒙 · 五微 · 汉致太平三尺剑',
+        subtitle: '声律启蒙课堂 · 第二十九课 · 五微第三则后半 · 功可成，时不可留',
+        path: 'lessons/1155-han-zhi-tai-ping-san-chi-jian/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第二十九课 · 上卷五微第三则后半逐句精讲：「汉致太平三尺剑，周臻大定一戎衣。吟成赏月之诗，只愁月堕；斟满送春之酒，惟憾春归。」讲透几处来历——「三尺剑」出《史记·高祖本纪》刘邦「吾以布衣提三尺剑取天下」，古剑长约三尺，遂为武力之代称；「一戎衣」出《尚书·武成》「一戎衣，天下大定」，谓周武王伐纣，一著军服而天下定，极言其速；「臻」读 zhēn，义为达到；「堕」为坠落，月落则好景难留；「惟憾」只恨，春归则人力无回。前四句写人以力取天下，后二句写人留不住月与春。韵脚衣、归属五微。落点：功可成，时不可留。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
