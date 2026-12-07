@@ -16098,5 +16098,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1150-ge-dui-jia-gu-dui-qi',
+        num: '1150',
+        title: '声律启蒙 · 四支 · 戈对甲，鼓对旗',
+        subtitle: '声律启蒙课堂 · 第二十四课 · 四支第三则开篇 · 青眼白眉与海棠春睡',
+        path: 'lessons/1150-ge-dui-jia-gu-dui-qi/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第二十四课 · 上卷四支第三则开篇逐句精讲：「戈对甲，鼓对旗，紫燕对黄鹂。梅酸对李苦，青眼对白眉。三弄笛，一围棋，雨打对风吹。海棠春睡早，杨柳昼眠迟。」讲透几处典故——李苦用《世说新语》王戎识道旁苦李；青眼用《晋书·阮籍传》青白眼，见嵇康乃见青眼，表示器重；白眉用《三国志·马良传》「马氏五常，白眉最良」，喻同辈中杰出者；三弄笛指笛曲《梅花三弄》，「弄」是乐曲的一段；海棠春睡出《太真外传》唐明皇笑杨贵妃「海棠睡未足」，杨柳昼眠出《三辅旧事》汉苑人柳「一日三眠三起」。韵脚旗、鹂、眉、棋、吹、迟全属四支。落点：一物一名皆有来历。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
