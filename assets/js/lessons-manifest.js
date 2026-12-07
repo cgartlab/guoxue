@@ -15916,5 +15916,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1137-shou-bai-xie-ao-cong-bi-zhuo',
+        num: '1137',
+        title: '声律启蒙 · 二冬 · 手擘蟹螯从毕卓',
+        subtitle: '声律启蒙课堂 · 第十一课 · 二冬第二则收官 · 扇面对',
+        path: 'lessons/1137-shou-bai-xie-ao-cong-bi-zhuo/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第十一课 · 上卷二冬第二则下半收官逐句精讲：「手擘蟹螯从毕卓，身披鹤氅自王恭。五老峰高，秀插云霄如玉笔；三姑石大，响传风雨若金镛。」讲透毕卓持螯（擘 bò 是剥开，蟹螯 áo 是螃蟹大钳；出《世说新语·任诞》「一手持蟹螯，一手持酒杯，拍浮酒池中，便足了一生」）与王恭鹤氅（氅 chǎng 为鸟羽披风；孟昶见其披氅踏雪，叹「此真神仙中人也」，出《晋书·王恭传》）的名士对；再讲庐山五老峰如五老并立、秀插云霄如玉笔，三姑石在风雨中响声如大钟（金镛＝青铜大钟）；后四句一三对、二四对，是扇面对。二冬第二则八个韵脚浓、庸、舂、茸、冬、龙、恭、镛至此齐全。落点：对的是字，见的是风骨。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
