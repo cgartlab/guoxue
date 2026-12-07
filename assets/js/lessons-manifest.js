@@ -15818,5 +15818,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1130-yan-dui-ge-bai-sou',
+        num: '1130',
+        title: '声律启蒙 · 一东 · 沿对革，异对同',
+        subtitle: '声律启蒙课堂 · 第四课 · 一东第二则上半 · 典故对',
+        path: 'lessons/1130-yan-dui-ge-bai-sou/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第四课 · 上卷一东第二则上半逐句精讲：「沿对革，异对同，白叟对黄童。江风对海雾，牧子对渔翁。颜巷陋，阮途穷，冀北对辽东。池中濯足水，门外打头风。」讲清沿革（沿袭对变革）、异同（反义对）、白叟黄童（老少对）、江风海雾与牧子渔翁（工整对）；重点讲透颜巷陋（颜回居陋巷不改其乐）、阮途穷（阮籍车迹所穷恸哭而返，穷＝尽头不是贫穷）两处典故，以及冀北辽东的地望对、濯足（沧浪之水浊兮可以濯我足）与打头风（迎面逆风）。六个韵脚同、童、翁、东、穷、风同归一东。落点：对的是字，见的是人品。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
