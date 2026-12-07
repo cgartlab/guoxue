@@ -15888,5 +15888,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1135-chun-ri-yuan-zhong-ying-qia-qia',
+        num: '1135',
+        title: '声律启蒙 · 二冬 · 春日园中莺恰恰',
+        subtitle: '声律启蒙课堂 · 第九课 · 二冬第一则收官 · 扇面对',
+        path: 'lessons/1135-chun-ri-yuan-zhong-ying-qia-qia/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第九课 · 上卷二冬第一则下半收官逐句精讲：「春日园中莺恰恰，秋天塞外雁雍雍。秦岭云横，迢递八千远路；巫山雨洗，嵯峨十二危峰。」讲透春日园中对秋天塞外的七言工整对：恰恰是黄莺啼声（杜甫「自在娇莺恰恰啼」），雍雍是大雁鸣声（《诗经》「雍雍鸣雁，旭日始旦」）。再讲「秦岭云横」出自韩愈《左迁至蓝关示侄孙湘》「云横秦岭家何在，雪拥蓝关马不前」，迢递＝遥远；巫山十二峰经雨洗而高峻，嵯峨＝山势高峻、危＝高。重点看「秦岭云横」对「巫山雨洗」、「迢递八千远路」对「嵯峨十二危峰」的扇面对——一三对、二四对。二冬第一则七个韵脚冬、钟、松、蛩、蜂、雍、峰至此齐全。落点：对的是字，见的是山河。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
