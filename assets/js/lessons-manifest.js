@@ -15874,5 +15874,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1134-chun-dui-xia-qiu-dui-dong',
+        num: '1134',
+        title: '声律启蒙 · 二冬 · 春对夏，秋对冬',
+        subtitle: '声律启蒙课堂 · 第八课 · 二冬第一则上半 · 四时对',
+        path: 'lessons/1134-chun-dui-xia-qiu-dui-dong/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第八课 · 上卷二冬第一则上半逐句精讲：「春对夏，秋对冬，暮鼓对晨钟。观山对玩水，绿竹对苍松。冯妇虎，叶公龙，舞蝶对鸣蛩。衔泥双紫燕，课蜜几黄蜂。」讲透春夏秋冬的四时对、暮鼓晨钟的报时对、观山玩水与绿竹苍松的景物对；再讲冯妇虎（《孟子·尽心下》，重操旧业）、叶公龙（刘向《新序·杂事》，表面爱好）两个典故，以及蛩（qióng，蟋蟀）、课蜜（采蜜）两组字词。重点看「衔泥双紫燕，课蜜几黄蜂」——动作、数量、颜色、鸟虫层层相对。五个韵脚冬、钟、松、蛩、蜂同属二冬。落点：对的是字，见的是四时。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
