@@ -16028,5 +16028,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1145-zhu-bu-qi-luan-ming-you-lan',
+        num: '1145',
+        title: '声律启蒙 · 三江 · 主簿栖鸾名有览',
+        subtitle: '声律启蒙课堂 · 第十九课 · 三江第三则收官 · 人才与境遇的典故对',
+        path: 'lessons/1145-zhu-bu-qi-luan-ming-you-lan/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第十九课 · 上卷三江第三则收官逐句精讲：「主簿栖鸾名有览，治中展骥姓惟庞。苏武牧羊，雪屡餐于北海；庄周活鲋，水必决于西江。」讲透四个人物典故：东汉仇览做小主簿而以德化民，王涣叹「枳棘非鸾凤所栖」；三国庞统初为耒阳令不理县务，鲁肃说「使处治中、别驾之任，始当展其骥足」；苏武出使匈奴被扣十九年，牧羊北海（今贝加尔湖），啮雪吞毡持节不屈；庄周借粮讲涸辙之鲋，「斗升之水」可活，「西江之水」反成空话。韵脚庞、羊、江全属三江。落点：才须其位，志见其难。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
