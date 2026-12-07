@@ -16056,5 +16056,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1147-ji-zhen-qiu-feng-neng-ying-hou',
+        num: '1147',
+        title: '声律启蒙 · 四支 · 几阵秋风能应候',
+        subtitle: '声律启蒙课堂 · 第二十一课 · 四支第一则收官 · 节候对与恩德典故',
+        path: 'lessons/1147-ji-zhen-qiu-feng-neng-ying-hou/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第二十一课 · 上卷四支第一则收官逐句精讲：「几阵秋风能应候，一犁春雨甚知时。智伯恩深，国士吞变形之炭；羊公德大，邑人竖堕泪之碑。」讲透秋风应候、春雨知时的节候对（一犁春雨指雨水透得够深，够犁一犁地）；智伯是春秋末晋国执政，被赵襄子所灭，家臣豫让漆身成癞、吞炭变哑为他报仇，「士为知己者死」即出于此，国士就指豫让；羊公是西晋羊祜（读 hù），镇守襄阳以德服人，死后百姓在岘山立碑，望碑莫不流涕，杜预称之为堕泪碑。韵脚时、碑全属四支。落点：风雨有信，人心不忘。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
