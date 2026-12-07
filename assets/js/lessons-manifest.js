@@ -15846,5 +15846,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1132-pin-dui-fu',
+        num: '1132',
+        title: '声律启蒙 · 一东 · 贫对富，塞对通',
+        subtitle: '声律启蒙课堂 · 第六课 · 一东第三则上半 · 颜色对',
+        path: 'lessons/1132-pin-dui-fu/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第六课 · 上卷一东第三则上半逐句精讲：「贫对富，塞对通，野叟对溪童。鬓皤对眉绿，齿皓对唇红。天浩浩，日融融，佩剑对弯弓。半溪流水绿，千树落花红。」讲透贫富境遇对、塞通出路对、野叟溪童老少对；再讲鬓皤（鬓发斑白）、眉绿（女子画眉）、齿皓（牙齿洁白）、唇红（嘴唇红润）四组容貌词。重点看天浩浩对日融融的叠字对、佩剑对弯弓的武备对，以及名句「半溪流水绿，千树落花红」——半溪对千树是数量对，流水绿对落花红是颜色对。一东第三则上半六个韵脚通、童、红、融、弓、红至此齐备。落点：对的是字，见的是颜色。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
