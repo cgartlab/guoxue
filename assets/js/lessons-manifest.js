@@ -15860,5 +15860,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1133-ye-du-yan-chuan',
+        num: '1133',
+        title: '声律启蒙 · 一东 · 野渡燕穿杨柳雨',
+        subtitle: '声律启蒙课堂 · 第七课 · 一东第三则收官 · 扇面对',
+        path: 'lessons/1133-ye-du-yan-chuan/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第七课 · 上卷一东第三则下半收官逐句精讲：「野渡燕穿杨柳雨，芳池鱼戏芰荷风。女子眉纤，额下现一弯新月；男儿气壮，胸中吐万丈长虹。」讲透野渡对芳池、燕穿对鱼戏、杨柳雨对芰荷风的七言工整对；再讲芰荷（菱叶与荷叶，芰读 jì）、眉纤（眉毛细弯）、一弯新月（女子弯眉）、万丈长虹（豪气如虹）四组字词。重点看「女子眉纤」对「男儿气壮」、「额下现一弯新月」对「胸中吐万丈长虹」的扇面对——隔句相对，柔对刚、细对壮。一东第三则八个韵脚通、童、红、融、弓、红、风、虹至此齐全，上卷一东三则全部读完。落点：对的是字，见的是气象。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
