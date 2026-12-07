@@ -15930,5 +15930,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1138-ren-dui-yi-rang-dui-gong',
+        num: '1138',
+        title: '声律启蒙 · 二冬 · 仁对义，让对恭',
+        subtitle: '声律启蒙课堂 · 第十二课 · 二冬第三则开篇 · 伦理与文才对',
+        path: 'lessons/1138-ren-dui-yi-rang-dui-gong/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第十二课 · 上卷二冬第三则开篇逐句精讲：「仁对义，让对恭，禹舜对羲农。雪花对云叶，芍药对芙蓉。陈后主，汉中宗，绣虎对雕龙。柳塘风淡淡，花圃月浓浓。」讲透仁义让恭的伦理对、禹舜羲农四位上古圣君、雪花云叶与芍药芙蓉的花木对；陈后主（陈叔宝昏庸亡国）对汉中宗（汉宣帝刘询中兴）是一昏一明的对照；绣虎出曹植七步成章（宋《类说》引《玉箱杂记》），雕龙出《史记·孟子荀卿列传》驺奭「雕龙奭」（后亦借指刘勰《文心雕龙》）；结尾柳塘花圃，淡淡对浓浓是叠字对。落点：对的是字，见的是人心。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
