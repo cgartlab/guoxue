@@ -15972,5 +15972,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1141-shi-zu-zhong-xing-yan-ma-wu',
+        num: '1141',
+        title: '声律启蒙 · 三江 · 世祖中兴延马武',
+        subtitle: '声律启蒙课堂 · 第十五课 · 三江第一则收官 · 人物与叠字对',
+        path: 'lessons/1141-shi-zu-zhong-xing-yan-ma-wu/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第十五课 · 上卷三江第一则收官逐句精讲：「世祖中兴延马武，桀王失道杀龙逄。秋雨潇潇，漫烂黄花都满径；春风袅袅，扶疏绿竹正盈窗。」讲透世祖刘秀中兴东汉、重用云台名将马武（延＝聘请任用），与夏桀失道、杀害直谏忠臣关龙逄（逄读 páng）的明君暴君对照；后半秋雨潇潇对春风袅袅，漫烂黄花对扶疏绿竹，都满径对正盈窗，是叠字景物对。承接上一课忠心利口的道理，这一课举历史与四时作证。七个韵脚窗、江、釭、幢、缸、邦、逄全属三江。落点：兴亡在人，四时在景。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
