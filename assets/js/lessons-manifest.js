@@ -16000,5 +16000,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1143-zhen-shang-dao-ge-xin-zhou-zhan',
+        num: '1143',
+        title: '声律启蒙 · 三江 · 阵上倒戈辛纣战',
+        subtitle: '声律启蒙课堂 · 第十七课 · 三江第二则收官 · 亡国典故与池塘春景',
+        path: 'lessons/1143-zhen-shang-dao-ge-xin-zhou-zhan/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第十七课 · 上卷三江第二则收官逐句精讲：「阵上倒戈辛纣战，道旁系剑子婴降。夏日池塘，出没浴波鸥对对；春风帘幕，往来营垒燕双双。」讲透两个亡国典故：牧野之战商纣王（帝辛）的军队阵前倒戈，刘邦入关秦王子婴素车白马、系颈道旁投降而秦亡；「倒戈」指掉转兵器攻打自己一方，「系剑」史书作「系颈以组」，一说「剑」为「颈」之误。后两句转入春景：出没是水中一浮一沉，营垒是燕子衔泥筑巢，鸥对对、燕双双都是成双的叠字对。韵脚降（读 xiáng，投降）、双全属三江。落点：兴亡有数，禽鸟无心。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
