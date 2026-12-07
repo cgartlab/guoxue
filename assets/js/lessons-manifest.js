@@ -15804,5 +15804,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1129-sheng-lv-liang-an-xiao-yan',
+        num: '1129',
+        title: '声律启蒙 · 一东 · 两岸晓烟杨柳绿',
+        subtitle: '声律启蒙课堂 · 第三课 · 一东第一则收尾 · 扇面对',
+        path: 'lessons/1129-sheng-lv-liang-an-xiao-yan/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第三课 · 上卷一东第一则收尾四句逐句精讲：「两岸晓烟杨柳绿，一园春雨杏花红。两鬓风霜，途次早行之客；一蓑烟雨，溪边晚钓之翁。」讲清绿对红的颜色对、两岸对一园的数字对；重点讲透骈体文特有的「扇面对」——两鬓风霜对一蓑烟雨、途次早行之客对溪边晚钓之翁，隔句相对。字词：晓烟＝清晨如烟的雾气、途次＝途中停留、蓑＝草编雨衣、翁＝老人；一东第一则八个韵脚风、空、虫、弓、东、宫、红、翁至此齐全。落点：对的是字，见的人间。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
