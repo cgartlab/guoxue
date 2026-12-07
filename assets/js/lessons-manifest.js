@@ -16070,5 +16070,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1148-xing-dui-zhi-su-dui-chi',
+        num: '1148',
+        title: '声律启蒙 · 四支 · 行对止，速对迟',
+        subtitle: '声律启蒙课堂 · 第二十二课 · 四支第二则开篇 · 反义对与汾水鼎',
+        path: 'lessons/1148-xing-dui-zhi-su-dui-chi/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第二十二课 · 上卷四支第二则开篇逐句精讲：「行对止，速对迟，舞剑对围棋。花笺对草字，竹简对毛锥。汾水鼎，岘山碑，虎豹对熊罴。花开红锦绣，水漾碧琉璃。」讲透反义对（行止、速迟、动与静）；文房四样花笺（精美笺纸）、草字（草书）、竹简（纸前的书）、毛锥（毛笔别称）；两件重器——汾水鼎是汉武帝在汾阴得宝鼎、因改元元鼎，岘山碑即上一课的羊祜堕泪碑；熊罴（读 pí）是棕熊；「花开红锦绣，水漾碧琉璃」用锦绣、琉璃两物写活红与碧。韵脚迟、棋、锥、碑、罴、璃全属四支。落点：一动一静，一重一轻。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
