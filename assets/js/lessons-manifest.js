@@ -16112,5 +16112,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1151-zhang-jun-ceng-wei-huai-shu-fu',
+        num: '1151',
+        title: '声律启蒙 · 四支 · 张骏曾为槐树赋',
+        subtitle: '声律启蒙课堂 · 第二十五课 · 四支第三则收官 · 一斑之豹与五总之龟',
+        path: 'lessons/1151-zhang-jun-ceng-wei-huai-shu-fu/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第二十五课 · 上卷四支第三则收官逐句精讲：「张骏曾为槐树赋，杜陵不作海棠诗。晋士特奇，可比一斑之豹；唐儒博识，堪为五总之龟。」讲透四个典故——《槐树赋》是前凉张骏从秦陇移栽槐树皆死、后酒泉宫西北隅生槐，李暠（字玄盛）感而作赋，课件据《晋书》说明原文归之张骏的出入；杜陵即杜甫，宋王禹偁《诗话》说其母名海棠故避讳不作海棠诗，陆游疑为失传；一斑之豹出《世说新语·方正》王献之幼年看樗蒲（chū pú）断胜负，门生讥其「管中窥豹，时见一斑」；五总龟出《新唐书·殷践猷传》，贺知章号殷践猷为五总龟，谓龟千年五聚、问无不知。韵脚诗、龟全属四支。落点：写与不写，皆是学问。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
