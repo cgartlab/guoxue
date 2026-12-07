@@ -16140,5 +16140,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1153-xia-shu-ke-si-qi-shi-zhen',
+        num: '1153',
+        title: '声律启蒙 · 五微 · 夏暑客思欹石枕',
+        subtitle: '声律启蒙课堂 · 第二十七课 · 五微第一则后半 · 五微其一读完',
+        path: 'lessons/1153-xia-shu-ke-si-qi-shi-zhen/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第二十七课 · 上卷五微第一则后半逐句精讲：「夏暑客思欹石枕，秋寒妇念寄边衣。春水才深，青草岸边渔父去；夕阳半落，绿莎原上牧童归。」讲透几处来历——「欹」读 qī，是斜靠，石枕是古人夏日取凉的石制枕头；「寄边衣」即秋日寄征衣，李白《子夜吴歌》「长安一片月，万户捣衣声」，陈玉兰《寄外征衣》「寒到君边衣到无」皆咏此事；「渔父」的父读 fǔ，是对老年男子的尊称，春水上涨鱼正肥，语本张志和《渔歌子》「桃花流水鳜鱼肥」；「绿莎」的莎读 suō，即莎草；牧童归去语本雷震《村晚》「牧童归去横牛背，短笛无腔信口吹」。韵脚衣、归全属五微。落点：远的有人念，近的有人归。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
