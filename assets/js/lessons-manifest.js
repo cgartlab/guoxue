@@ -15790,5 +15790,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1128-sheng-lv-shang-juan-yi-dong',
+        num: '1128',
+        title: '声律启蒙 · 上卷一东 · 云对雨，雪对风',
+        subtitle: '声律启蒙课堂 · 第二课 · 上卷一东第一段 · 逐句精讲',
+        path: 'lessons/1128-sheng-lv-shang-juan-yi-dong/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第二课 · 上卷一东第一段逐句精讲：「云对雨，雪对风，晚照对晴空。来鸿对去燕，宿鸟对鸣虫。三尺剑，六钧弓，岭北对江东。人间清暑殿，天上广寒宫。」逐层拆开十对对语：天地、禽虫、兵器、方位、宫殿；六个韵脚风、空、虫、弓、东、宫同归一东；讲透三尺剑（刘邦提三尺剑取天下）、六钧弓（鲁国勇士颜高之弓六钧）、清暑殿（洛阳宫殿）、广寒宫（唐明皇游月宫见「广寒清虚之府」）四处典故。落点：对的是字，见的是天地。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
