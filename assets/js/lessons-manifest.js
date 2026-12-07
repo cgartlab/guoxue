@@ -16084,5 +16084,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1149-qu-fu-yin-tan-lin-she-zao',
+        num: '1149',
+        title: '声律启蒙 · 四支 · 去妇因探邻舍枣',
+        subtitle: '声律启蒙课堂 · 第二十三课 · 四支第二则收官 · 廉洁典故与声画对',
+        path: 'lessons/1149-qu-fu-yin-tan-lin-she-zao/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第二十三课 · 上卷四支第二则收官逐句精讲：「去妇因探邻舍枣，出妻为种后园葵。笛韵和谐，仙管恰从云里降；橹声咿轧，渔舟正向雪中移。」讲透两个廉洁典故——《汉书·王吉传》王吉因妻子摘了邻家垂进院里的枣而休妻，东邻欲砍树、邻里劝解复还；《史记·循吏列传》公仪休为鲁相，食葵而美遂拔园葵、见妻织布好而休妻燔机，为的是不与民争利。后两句转写声与画：笛韵和谐用杜甫「半入江风半入云」之意，仙管指笛；橹声咿轧是摇橹的响声，渔舟向雪中移。特别辨音：「降」此处读 jiàng（从云里落下），与第三课「子婴降」读 xiáng 不同。韵脚葵、移全属四支。落点：守得住规矩，写得出画境。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
