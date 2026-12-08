@@ -16476,5 +16476,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1177-meng-xun-wen-gong-tan-xing-shan',
+        num: '1177',
+        title: '声律启蒙 · 九佳 · 孟训文公谈性善',
+        subtitle: '声律启蒙课堂 · 第五十一课 · 九佳 · 圣贤传心琴雁传意',
+        path: 'lessons/1177-meng-xun-wen-gong-tan-xing-shan/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第五十一课 · 《声律启蒙·九佳》其一后半段逐句精讲——「孟训文公谈性善，颜师孔子问心斋。缓抚琴弦，像流莺而并语；斜排筝柱，类过雁之相挨。」承接上一课。孟训文公出《孟子·滕文公上》：滕文公为太子时过宋见孟子，孟子道性善、言必称尧舜；颜师孔子问心斋出《庄子·人间世》：心斋是排除思虑欲望、保持心境清净空明。缓抚琴弦如流莺并语写声音，斜排筝柱如过雁相挨写样子。落点：圣贤传心，琴雁传意——读书要读出弦外之音。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
