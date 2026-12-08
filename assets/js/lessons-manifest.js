@@ -16490,5 +16490,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1178-feng-dui-jian-deng-dui-cha',
+        num: '1178',
+        title: '声律启蒙 · 九佳 · 丰对俭等对差',
+        subtitle: '声律启蒙课堂 · 第五十二课 · 九佳 · 物质从俭精神从丰',
+        path: 'lessons/1178-feng-dui-jian-deng-dui-cha/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第五十二课 · 《声律启蒙·九佳》其二前半段逐句精讲——「丰对俭，等对差，布袄对荆钗。雁行对鱼阵，榆塞对兰崖。挑荠女，采莲娃，菊径对苔阶。诗成六义备，乐奏八音谐。」承接上一课。丰俭等差写贫富，布袄荆钗写服物（荆钗布裙是贫家女子的朴素装束）；雁行鱼阵写队伍，榆塞兰崖写关山；挑荠采莲、菊径苔阶写乡野小景；诗成六义备出《诗经》，六义为风雅颂赋比兴，乐奏八音谐，八音为金石丝竹匏土革木。对仗层层相对，从日用写到诗乐。落点：物质从俭，精神从丰——日子可以朴素，心里要有诗乐。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
