@@ -16266,5 +16266,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1162-jun-dui-fu-wei-dui-wu',
+        num: '1162',
+        title: '七虞 · 君对父，魏对吴',
+        subtitle: '声律启蒙课堂 · 第三十六课 · 七虞开篇 · 文能赋两都，武能图八阵',
+        path: 'lessons/1162-jun-dui-fu-wei-dui-wu/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第三十六课 · 七虞开篇（换韵第二课）逐句精讲——「君对父，魏对吴，北岳对西湖。菜蔬对茶饭，苣笋对菖蒲。梅花数，竹叶符，廷议对山呼。两都班固赋，八阵孔明图。」此段出《笠翁对韵·上卷七虞》第四段，两书同押七虞，故接着这一韵讲。北岳为恒山，西湖在杭州，一山一水、一北一西；苣笋即莴笋，菖蒲为水边之草、端午悬门；梅花数为古占法，相传出邵雍；竹叶符即汉代竹使符，竹箭五枚刻字，半留京师半付郡守；廷议为朝堂议事，山呼为叩头三呼万岁；两都指长安与洛阳，班固作《两都赋》；八阵为诸葛亮八阵图，杜甫「功盖三分国，名成八阵图」。韵脚吴、湖、蒲、符、呼、图全属七虞。落点：文能赋两都，武能图八阵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
