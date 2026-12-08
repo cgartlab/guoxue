@@ -16280,5 +16280,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1163-tian-qing-zi-jing-tang-xia-mao',
+        num: '1163',
+        title: '七虞 · 田庆紫荆堂下茂',
+        subtitle: '声律启蒙课堂 · 第三十七课 · 七虞第四段后半 · 树随人枯，人随志归',
+        path: 'lessons/1163-tian-qing-zi-jing-tang-xia-mao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第三十七课 · 七虞第四段后半逐句精讲——「田庆紫荆堂下茂，王裒青柏墓前枯。出塞中郎，羝有乳时归汉室；质秦太子，马生角日返燕都。」此段出《笠翁对韵·上卷七虞》第四段后半，与上一课（1162）同段。田庆紫荆用《续齐谐记》田真三兄弟分家、堂前紫荆一夜枯死、不分则复荣事，是「悌」；王裒青柏用《晋书·孝友传》王裒痛父非命、终身不西向坐、母畏雷而每雷至墓泣、攀柏悲号树为之枯事，是「孝」；出塞中郎为苏武，匈奴使牧羝、言「羝乳乃得归」，留十九年须发尽白；质秦太子为燕太子丹质于秦，秦王言「马生角乃得归」，丹仰天叹而马为生角，出《燕丹子》。韵脚枯、都属七虞，与前十句六韵合计八个：吴、湖、蒲、符、呼、图、枯、都。落点：树随人枯，人随志归。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
