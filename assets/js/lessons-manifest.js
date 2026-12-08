@@ -16448,5 +16448,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1175-gao-huang-mie-xiang-ping-san-jie',
+        num: '1175',
+        title: '笠翁对韵 · 二冬 · 高皇灭项凭三杰',
+        subtitle: '声律启蒙课堂 · 第四十九课 · 笠翁对韵 · 兴亡有道人情相通',
+        path: 'lessons/1175-gao-huang-mie-xiang-ping-san-jie/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第四十九课 · 《笠翁对韵·上平二冬》其三逐句精讲——「高皇灭项凭三杰，虞帝承尧殛四凶。内苑佳人，满地风光愁不尽；边关过客，连天烟草憾无穷。」高皇是刘邦，依靠张良、萧何、韩信三杰灭项羽；虞帝是舜，继承尧位后惩办共工、驩兜、三苗、鲧四凶，殛读 jí 是诛杀。对仗：高皇对虞帝、灭项对承尧、凭对殛、三杰对四凶；内苑佳人对边关过客、满地风光对连天烟草、愁不尽对憾无穷。「烟草」指如烟春草，不是烟叶。落点：兴亡有道，人情相通——读对韵，也读历史和人生。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
