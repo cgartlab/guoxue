@@ -16462,5 +16462,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1176-he-dui-hai-han-dui-huai',
+        num: '1176',
+        title: '声律启蒙 · 九佳 · 河对海汉对淮',
+        subtitle: '声律启蒙课堂 · 第五十课 · 九佳 · 大处看山河小处看世风',
+        path: 'lessons/1176-he-dui-hai-han-dui-huai/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第五十课 · 《声律启蒙·九佳》其一逐句精讲——「河对海，汉对淮，赤岸对朱崖。鹭飞对鱼跃，宝钿对金钗。鱼圉圉，鸟喈喈，草履对芒鞋。古贤尝笃厚，时辈喜诙谐。」河对海是大小相对，汉对淮是汉水淮河两条水名相对，赤岸对朱崖是颜色加地形相对；鹭飞对鱼跃是天上对水中，宝钿对金钗是头饰相对（钿读 diàn）；圉圉读 yǔ 出《孟子》写鱼初放时困而未舒，喈喈读 jiē 出《诗经》写鸟鸣和谐；草履芒鞋都是草鞋，苏轼有「竹杖芒鞋轻胜马」；笃厚是忠厚实在，诙谐是风趣幽默。落点：大处看山河，小处看世风——对子里有天地，也有人情。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
