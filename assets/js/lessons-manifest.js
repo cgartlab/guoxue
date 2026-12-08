@@ -16238,5 +16238,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1160-lin-dui-feng-bie-dui-yu',
+        num: '1160',
+        title: '声律启蒙 · 六鱼 · 麟对凤，鳖对鱼',
+        subtitle: '声律启蒙课堂 · 第三十四课 · 六鱼其三开篇 · 兽有灵，人亦有灵',
+        path: 'lessons/1160-lin-dui-feng-bie-dui-yu/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第三十四课 · 上卷六鱼第三则开篇逐句精讲——「麟对凤，鳖对鱼，内史对中书。犁锄对耒耜，畎浍对郊墟。犀角带，象牙梳，驷马对安车。青衣能报赦，黄耳解传书。」麟凤为四灵之二，鳖鱼为水族寻常，一虚一实；内史、中书皆掌文书之官；耒耜为上古农具，耒是木柄、耜是锹头，犁即由其演变而来；畎浍是田间沟渠，郊墟是城外废址；犀角带以材质分官阶，象牙梳为妇人妆具；驷马是四马之车，安车是一马坐乘、蒲轮征贤；「青衣报赦」用前秦苻坚事——大苍蝇集于笔端，长安市中忽有青衣小儿呼「官今大赦」，须臾不见；「黄耳传书」用陆机事，以竹筒系犬颈，往返洛阳吴中。韵脚鱼、书、墟、梳、车（jū）、书全属六鱼。落点：兽有灵，人亦有灵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
