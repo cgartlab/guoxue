@@ -16252,5 +16252,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1161-ting-pan-you-ren-chi-duan-jian',
+        num: '1161',
+        title: '声律启蒙 · 六鱼 · 庭畔有人持短剑',
+        subtitle: '声律启蒙课堂 · 第三十五课 · 六鱼其三收官 · 水能骇人，山能容人',
+        path: 'lessons/1161-ting-pan-you-ren-chi-duan-jian/index.html',
+        grade: '小学中高年级',
+        description: '《声律启蒙》第三十五课 · 上卷六鱼第三则后半逐句精讲——六鱼其三收官：「庭畔有人持短剑，门前无客曳长裾。波浪拍船，骇舟人之水宿；峰峦绕舍，乐隐者之山居。」「持短剑」用《史记·刺客列传》荆轲事，匕首卷于督亢图中，图穷而匕首见；「曳长裾」用《汉书·贾邹枚路传》邹阳《上吴王书》「何王之门不可曳长裾乎」，此联反用其义——主不贤明，故门前无客；裾读 jū，衣襟后摆；「骇」「乐」皆使动用法，一使舟人惊，一使隐者乐；「水宿」为在船上过夜，「山居」为山中之居。韵脚裾、居属六鱼。六鱼其三八句八韵至此读完。落点：水能骇人，山能容人。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
