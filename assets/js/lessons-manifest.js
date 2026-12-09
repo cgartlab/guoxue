@@ -16504,5 +16504,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1179-zao-lv-li-ai-qin-fa-ku',
+        num: '1179',
+        title: '声律启蒙 · 九佳 · 造律吏哀秦法酷',
+        subtitle: '声律启蒙课堂 · 第五十三课 · 九佳 · 读历史读自然',
+        path: 'lessons/1179-zao-lv-li-ai-qin-fa-ku/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第五十三课 · 《声律启蒙·九佳》其二后半段逐句精讲——「造律吏哀秦法酷，知音人说郑声哇。天欲飞霜，塞上有鸿行已过；云将作雨，庭前多蚁阵先排。」承接上一课。造律吏哀秦法酷：汉高祖约法三章、萧何制律，法要严明更要合情；知音人说郑声哇：郑声是郑国歌谣，孔子「恶郑声之乱雅乐也」，哇指淫靡乐声；天欲飞霜写鸿雁南飞报霜，云将作雨写蚂蚁列队报雨，都是物候先知。落点：从历史懂分寸，从自然见先兆——做个明白人。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
