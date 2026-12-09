@@ -16574,5 +16574,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1184-sha-dui-shui-huo-dui-hui',
+        num: '1184',
+        title: '声律启蒙 · 十灰 · 沙对水火对灰',
+        subtitle: '声律启蒙课堂 · 第五十八课 · 十灰 · 一春一秋各有开法',
+        path: 'lessons/1184-sha-dui-shui-huo-dui-hui/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第五十八课 · 《声律启蒙·十灰》其二前半段逐句精讲——「沙对水，火对灰，雨雪对风雷。书淫对传癖，水浒对岩隈。歌旧曲，酿新醅，舞馆对歌台。春棠经雨放，秋菊傲霜开。」十灰其二开篇。沙由水积、灰由火生，是相因对，不是反义；雨雪风雷同属天象，雨对风、雪对雷字字相配；书淫是晋皇甫谧读书废寝忘食之号，传癖是杜预自称有《左传》癖并撰集解，一泛一专，「淫」为沉溺，「传」读 zhuàn；浒读 hǔ 指水边，隈读 wēi 指山曲，水浒对岩隈一水一山；歌旧曲对酿新醅，一旧一新，醅 pēi 为未滤之酒；舞馆对歌台，一内一外；末联春棠经雨而放、秋菊傲霜而开，一顺一逆、一春一秋。落点：顺境里开花，逆境里也开花。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
