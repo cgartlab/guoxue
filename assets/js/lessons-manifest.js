@@ -16532,5 +16532,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1181-ma-shou-bu-rong-gu-zhu-kou',
+        num: '1181',
+        title: '声律启蒙 · 九佳 · 马首不容孤竹扣',
+        subtitle: '声律启蒙课堂 · 第五十五课 · 九佳 · 刚骨与华彩',
+        path: 'lessons/1181-ma-shou-bu-rong-gu-zhu-kou/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第五十五课 · 《声律启蒙·九佳》其三后半段逐句精讲——「马首不容孤竹扣，车轮终就洛阳埋。朝宰锦衣，贵束乌犀之带；宫人宝髻，宜簪白燕之钗。」承接上一课。前两句两个典故：伯夷叔齐扣马谏周武王，谏不被纳，后隐首阳山采薇不食周粟而死；东汉张纲埋车轮于洛阳都亭，曰「豺狼当路，安问狐狸」，弹劾梁冀，「埋轮」成为刚直敢言的代称。后两句转写富贵仪容：朝宰锦衣，贵在系正乌犀带，衣冠正才有朝堂体面；宫人宝髻，宜簪白燕钗，神女玉钗化燕飞去，极言珍贵。乌对白、犀对燕、带对钗，全段最工一副对。落点：有骨气的文章，才配得上锦衣玉带。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
