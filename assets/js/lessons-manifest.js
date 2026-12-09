@@ -16518,5 +16518,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1180-cheng-dui-shi-xiang-dui-jie',
+        num: '1180',
+        title: '声律启蒙 · 九佳 · 城对市巷对街',
+        subtitle: '声律启蒙课堂 · 第五十四课 · 九佳 · 一半烟火一半书香',
+        path: 'lessons/1180-cheng-dui-shi-xiang-dui-jie/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第五十四课 · 《声律启蒙·九佳》其三前半段逐句精讲——「城对市，巷对街，破屋对空阶。桃枝对桂叶，砌蚓对墙蜗。梅可望，橘堪怀，季路对高柴。花藏沽酒市，竹映读书斋。」承接上一课。城是筑墙聚居的都邑，市是集中交易的场所，合称城市；巷窄街宽；破屋空阶写人去楼空的冷落；砌读 qì 指石阶，砌蚓是台阶缝里的蚯蚓，墙蜗是墙上的蜗牛；梅可望用曹操望梅止渴典，橘堪怀用陆绩六岁怀橘遗亲典，一写渴一写孝；季路即子路仲由，性刚勇，高柴字子羔，性谨厚，都是孔子弟子，《论语·先进》「柴也愚，由也喭」；花藏沽酒市写市井烟火，竹映读书斋写书斋清雅。落点：市井有烟火，书斋有清香——一半人间，一半书香。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
