@@ -16616,5 +16616,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1187-yuan-liang-nan-chuang-jin-ri-ao',
+        num: '1187',
+        title: '声律启蒙 · 十灰 · 元亮南窗今日傲',
+        subtitle: '声律启蒙课堂 · 第六十一课 · 十灰 · 各有各的安稳',
+        path: 'lessons/1187-yuan-liang-nan-chuang-jin-ri-ao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第六十一课 · 《声律启蒙·十灰》其三后半段逐句精讲——「元亮南窗今日傲，孙弘东阁几时开。平展青茵，野外茸茸软草；高张翠幄，庭前郁郁凉槐。」十灰其三收尾，十灰全则读完。元亮是陶潜的字，辞彭泽令归家作《归去来兮辞》「倚南窗以寄傲，审容膝之易安」，傲是自得不低头，不是傲慢，「今日」点出昨天弯腰今天直腰；孙弘即公孙弘，少年海边放猪、四十余学《春秋》，官至汉武帝丞相封平津侯，开东阁延纳贤士、俸禄尽以养客，几时开是反问带叹，一关一开、退不必羞进不必骄。后两句写景：青茵是草地平铺如绿席，茵读 yīn；翠幄是槐荫高张如绿帐，幄读 wò；平展向下、高张向上，一底一顶，茸茸写软、郁郁写密。句式七七四六四六。落点：各有各的安稳。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
