@@ -16644,5 +16644,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1189-ye-shao-yan-teng-hong-shuo-shuo',
+        num: '1189',
+        title: '声律启蒙 · 十一真 · 野烧焰腾红烁烁',
+        subtitle: '声律启蒙课堂 · 第六十三课 · 十一真 · 看得真切才写得出',
+        path: 'lessons/1189-ye-shao-yan-teng-hong-shuo-shuo/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第六十三课 · 《声律启蒙·十一真》其一后半段逐句精讲——「野烧焰腾红烁烁，溪流波皱碧粼粼。行无踪，居无庐，颂成酒德；动有时，藏有节，论著钱神。」十一真其一收尾。前两句写景：野烧即野地之火，古时烧荒烧山，火无定形只写颜色与闪动，烁读 shuò；波皱之「皱」把看不见的风写进水里，碧是水色、粼粼读 lín 是水光，先形后光。后两句写物各系一文：行无踪居无庐出刘伶《酒德颂》「行无辙迹，居无室庐，幕天席地，纵意所如」，颂的是不受拘束的自在；动有时藏有节出鲁褒《钱神论》「动静有时，行藏有节」，钱外圆内方号孔方兄，名义立传实则讥世。一颂一论、一忘一忙，文体与文意都成对。落点：看得真切，才写得出。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
