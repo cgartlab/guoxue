@@ -17051,5 +17051,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1218-qing-dui-yu-di-dui-tian',
+        num: '1218',
+        title: '声律启蒙 · 下卷一先 · 晴对雨地对天',
+        subtitle: '声律启蒙课堂 · 第九十二课 · 下卷开篇 · 天地山川与郏鄏武城',
+        path: 'lessons/1218-qing-dui-yu-di-dui-tian/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第九十二课 · 《声律启蒙·下卷一先》其一开篇逐句精讲——「晴对雨，地对天，天地对山川。山川对草木，赤壁对青田。郏鄏鼎，武城弦，木笔对苔钱。金城三月柳，玉井九秋莲。」这是上卷十五韵讲完之后，下卷开头的第一课：先晴雨天地，再山川草木，由眼前所见一步步对到典故与名物。郏鄏鼎＝周成王定鼎东都洛邑，武城弦＝子游任武城宰以礼乐教化，孔子闻弦歌而笑「割鸡焉用牛刀」；木笔＝花苞像笔尖的辛夷，苔钱＝圆如铜钱的青苔。金城柳的典故出《世说新语》桓温见旧柳十围叹「木犹如此，人何以堪」；玉井莲出韩愈「太华峰头玉井莲，开花十丈藕如船」。韵脚天、川、田、弦、钱、莲押下平一先。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
