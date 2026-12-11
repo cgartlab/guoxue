@@ -17093,5 +17093,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1221-bai-yu-pin-hui-xian-ke-zuo',
+        num: '1221',
+        title: '声律启蒙 · 下卷一先 · 白羽频挥闲客坐',
+        subtitle: '声律启蒙课堂 · 第九十五课 · 其二收尾 · 羊角风与鸭头波',
+        path: 'lessons/1221-bai-yu-pin-hui-xian-ke-zuo/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第九十五课 · 《声律启蒙·下卷一先》其二后半段逐句精讲——「白羽频挥闲客坐，乌纱半坠醉翁眠。野店几家，羊角风摇沽酒旆；长川一带，鸭头波泛卖鱼船。」白羽扇出晋陆机《羽扇赋》，诸葛亮常摇白羽扇；乌纱是官员戴的黑纱帽，阮籍醉卧邻妇侧、乌纱半坠（《世说新语·任诞》）。羊角是盘旋而上的旋风，出《庄子·逍遥游》「抟扶摇羊角而上者九万里」；旆读 pèi 是旗，古人酒店挂酒旗招客；鸭头形容水色深绿，李白「遥看汉水鸭头绿」。韵脚眠、船押下平一先。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
