@@ -17037,5 +17037,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1217-shang-juan-shi-wu-yun-zong-jie',
+        num: '1217',
+        title: '声律启蒙 · 上卷十五韵总结',
+        subtitle: '声律启蒙课堂 · 第九十一课 · 一东到十五删 · 四十五则一张网',
+        path: 'lessons/1217-shang-juan-shi-wu-yun-zong-jie/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第九十一课 · 《声律启蒙》上卷十五韵总结课——上卷从「一东」到「十五删」共十五个平声韵，每韵三则（其一其二其三），合计四十五则。本课把十五韵的次序、每韵开头的三字对、押韵的规矩、对仗的阶梯、上卷的典故与名句一次串起来，帮学生把散着念过的四十五则连成一张网。十五韵依次是：一东、二冬、三江、四支、五微、六鱼、七虞、八齐、九佳、十灰、十一真、十二文、十三元、十四寒、十五删。押韵三规矩：韵脚落在句末、都用平声、一则之内一韵到底。对仗由短到长：二字对、三字对、五字对、七字对，最后收在四字加七字的长联。名句如「两岸晓烟杨柳绿，一园春雨杏花红」「女子眉纤，额下现一弯新月；男儿气壮，胸中吐万丈长虹」。学完上卷，接下去是下卷开头「一先」：晴对雨，地对天。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
