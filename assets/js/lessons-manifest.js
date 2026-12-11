@@ -17023,5 +17023,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1216-xiao-jiang-pao-pi-ren-gui-bai',
+        num: '1216',
+        title: '声律启蒙 · 十五删 · 骁将袍披仁贵白',
+        subtitle: '声律启蒙课堂 · 第九十课 · 十五删 · 白袍将军与空亭风月',
+        path: 'lessons/1216-xiao-jiang-pao-pi-ren-gui-bai/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第九十课 · 《声律启蒙·十五删》其三后半段逐句精讲——「骁将袍披仁贵白，小儿衣着老莱斑。茅舍无人，难却尘埃生榻上；竹亭有客，尚留风月在窗间。」骁将是勇猛的将领，仁贵是唐代薛仁贵，征辽东时一身白袍冲阵，唐太宗称为「白衣先锋」，民间叫他「白袍小将」；后来三箭定天山，军中唱「将军三箭定天山，壮士长歌入汉关」。老莱是春秋楚国的老莱子，七十岁还穿五彩衣在父母跟前嬉戏，跌倒学婴儿啼哭，就是二十四孝里的「老莱娱亲」；这一课与上一课「老莱新爱着衣斑」是同一典故的两种写法。茅舍无人，难却尘埃生榻上，写人去屋空的荒寂；竹亭有客，尚留风月在窗间，写客来境雅的清欢。一无一有、一尘一月，落点是境由人定。韵脚斑、间押上平十五删，十五删三则到此讲齐。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
