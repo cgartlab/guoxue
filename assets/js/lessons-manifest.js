@@ -16883,5 +16883,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1206-you-jiu-ruan-diao-xi-yong-jie',
+        num: '1206',
+        title: '声律启蒙 · 十四寒 · 有酒阮貂奚用解',
+        subtitle: '声律启蒙课堂 · 第八十课 · 十四寒 · 穷达感慨与胸中丘壑',
+        path: 'lessons/1206-you-jiu-ruan-diao-xi-yong-jie/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第八十课 · 《声律启蒙·十四寒》其一后半段暨全则收官逐句精讲——「有酒阮貂奚用解，无鱼冯铗必须弹。丁固梦松，柯叶忽然生腹上；文郎画竹，枝梢倏尔长毫端。」前两句用名士典故相对：阮貂说东晋阮孚解金貂换酒、有酒便不必再解；冯铗说战国冯谖弹剑铗而歌「长铗归来乎！食无鱼」，铗读 jiá 是剑柄，有酒对无鱼、奚用解对必须弹，一洒脱一直率。后两句四六相对：丁固梦松出三国吴，梦松生腹上，拆字「松」为十八公，十八年后果官至司徒；文郎画竹说北宋文同（文与可），苏轼记其「画竹必先得成竹于胸中」，即胸有成竹，倏尔是忽然、毫端是笔尖。句式七七、四六四六，韵脚弹、端押十四寒。落点：一副对子里，有穷达的感慨，也有胸中的丘壑。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
