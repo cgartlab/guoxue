@@ -16911,5 +16911,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1208-yang-liu-lv-zhe-yuan-liang-zhai',
+        num: '1208',
+        title: '声律启蒙 · 十四寒 · 杨柳绿遮元亮宅',
+        subtitle: '声律启蒙课堂 · 第八十二课 · 十四寒 · 文人清雅与天地澄明',
+        path: 'lessons/1208-yang-liu-lv-zhe-yuan-liang-zhai/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第八十二课 · 《声律启蒙·十四寒》其二后半段暨全则收官逐句精讲——「杨柳绿遮元亮宅，杏花红映仲尼坛。江水流长，环绕似青罗带；海蟾轮满，澄明如白玉盘。」前两句写两位人物：元亮是陶渊明，宅边有五柳、自号五柳先生，故「杨柳绿遮元亮宅」；仲尼是孔子，讲学处名杏坛，故「杏花红映仲尼坛」，一隐士一圣人、一柳一杏相对。后两句四六写景：江水流长、环绕如青罗带，化用韩愈「江作青罗带，山如碧玉簪」；海蟾是月亮的别称（月中有蟾蜍），轮满即月圆，澄明如白玉盘，用李白「小时不识月，呼作白玉盘」。句式七七、四六四六，韵脚坛、盘押十四寒。落点：对子里有文人的清雅，也有天地的澄明。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
