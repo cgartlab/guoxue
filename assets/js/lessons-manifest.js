@@ -17079,5 +17079,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1220-qian-dui-hou-hou-dui-xian',
+        num: '1220',
+        title: '声律启蒙 · 下卷一先 · 前对后后对先',
+        subtitle: '声律启蒙课堂 · 第九十四课 · 其二开篇 · 莺簧蝶板与击磬韦编',
+        path: 'lessons/1220-qian-dui-hou-hou-dui-xian/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第九十四课 · 《声律启蒙·下卷一先》其二前半段逐句精讲——「前对后，后对先，众丑对孤妍。莺簧对蝶板，虎穴对龙渊。击石磬，观韦编，鼠目对鸢肩。春园花柳地，秋沼芰荷天。」妍读 yán 是美好，孤妍就是独秀的美人；莺簧＝黄莺鸣声婉转如笙簧，蝶板＝蝴蝶振翅如拍板；虎穴出「不入虎穴，焉得虎子」，龙渊是剑名（龙泉剑），也是龙藏深潭。击石磬＝孔子在卫国击磬，隐者从磬声听出心事；观韦编＝孔子读《易》韦编三绝；鼠目＝目光短浅（李揆讥元载「獐头鼠目」），鸢肩＝双肩上耸如鹰（岑文本称马周「火色鸢肩必速贵」）。春园花柳对秋沼芰荷，芰荷是菱与荷。韵脚先、妍、渊、编、肩、天押下平一先。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
