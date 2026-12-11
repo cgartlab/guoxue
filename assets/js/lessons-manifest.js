@@ -16925,5 +16925,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1209-heng-dui-shu-zhai-dui-kuan',
+        num: '1209',
+        title: '声律启蒙 · 十四寒 · 横对竖窄对宽',
+        subtitle: '声律启蒙课堂 · 第八十三课 · 十四寒 · 从一字对到五字对',
+        path: 'lessons/1209-heng-dui-shu-zhai-dui-kuan/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第八十三课 · 《声律启蒙·十四寒》其三前半段逐句精讲——「横对竖，窄对宽，黑志对弹丸。朱帘对画栋，彩槛对雕栏。春既老，夜将阑，百辟对千官。怀仁称足足，抱义美般般。」四组对由短到长：一字对（横竖、窄宽）＋三字对（黑志弹丸）＋二字对（朱帘画栋、彩槛雕栏）＋三字对（春既老夜将阑）＋二字对（百辟千官）＋五字对（怀仁足足、抱义般般）。黑志是黑痣、弹丸是泥丸，都比喻面积很小；朱帘画栋彩槛雕栏写建筑华美；春老夜阑写时光将尽，百辟千官写朝中众官；足足是雌凤鸣声代指凤凰，般般是麒麟斑斓花纹代指麒麟，一凤一麟都是仁兽。韵脚宽、丸、栏、官、般押十四寒。落点：对子从一字对到五字，越对越长；怀仁抱义，才是里头最看重的。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
