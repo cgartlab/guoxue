@@ -16869,5 +16869,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1205-duo-dui-shao-yi-dui-nan',
+        num: '1205',
+        title: '声律启蒙 · 十四寒 · 多对少易对难',
+        subtitle: '声律启蒙课堂 · 第七十九课 · 十四寒 · 一副对子写江山与小景',
+        path: 'lessons/1205-duo-dui-shao-yi-dui-nan/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第七十九课 · 《声律启蒙·十四寒》其一前半段逐句精讲——「多对少，易对难，虎踞对龙蟠。龙舟对凤辇，白鹤对青鸾。风淅淅，露漙漙，绣毂对雕鞍。鱼游荷叶沼，鹭立蓼花滩。」开篇三组三字对，虎踞龙蟠用诸葛亮评金陵「钟山龙蟠，石头虎踞」，说南京帝王气象；龙舟凤辇是帝王车驾，白鹤青鸾是仙禽，青鸾为凤凰一类、西王母的使者。「风淅淅」写风声，「露漙漙」出《诗经·郑风·野有蔓草》「零露漙兮」，漙读 tuán 指露水盛多；绣毂对雕鞍，毂读 gǔ 是车轮中心，代指华美车驾。末联五字对「鱼游荷叶沼，鹭立蓼花滩」，蓼读 liǎo，一水一岸、动静相映。韵脚难、蟠、鸾、漙、鞍、滩一韵到底，押十四寒。落点：一副对子里，既有江山帝王气象，也有水边闲适小景。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
