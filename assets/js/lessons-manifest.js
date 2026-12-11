@@ -17065,5 +17065,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1219-he-chu-chun-zhao-feng-jing-hao',
+        num: '1219',
+        title: '声律启蒙 · 下卷一先 · 何处春朝风景好',
+        subtitle: '声律启蒙课堂 · 第九十三课 · 春晨秋夜 · 露珠与白雾的长联',
+        path: 'lessons/1219-he-chu-chun-zhao-feng-jing-hao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第九十三课 · 《声律启蒙·下卷一先》其一后半段逐句精讲——「何处春朝风景好，谁家秋夜月华圆。珠缀花梢，千点蔷薇香露；练横树杪，几丝杨柳残烟。」这是其一的后半段：先一问春晨风景何处最好、一问秋夜谁家月色最圆，再用一副四七长联收尾——露珠像珍珠缀在花梢，雾气像白绢横在树梢。春朝的「朝」读 zhāo 指早晨，月华就是月光；「练」是白色熟绢，这里借指白雾；「杪」读 miǎo 就是树梢。上一段的「金城三月柳，玉井九秋莲」与这一段的春朝秋夜正好接上，一先其一至此讲齐。韵脚圆、烟押下平一先。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
