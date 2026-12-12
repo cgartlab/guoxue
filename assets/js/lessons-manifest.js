@@ -17163,5 +17163,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1226-kai-dui-luo-an-dui-zhao',
+        num: '1226',
+        title: '声律启蒙 · 下卷二萧 · 开对落暗对昭',
+        subtitle: '声律启蒙课堂 · 第一百课 · 其二前半 · 八个短句里的故事',
+        path: 'lessons/1226-kai-dui-luo-an-dui-zhao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百课 · 《声律启蒙·下卷二萧》其二前半段逐句精讲——「开对落，暗对昭，赵瑟对虞韶。轺车对驿骑，锦绣对琼瑶。羞攘臂，懒折腰，范甑对颜瓢。寒天鸳帐酒，夜月凤台箫。」开落、暗昭是反对；赵瑟＝赵国鼓瑟（渑池之会蔺相如请秦王击缶），虞韶＝虞舜所作韶乐；轺车是一马拉的轻便车、驿骑是驿站传信的马；锦绣是彩丝织品、琼瑶是美玉；羞攘臂用冯妇搏虎典、懒折腰用陶渊明不为五斗米折腰典；范甑＝范丹家贫甑中生尘、颜瓢＝颜回一箪食一瓢饮；鸳帐酒写陶谷销金帐饮羊羔酒、凤台箫写萧史弄玉吹箫引凤。轺读 yáo、攘读 rǎng、甑读 zèng；韵脚昭、韶、瑶、瓢、箫押下平二萧。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
