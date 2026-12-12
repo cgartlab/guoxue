@@ -17177,5 +17177,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1227-wu-nv-yao-zhi-yang-liu-ruan',
+        num: '1227',
+        title: '声律启蒙 · 下卷二萧 · 舞女腰肢杨柳软',
+        subtitle: '声律启蒙课堂 · 第一百零一课 · 其二收官 · 两副人像与长联',
+        path: 'lessons/1227-wu-nv-yao-zhi-yang-liu-ruan/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百零一课 · 《声律启蒙·下卷二萧》其二后半段逐句精讲——「舞女腰肢杨柳软，佳人颜貌海棠娇。豪客寻春，南陌草青香阵阵；闲人避暑，东堂蕉绿影摇摇。」以杨柳枝条喻舞女腰肢柔软，以海棠花喻佳人容貌娇艳；豪客寻春是踏青游乐，闲人避暑是纳凉清闲；陌是田间小路（南北为阡、东西为陌），南陌即南面的小路；蕉是芭蕉，叶大可遮阴，东堂蕉绿影摇摇写蕉叶影子随风晃动。肢读 zhī、陌读 mò、蕉读 jiāo；韵脚娇、摇押下平二萧。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
