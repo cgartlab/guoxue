@@ -17121,5 +17121,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1223-han-shi-fang-chen-hua-lan-man',
+        num: '1223',
+        title: '声律启蒙 · 下卷一先 · 寒食芳辰花烂熳',
+        subtitle: '声律启蒙课堂 · 第九十七课 · 其三收尾 · 黄粱梦与壶中仙',
+        path: 'lessons/1223-han-shi-fang-chen-hua-lan-man/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第九十七课 · 《声律启蒙·下卷一先》其三后半段逐句精讲——「寒食芳辰花烂熳，中秋佳节月婵娟。梦里荣华，飘忽枕中之客；壶中日月，安闲市上之仙。」寒食在清明前一二日，禁火吃冷食，传为纪念介子推；婵娟形容姿态美好，这里指中秋明月；枕中之客出唐传奇《枕中记》：卢生在邯郸客店枕吕翁之枕入梦，梦中历尽富贵荣华，醒来主人煮的黄粱饭还没熟——即「黄粱一梦」；壶中日月出《后汉书·费长房传》：老翁卖药悬壶，倦则入壶，费长房随入见壶中玉堂华丽，后以「壶中日月」指神仙岁月。韵脚熳、娟、仙押下平一先。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
