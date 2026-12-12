@@ -17219,5 +17219,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1230-feng-dui-ya-xiang-dui-yao',
+        num: '1230',
+        title: '声律启蒙 · 下卷三肴 · 风对雅象对爻',
+        subtitle: '声律启蒙课堂 · 第一百零四课 · 其一前半 · 经典天地与筑台垒土',
+        path: 'lessons/1230-feng-dui-ya-xiang-dui-yao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百零四课 · 《声律启蒙·下卷三肴》其一前半段逐句精讲——「风对雅，象对爻，巨蟒对长蛟。天文对地理，蟋蟀对螵蛸。龙夭矫，虎咆哮，北学对东胶。筑台须垒土，成屋必诛茅。」风雅出自《诗经》国风与大雅小雅，象爻出自《周易》卦象与阴阳爻；螵蛸是螳螂卵鞘（海螵蛸才是乌贼骨）；「龙夭矫」通行本作夭矫，少数版本作生矫，指龙腾跃伸展；北学、东胶都是周朝学校；筑台垒土用《老子》「九层之台，起于累土」，诛茅是割茅草盖屋。爻读 yáo、蟒读 mǎng、螵蛸读 piāo xiāo、咆哮读 páo xiào、垒读 lěi、诛读 zhū；韵脚爻、蛟、蛸、哮、胶、茅押下平三肴。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
