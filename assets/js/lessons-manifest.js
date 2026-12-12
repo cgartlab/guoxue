@@ -17135,5 +17135,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1224-gong-dui-man-lin-dui-jiao',
+        num: '1224',
+        title: '声律启蒙 · 下卷二萧 · 恭对慢吝对骄',
+        subtitle: '声律启蒙课堂 · 第九十八课 · 二萧开篇 · 五马双雕与明蟾骤雨',
+        path: 'lessons/1224-gong-dui-man-lin-dui-jiao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第九十八课 · 《声律启蒙·下卷二萧》其一前半段逐句精讲——「恭对慢，吝对骄，水远对山遥。松轩对竹槛，雪赋对风谣。乘五马，贯双雕，烛灭对香消。明蟾常彻夜，骤雨不终朝。」慢是轻慢，松轩是植松的长廊、竹槛是竹栏杆，雪赋出谢惠连《雪赋》、风谣是民谣；乘五马是太守的代称（汉制太守出行加一马），贯双雕出高骈、长孙晟一箭双雕；烛灭香消都指人去世（香消专指女子）；明蟾就是明月（蟾蜍代指月）；骤雨不终朝出《老子》「飘风不终朝，骤雨不终日」。韵脚遥、谣、雕、消、朝押下平二萧。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
