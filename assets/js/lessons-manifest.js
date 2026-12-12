@@ -17233,5 +17233,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1231-pan-yue-bu-wang-qiu-xing-fu',
+        num: '1231',
+        title: '声律启蒙 · 下卷三肴 · 潘岳不忘秋兴赋',
+        subtitle: '声律启蒙课堂 · 第一百零五课 · 其一后半 · 两个古人与天地泰交',
+        path: 'lessons/1231-pan-yue-bu-wang-qiu-xing-fu/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百零五课 · 《声律启蒙·下卷三肴》其一后半段逐句精讲——「潘岳不忘秋兴赋，边韶常被昼眠嘲。抚养群黎，已见国家隆治；滋生万物，方知天地泰交。」潘岳字安仁，西晋人，三十二岁见白发而作《秋兴赋》，又有掷果盈车、河阳一县花之说；边韶字孝先，东汉经师，昼眠被弟子编顺口溜嘲笑，答「腹便便，五经笥」，事见《后汉书》；群黎即众百姓，隆治是兴盛太平；泰交出《周易》泰卦乾下坤上，「天地交而万物通也」。兴读 xìng、便便读 pián pián、嘲读 cháo、交读 jiāo；韵脚嘲、交押下平三肴，与上半段一韵到底，三肴其一至此收官。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
