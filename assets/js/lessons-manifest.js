@@ -17191,5 +17191,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1228-ban-dui-ma-dong-dui-chao',
+        num: '1228',
+        title: '声律启蒙 · 下卷二萧 · 班对马董对晁',
+        subtitle: '声律启蒙课堂 · 第一百零二课 · 其三前半 · 人名典故与古今词义',
+        path: 'lessons/1228-ban-dui-ma-dong-dui-chao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百零二课 · 《声律启蒙·下卷二萧》其三前半段逐句精讲——「班对马，董对晁，夏昼对春宵。雷声对电影，麦穗对禾苗。八千路，廿四桥，总角对垂髫。露桃匀嫩脸，风柳舞纤腰。」班固《汉书》对司马迁《史记》，董仲舒对晁错；夏昼对春宵；电影指闪电的光影，不是今日的影片；麦穗对禾苗；八千路用韩愈「夕贬潮州路八千」，廿四桥用杜牧「二十四桥明月夜」；总角、垂髫都是童年发式；露桃、风柳把花树当作人来写。晁读 cháo、廿读 niàn、髫读 tiáo、纤读 xiān；韵脚晁、宵、苗、桥、髫、腰押下平二萧。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
