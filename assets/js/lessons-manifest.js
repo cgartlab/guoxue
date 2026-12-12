@@ -17205,5 +17205,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1229-jia-yi-fu-cheng-shang-fu-niao',
+        num: '1229',
+        title: '声律启蒙 · 下卷二萧 · 贾谊赋成伤鵩鸟',
+        subtitle: '声律启蒙课堂 · 第一百零三课 · 其三收官 · 借鸟明志与长联写情',
+        path: 'lessons/1229-jia-yi-fu-cheng-shang-fu-niao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百零三课 · 《声律启蒙·下卷二萧》其三后半段逐句精讲——「贾谊赋成伤鵩鸟，周公诗就托鸱鸮。幽寺寻僧，逸兴岂知俄尔尽；长亭送客，离魂不觉黯然消。」贾谊被贬长沙，因鵩鸟不祥而作《鵩鸟赋》；周公摄政遭管蔡流言，作《诗经·豳风·鸱鸮》表明心迹；幽寺寻僧用王徽之雪夜访戴逵「乘兴而来，兴尽而返」典故；长亭是十里一亭的送别处，离魂黯然消化用江淹《别赋》「黯然销魂者，唯别而已矣」。鵩读 fú、鸱鸮读 chī xiāo、逸读 yì、黯读 àn；韵脚鸮、消押下平二萧。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
