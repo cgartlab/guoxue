@@ -17149,5 +17149,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1225-lou-ge-tian-liang-feng-sa-sa',
+        num: '1225',
+        title: '声律启蒙 · 下卷二萧 · 楼阁天凉风飒飒',
+        subtitle: '声律启蒙课堂 · 第九十九课 · 其一收尾 · 鹭鸶与鸂鶒的长联',
+        path: 'lessons/1225-lou-ge-tian-liang-feng-sa-sa/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第九十九课 · 《声律启蒙·下卷二萧》其一后半段逐句精讲——「楼阁天凉风飒飒，关河地隔雨潇潇。几点鹭鸶，日暮常飞红蓼岸；一双鸂鶒，春朝频泛绿杨桥。」飒飒形容风声，潇潇形容雨声；关河本指函谷关、蒲津关等关卡和黄河，后泛指山河；鹭鸶是水鸟，红蓼是水边开淡红花的草；鸂鶒读 xī chì，水鸟名，形略大于鸳鸯、羽毛多紫，雌雄相随，又叫紫鸳鸯；「春朝」的朝读 zhāo 指早晨。韵脚潇、桥押下平二萧。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
