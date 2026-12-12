@@ -17247,5 +17247,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1232-she-dui-hui-shen-dui-jiao',
+        num: '1232',
+        title: '声律启蒙 · 下卷三肴 · 蛇虺蜃蛟，麦穗桑苞',
+        subtitle: '声律启蒙课堂 · 第一百零六课 · 其二前半 · 从物类到身心',
+        path: 'lessons/1232-she-dui-hui-shen-dui-jiao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百零六课 · 《声律启蒙·下卷三肴》其二前半段逐句精讲——「蛇对虺，蜃对蛟，麟薮对鹊巢。风声对月色，麦穗对桑苞。何妥难，子云嘲，楚甸对商郊。五音惟耳听，万虑在心包。」蛇是通名、虺是毒蛇；蜃是大蛤、蛟是龙属；麟薮是仁兽所聚的泽地，鹊巢出《诗经·召南》；风声可听、月色可视，麦穗主食、桑苞主衣。何妥字栖凤，隋代国子博士，议雅乐时与苏夔往复辩难，「难」读 nàn；扬雄字子云，作《解嘲》回应世人讥笑；楚甸是楚地原野，商郊是商都郊外，《尚书·牧誓》记武王伐纣至于商郊牧野。五音是宫商角徵羽，耳听在外、心包在内；韵脚蛟、巢、苞、嘲、郊、包押下平三肴。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
