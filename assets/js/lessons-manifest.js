@@ -17107,5 +17107,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1222-li-dui-kan-zhen-dui-qian',
+        num: '1222',
+        title: '声律启蒙 · 下卷一先 · 离对坎震对乾',
+        subtitle: '声律启蒙课堂 · 第九十六课 · 其三开篇 · 苏武节与鲁阳挥戈',
+        path: 'lessons/1222-li-dui-kan-zhen-dui-qian/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第九十六课 · 《声律启蒙·下卷一先》其三前半段逐句精讲——「离对坎，震对乾，一日对千年，尧天对舜日，蜀水对秦川。苏武节，郑虔毡，涧壑对林泉。挥戈能退日，持管莫窥天。」离坎震乾是《周易》八卦，象征火、水、雷、天；尧天舜日称颂太平盛世；苏武节＝苏武牧羊十九年持汉节不屈，是民族气节的代称；郑虔毡＝唐代郑虔才高而清贫，杜甫诗「才名四十年，坐客寒无毡」；挥戈退日＝鲁阳公与韩战日暮挥戈、日退三舍（《淮南子·览冥训》）；持管窥天＝「以管窥天，以锥指地」（《庄子·秋水》），比喻见识狭隘。韵脚先、年、天、川、毡、泉押下平一先。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
