@@ -17499,5 +17499,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1250-you-dui-lie-tu-dui-wa',
+        num: '1250',
+        title: '声律启蒙 · 下卷六麻 · 优对劣，凸对凹',
+        subtitle: '声律启蒙课堂 · 第一百二十四课 · 六麻其二开篇 · 反对与同类对',
+        path: 'lessons/1250-you-dui-lie-tu-dui-wa/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百二十四课 · 《声律启蒙·下卷六麻》其二前半段逐句精讲——「优对劣，凸对凹，翠竹对黄花。松杉对杞梓，菽麦对桑麻。山不断，水无涯，煮酒对烹茶。鱼游池面水，鹭立岸头沙。」先以优劣、凸凹讲「反对」，再以竹菊、木木、谷麻讲「同类对」；凹此处读 wā 押麻韵，杞梓喻良材出于《左传》「虽楚有材，晋实用之」，菽读 shū 为豆类总称。韵脚凹、花、麻、涯、茶、沙全押下平六麻。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
