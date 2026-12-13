@@ -17373,5 +17373,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1241-yu-da-cun-tong',
+        num: '1241',
+        title: '声律启蒙 · 下卷四豪 · 村童边将，鹓鸿犬马',
+        subtitle: '声律启蒙课堂 · 第一百一十五课 · 其三收官 · 新旧对照，忠勤担当',
+        path: 'lessons/1241-yu-da-cun-tong/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百一十五课 · 《声律启蒙·下卷四豪》其三后半段逐句精讲——「雨打村童新牧笠，尘生边将旧征袍。俊士居官，荣列鹓鸿之序；忠臣报国，誓殚犬马之劳。」雨打村童新斗笠对尘生边将旧战袍，一新一旧、一村一边。鹓鸿之序用鹓（凤类神鸟）与鸿雁飞行有序，喻百官上朝班列，出《禽经》张华注「飞有次序，百官缙绅之象」；殚是尽，犬马之劳是臣子效劳的自谦。此段为四豪全篇收官，韵脚袍劳押下平四豪。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
