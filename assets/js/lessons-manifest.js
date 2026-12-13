@@ -17401,5 +17401,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1243-yin-jiu-qi-zui-mao',
+        num: '1243',
+        title: '声律启蒙 · 下卷五歌 · 阮籍醉帽，王质烂柯',
+        subtitle: '声律启蒙课堂 · 第一百一十七课 · 其一收官 · 醉里忘形，棋中忘年',
+        path: 'lessons/1243-yin-jiu-qi-zui-mao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百一十七课 · 《声律启蒙·下卷五歌》其一后半段逐句精讲——「饮酒岂知欹醉帽，观棋不觉烂樵柯。山寺清幽，直踞千寻云岭；江楼宏敞，遥临万顷烟波。」饮酒欹帽用《晋书·阮籍传》阮籍醉卧邻妇侧、乌纱半坠之典；观棋烂柯用南朝梁任昉《述异记》王质入山观棋、斧柄烂尽之典。寻是古代长度单位，八尺为寻。此段为五歌其一全篇收官，韵脚柯波押下平五歌。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
