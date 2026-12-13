@@ -17317,5 +17317,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1237-qiu-yu-qi-ao-zhu',
+        num: '1237',
+        title: '声律启蒙 · 下卷四豪 · 淇澳武陵，螺髻鸭头',
+        subtitle: '声律启蒙课堂 · 第一百一十一课 · 其一后半 · 景里有典，色里藏诗',
+        path: 'lessons/1237-qiu-yu-qi-ao-zhu/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百一十一课 · 《声律启蒙·下卷四豪》其一后半段逐句精讲——「秋雨一川淇澳竹，春风两岸武陵桃。螺髻青浓，楼外晚山千仞；鸭头绿腻，溪中春水半篙。」秋雨对春风、一川对两岸、淇澳竹对武陵桃：淇澳竹出《诗经·卫风·淇奥》「瞻彼淇奥，绿竹猗猗」，武陵桃用陶渊明《桃花源记》武陵人逢桃花林。后联是扇面对：螺髻青浓对鸭头绿腻，楼外晚山千仞对溪中春水半篙；螺髻是螺形发髻状的山，鸭头绿是李白「遥看汉水鸭头绿」的碧水色，仞是古长度单位，篙是撑船竹竿。韵脚桃、篙押下平四豪。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
