@@ -17303,5 +17303,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1236-qin-dui-se-jian-dui-dao',
+        num: '1236',
+        title: '声律启蒙 · 下卷四豪 · 琴瑟剑刀，峨冠紫绶',
+        subtitle: '声律启蒙课堂 · 第一百一十课 · 开篇 · 一雅一武，一茶一酒',
+        path: 'lessons/1236-qin-dui-se-jian-dui-dao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百一十课 · 《声律启蒙·下卷四豪》开篇逐句精讲——「琴对瑟，剑对刀，地迥对天高。峨冠对博带，紫绶对绯袍。煎异茗，酌香醪，虎兕对猿猱。武夫攻骑射，野妇务蚕缫。」琴瑟二弦乐、剑刀二兵器，一雅一武；地迥天高用王勃《滕王阁序》「天高地迥，觉宇宙之无穷」。峨冠博带是士大夫装束，紫绶绯袍是唐宋高官服色；煎异茗、酌香醪写煎茶斟酒，茗读 míng、醪读 láo。虎兕读 hǔ sì，见《论语》「虎兕出于柙」；猿猱读 yuán náo，见李白《蜀道难》「猿猱欲度愁攀援」。末联武夫骑射、野妇蚕缫，一武一农、一男一女；缫读 sāo。韵脚刀、高、袍、醪、猱、缫押下平四豪。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
