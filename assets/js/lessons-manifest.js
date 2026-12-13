@@ -17457,5 +17457,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1247-zhong-ju-you-xian-qian-shu-shao',
+        num: '1247',
+        title: '声律启蒙 · 下卷五歌 · 种橘寄梅，村童溪叟',
+        subtitle: '声律启蒙课堂 · 第一百二十一课 · 其三后半收尾 · 情意不在多少',
+        path: 'lessons/1247-zhong-ju-you-xian-qian-shu-shao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百二十一课 · 《声律启蒙·下卷五歌》其三后半段逐句精讲——「种橘犹嫌千树少，寄梅谁信一枝多。林下风生，黄发村童推牧笠；江头日出，皓眉溪叟晒渔蓑。」种橘用三国吴李衡千树木奴典，寄梅用南朝陆凯一枝春寄范晔典；黄发村童对皓眉溪叟，少长相对，牧笠对渔蓑，皆田家景物。韵脚多、蓑押下平五歌，五歌至此完结。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
