@@ -17443,5 +17443,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1246-shuang-dui-lu-lang-dui-bo',
+        num: '1246',
+        title: '声律启蒙 · 下卷五歌 · 霜露波浪，梁甫楚狂',
+        subtitle: '声律启蒙课堂 · 第一百二十课 · 其三开篇 · 景物成对，古人事可师',
+        path: 'lessons/1246-shuang-dui-lu-lang-dui-bo/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百二十课 · 《声律启蒙·下卷五歌》其三前半段逐句精讲——「霜对露，浪对波，径菊对池荷。酒阑对歌罢，日暖对风和。梁父咏，楚狂歌，放鹤对观鹅。史才推永叔，刀笔仰萧何。」霜露波浪、径菊池荷写自然成对；梁父咏出诸葛亮常咏《梁甫吟》（改「吟」为「咏」为平仄相对），楚狂歌出《论语·微子》接舆；放鹤为张天骥、苏轼作《放鹤亭记》，观鹅为王羲之爱鹅；永叔是欧阳修的字，萧何定律为刀笔吏所仰。韵脚波荷和歌鹅何押下平五歌。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
