@@ -17429,5 +17429,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1245-ming-jia-lv-yin-si-shu-ye',
+        num: '1245',
+        title: '声律启蒙 · 下卷五歌 · 命驾引车，水帘月镜',
+        subtitle: '声律启蒙课堂 · 第一百一十九课 · 其二收官 · 情深顾全局，水月见天地',
+        path: 'lessons/1245-ming-jia-lv-yin-si-shu-ye/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百一十九课 · 《声律启蒙·下卷五歌》其二后半段逐句精讲——「命驾吕因思叔夜，引车蔺为避廉颇。千尺水帘，今古无人能手卷；一轮月镜，乾坤何匠用功磨。」命驾用吕安思嵇康（字叔夜）千里驾车之典，引车用蔺相如避廉颇、先国后私之典；千尺水帘写瀑布无人能卷，一轮月镜喻明月似铜镜、须磨。此段为五歌其二及五歌全篇收官，韵脚颇磨押下平五歌。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
