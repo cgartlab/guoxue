@@ -17261,5 +17261,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1233-ge-bei-tang-zheng-yin-chou-xiang',
+        num: '1233',
+        title: '声律启蒙 · 下卷三肴 · 葛伯包茅，若天如水',
+        subtitle: '声律启蒙课堂 · 第一百零七课 · 其二后半 · 两件旧事与两句道理',
+        path: 'lessons/1233-ge-bei-tang-zheng-yin-chou-xiang/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百零七课 · 《声律启蒙·下卷三肴》其二后半段逐句精讲——「葛被汤征因仇饷，楚遭齐伐责包茅。高矣若天，洵是圣人大道；淡而如水，实为君子神交。」葛伯放而不祀、抢夺送饭的人并杀童子，商汤为匹夫匹妇复仇，《尚书》记「葛伯仇饷」；鲁僖公四年齐桓公伐楚，管仲责「尔贡包茅不入，王祭不共，无以缩酒」，楚人认罪，盟于召陵；「高矣若天」出《孟子·尽心上》，公孙丑嫌道高，孟子答「大匠不为拙工改废绳墨」；「淡而如水」出《庄子·山木》「君子之交淡若水，小人之交甘若醴」，神交是心意相通。饷读 xiǎng、洵读 xún、为读 wéi；韵脚茅、交押下平三肴。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
