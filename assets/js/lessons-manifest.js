@@ -17331,5 +17331,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1238-xing-dui-shang-bian-dui-bao',
+        num: '1238',
+        title: '声律启蒙 · 下卷四豪 · 刑赏贬褒，雷焕吕虔',
+        subtitle: '声律启蒙课堂 · 第一百一十二课 · 其二开篇 · 反对见分明，典故见来历',
+        path: 'lessons/1238-xing-dui-shang-bian-dui-bao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百一十二课 · 《声律启蒙·下卷四豪》其二开篇逐句精讲——「刑对赏，贬对褒，破斧对征袍。梧桐对橘柚，枳棘对蓬蒿。雷焕剑，吕虔刀，橄榄对葡萄。一椽书舍小，百尺酒楼高。」刑赏、贬褒是反义相对；破斧出《诗经·豳风·破斧》周公东征，征袍是出征战袍。雷焕剑用晋代雷焕丰城掘狱得龙泉、太阿双剑的典故，吕虔刀用三国吕虔佩刀赠王祥、后果登三公的典故。橄榄又名青果，先苦后甜；一椽言书舍之小，百尺言酒楼之高。韵脚袍、蒿、刀、萄、高押下平四豪。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
