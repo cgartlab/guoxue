@@ -17275,5 +17275,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1234-niu-ma-dui-ma-quan-dui-mao',
+        num: '1234',
+        title: '声律启蒙 · 下卷三肴 · 牛马犬猫，桃红柳绿',
+        subtitle: '声律启蒙课堂 · 第一百零八课 · 其三前半 · 从六畜到白驹黄鸟',
+        path: 'lessons/1234-niu-ma-dui-ma-quan-dui-mao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百零八课 · 《声律启蒙·下卷三肴》其三前半段逐句精讲——「牛对马，犬对猫，旨酒对嘉肴。桃红对柳绿，竹叶对松梢，藜杖叟，布衣樵，北野对东郊。白驹形皎皎，黄鸟语交交。」牛马犬猫同属六畜；旨是味美，嘉肴是鱼肉荤菜；桃红柳绿是颜色对，竹叶松梢是部位对；藜杖叟是拄藜杖的老翁，布衣樵是穿粗布的打柴人；郊外为野，野比郊更远；「皎皎白驹」出《诗经·小雅·白驹》，「交交黄鸟」出《诗经·秦风·黄鸟》，一写眼看，一写耳听。肴读 yáo、樵读 qiáo、驹读 jū；韵脚猫、肴、梢、樵、郊、交押下平三肴。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
