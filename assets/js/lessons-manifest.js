@@ -17485,5 +17485,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1249-yu-zhang-tai-hen-yue-yi-mei-ying',
+        num: '1249',
+        title: '声律启蒙 · 下卷六麻 · 雨长苔痕，月移梅影',
+        subtitle: '声律启蒙课堂 · 第一百二十三课 · 六麻其一收尾 · 静里见功夫',
+        path: 'lessons/1249-yu-zhang-tai-hen-yue-yi-mei-ying/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百二十三课 · 《声律启蒙·下卷六麻》其一后半段逐句精讲——「雨长苔痕侵壁砌，月移梅影上窗纱。飒飒秋风，度城头之筚篥；迟迟晚照，动江上之琵琶。」雨长苔痕化用刘禹锡《陋室铭》「苔痕上阶绿」，月移梅影写月下花影映窗；筚篥出西域龟兹、声悲如胡笳，琵琶句有白居易《琵琶行》意境。长读 zhǎng、筚篥读 bì lì；韵脚纱、琶押下平六麻，六麻其一至此完结。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
