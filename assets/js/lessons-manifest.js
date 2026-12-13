@@ -17415,5 +17415,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1244-fan-dui-jian-shao-dui-duo',
+        num: '1244',
+        title: '声律启蒙 · 下卷五歌 · 银鹿铜驼，刺史将军',
+        subtitle: '声律启蒙课堂 · 第一百一十八课 · 其二开篇 · 小中见大，物里藏典',
+        path: 'lessons/1244-fan-dui-jian-shao-dui-duo/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百一十八课 · 《声律启蒙·下卷五歌》其二前半段逐句精讲——「繁对简，少对多，里咏对途歌。宦情对旅况，银鹿对铜驼。刺史鸭，将军鹅，玉律对金科。古堤垂亸柳，曲沼长新荷。」里咏是街巷百姓歌咏，途歌是行路人的歌；银鹿是颜真卿家童，铜驼是宫门铜骆驼；刺史鸭用韦应物爱鸭典，将军鹅用王羲之写经换鹅典；玉律金科即金科玉律，亸是下垂。韵脚多歌驼鹅科荷押下平五歌。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
