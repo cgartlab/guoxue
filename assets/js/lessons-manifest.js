@@ -17513,5 +17513,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1251-bai-mu-feng-fan-tao-ling-shu',
+        num: '1251',
+        title: '声律启蒙 · 下卷六麻 · 陶令秫，邵平瓜',
+        subtitle: '声律启蒙课堂 · 第一百二十五课 · 六麻其二收尾 · 两隐士两雅器',
+        path: 'lessons/1251-bai-mu-feng-fan-tao-ling-shu/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百二十五课 · 《声律启蒙·下卷六麻》其二后半段逐句精讲——「百亩风翻陶令秫，一畦雨熟邵平瓜。闲捧竹根，饮李白一壶之酒；偶擎桐叶，啜卢同七碗之茶。」陶令秫出《晋书·隐逸传》，陶渊明为彭泽令令公田种秫酿酒；邵平瓜出《史记·萧相国世家》，秦东陵侯邵平亡国后种瓜长安城东、瓜有五色。竹根是酒杯、桐叶是茶盏，卢同即卢仝，其七碗茶歌「唯觉两腋习习清风生」。秫读 shú、畦 qí、啜 chuò；韵脚瓜、茶押下平六麻，六麻全章至此完结。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
