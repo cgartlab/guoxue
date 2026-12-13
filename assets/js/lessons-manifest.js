@@ -17387,5 +17387,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1242-shan-dui-shui-hai-dui-he',
+        num: '1242',
+        title: '声律启蒙 · 下卷五歌 · 山清水秀，琴剑荷柳',
+        subtitle: '声律启蒙课堂 · 第一百一十六课 · 其一开篇 · 大处写天地，细处见性情',
+        path: 'lessons/1242-shan-dui-shui-hai-dui-he/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百一十六课 · 《声律启蒙·下卷五歌》其一前半段逐句精讲——「山对水，海对河，雪竹对烟萝。新欢对旧恨，痛饮对高歌。琴再抚，剑重磨，媚柳对枯荷。荷盘从雨洗，柳线任风搓。」山对水、海对河写天地大观；雪竹对烟萝一清雅一隐逸，烟萝是像轻烟般飘动的松萝；琴再抚、剑重磨一文一武反复用功；荷盘是圆盘似的荷叶、柳线是细长柳条，从、任皆听任自然。韵脚河萝歌磨荷搓押下平五歌。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
