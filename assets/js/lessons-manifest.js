@@ -17345,5 +17345,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1239-li-bai-neng-shi-liu-ling-ai-jiu',
+        num: '1239',
+        title: '声律启蒙 · 下卷四豪 · 李白秉笔，刘伶哺糟',
+        subtitle: '声律启蒙课堂 · 第一百一十三课 · 其二后半段 · 人事有高下，天地有规矩',
+        path: 'lessons/1239-li-bai-neng-shi-liu-ling-ai-jiu/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百一十三课 · 《声律启蒙·下卷四豪》其二后半段逐句精讲——「李白能诗时秉笔，刘伶爱酒每哺糟。礼别尊卑，拱北众星常灿灿；势分高下，朝东万水自滔滔。」李白秉笔即提笔成诗，写其才思；刘伶是竹林七贤之一，嗜酒，「哺糟」出《楚辞·渔父》「众人皆醉，何不哺其糟」，言其沉湎于酒。礼别尊卑讲礼分等级，拱北用《论语》「譬如北辰，居其所而众星共之」，灿灿写星光；势分高下讲地势高低，朝东万水写百川东流，滔滔言水势浩大。韵脚糟、滔押下平四豪。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
