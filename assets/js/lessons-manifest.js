@@ -17471,5 +17471,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1248-song-dui-bai-lv-dui-ma',
+        num: '1248',
+        title: '声律启蒙 · 下卷六麻 · 松柏缕麻，蚁阵蜂衙',
+        subtitle: '声律启蒙课堂 · 第一百二十二课 · 六麻其一开篇 · 万物成对，各有其妙',
+        path: 'lessons/1248-song-dui-bai-lv-dui-ma/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百二十二课 · 《声律启蒙·下卷六麻》其一前半段逐句精讲——「松对柏，缕对麻，蚁阵对蜂衙。頳鳞对白鹭，冻雀对昏鸦，白堕酒，碧沉茶，品笛对吹笳。秋凉梧堕叶，春暖杏开花。」松柏缕麻、蚁阵蜂衙写物类之对，頳鳞白鹭、冻雀昏鸦写禽鱼之对，白堕酒碧沉茶品笛吹笳写饮食器乐之对，秋凉梧堕叶春暖杏开花写时序之对。頳读 chēng、衙读 yá、笳读 jiā；白堕为北魏善酿的刘白堕，碧沉茶为一种绿茶。韵脚麻、衙、鸦、笳、花押下平六麻。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
