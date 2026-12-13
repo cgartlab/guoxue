@@ -17359,5 +17359,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1240-gua-dui-guo-li-dui-tao',
+        num: '1240',
+        title: '声律启蒙 · 下卷四豪 · 瓜果桃李，双凤九牛',
+        subtitle: '声律启蒙课堂 · 第一百一十四课 · 其三开篇 · 万物成对，处处学问',
+        path: 'lessons/1240-gua-dui-guo-li-dui-tao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百一十四课 · 《声律启蒙·下卷四豪》其三前半段逐句精讲——「瓜对果，李对桃，犬子对羊羔。春分对夏至，谷水对山涛。双凤翼，九牛毛，主逸对臣劳。水流无限阔，山耸有余高。」瓜果桃李是果品相对，犬子羊羔是幼畜相对；春分夏至是节气相对，谷水山涛是水势相对。双凤翼喻成对俊才，九牛毛喻极多中的极少（「九牛一毛」）；主逸臣劳讲君臣分职，水流无限阔对山耸有余高。韵脚桃羔涛劳高押下平四豪。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
