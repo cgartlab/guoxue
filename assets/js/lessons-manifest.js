@@ -17289,5 +17289,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1235-hua-pu-chun-can-wu-ke-dao',
+        num: '1235',
+        title: '声律启蒙 · 下卷三肴 · 花圃柴门，秋千蹴踘',
+        subtitle: '声律启蒙课堂 · 第一百零九课 · 其三后半 · 一无一有，一冷一热',
+        path: 'lessons/1235-hua-pu-chun-can-wu-ke-dao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百零九课 · 《声律启蒙·下卷三肴》其三后半段逐句精讲——「花圃春残无客到，柴门夜永有僧敲。墙畔佳人，飘扬竞把秋千舞；楼前公子，笑语争将蹴踘抛。」前联一无一有：花圃春尽无人来赏，柴门夜长却有僧敲门；「敲」用贾岛《题李凝幽居》「僧敲月下门」，推敲二字经韩愈点定。后联是扇面对：墙畔佳人对楼前公子，飘扬对笑语，秋千舞对蹴踘抛；蹴踘读 cù jū，是古代踢球之戏，《史记》有「六博蹋鞠者」，寒食清明最盛。圃读 pǔ、夜永是夜长；韵脚敲、抛押下平三肴。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
