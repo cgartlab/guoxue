@@ -17555,5 +17555,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1254-gao-dui-xia-duan-dui-chang',
+        num: '1254',
+        title: '声律启蒙 · 下卷七阳 · 高对下，短对长',
+        subtitle: '声律启蒙课堂 · 第一百二十八课 · 七阳其一开篇',
+        path: 'lessons/1254-gao-dui-xia-duan-dui-chang/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百二十八课 · 《声律启蒙·下卷七阳》其一前半段逐句精讲——「高对下，短对长，柳影对花香。词人对赋客，五帝对三王。深院落，小池塘，晚眺对晨妆。绛霄唐帝殿，绿野晋公堂。」高下、短长是反对，柳影花香是景物对；五帝指黄帝、颛顼、帝喾、尧、舜，三王指夏禹、商汤、周文王。绛霄殿是后唐庄宗李存勖的宫殿，绿野堂是晋国公裴度的别墅。眺读 tiào、绛读 jiàng；韵脚长、香、王、塘、妆、堂押下平七阳，七阳开篇。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
