@@ -17583,5 +17583,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1256-yao-dui-shun-yu-dui-tang',
+        num: '1256',
+        title: '声律启蒙 · 下卷七阳 · 尧对舜，禹对汤',
+        subtitle: '声律启蒙课堂 · 第一百三十课 · 七阳其二开篇 · 圣王朝代入对仗，杨柳菊花见春秋',
+        path: 'lessons/1256-yao-dui-shun-yu-dui-tang/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百三十课 · 《声律启蒙·下卷七阳》其二前半段逐句精讲——「尧对舜，禹对汤，晋宋对隋唐。奇花对异卉，夏日对秋霜。八叉手，九回肠，地久对天长。一堤杨柳绿，三径菊花黄。」尧舜禹汤是古代圣王，晋宋指晋朝与南朝宋，隋唐指隋朝与唐朝；卉读 huì，是百草总称。八叉手指温庭筠叉手八次即成八韵赋，后称才思敏捷；九回肠出自司马迁《报任安书》「肠一日而九回」，形容忧思深沉。三径经蒋诩、陶渊明典故成为隐士家园的代称，与菊花同现。汤、唐、霜、肠、长、黄押下平七阳。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
