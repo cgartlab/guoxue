@@ -17527,5 +17527,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1252-wu-dui-chu-shu-dui-ba',
+        num: '1252',
+        title: '声律启蒙 · 下卷六麻 · 吴对楚，蜀对巴',
+        subtitle: '声律启蒙课堂 · 第一百二十六课 · 六麻其三开篇 · 送笋还瓜见厚道',
+        path: 'lessons/1252-wu-dui-chu-shu-dui-ba/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百二十六课 · 《声律启蒙·下卷六麻》其三前半段逐句精讲——「吴对楚，蜀对巴，落日对流霞。酒钱对诗债，柏叶对松花。驰驿骑，泛仙槎，碧玉对丹砂。设桥偏送笋，开道竟还瓜。」酒钱典出颜延之留二万钱与陶渊明存作酒资，诗债指欠诗未酬；仙槎 chá 是往来天河的浮槎，张骞泛槎遇织女；设桥送笋是范元琰怕偷笋人跌落沟、开道还瓜是桑虞怕偷瓜人被荆棘扎伤，皆以善待人。韵脚巴霞花槎砂瓜押下平六麻。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
