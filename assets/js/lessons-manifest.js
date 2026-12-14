@@ -17569,5 +17569,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1255-han-ji-xie-zhuang-qiu-tian-pan-yue',
+        num: '1255',
+        title: '声律启蒙 · 下卷七阳 · 寒集谢庄衣上雪',
+        subtitle: '声律启蒙课堂 · 第一百二十九课 · 七阳其一收尾 · 雪霜记岁月，兰菊记岁时',
+        path: 'lessons/1255-han-ji-xie-zhuang-qiu-tian-pan-yue/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百二十九课 · 《声律启蒙·下卷七阳》其一后半段暨全则收尾逐句精讲——「寒集谢庄衣上雪，秋添潘岳鬓边霜。人浴兰汤，事不忘于端午；客斟菊酒，兴常记于重阳。」上联用南朝宋谢庄衣上积雪的祥瑞典故，下联用晋代潘岳《秋兴赋》三十二岁始见二毛的典故，写秋冬雪霜与年华；后一联写端午浴兰汤、重阳饮菊酒两大节俗。寒对秋、集对添、谢庄对潘岳、衣上雪对鬓边霜；人对客、浴对斟、兰汤对菊酒、端午对重阳。霜、阳押下平七阳。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
