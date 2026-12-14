@@ -17597,5 +17597,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1257-wen-gu-sai-bing-fang-zhan-dou',
+        num: '1257',
+        title: '声律启蒙 · 下卷七阳 · 闻鼓塞兵方战斗',
+        subtitle: '声律启蒙课堂 · 第一百三十一课 · 七阳其二收尾 · 战鼓晨钟见文武，醉帽御香对雅俗',
+        path: 'lessons/1257-wen-gu-sai-bing-fang-zhan-dou/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百三十一课 · 《声律启蒙·下卷七阳》其二后半段暨全则收尾逐句精讲——「闻鼓塞兵方战斗，听钟宫女正梳妆。春饮方归，纱帽半淹邻舍酒；早朝初退，衮衣微惹御炉香。」前两句写沙场与宫廷：戍边将士听到战鼓才战斗，宫女听到晨钟正梳妆，一武一文、一动一静。后一联用两个典故：阮籍邻店醉酒、纱帽沾满酒渍（淹＝浸湿，舍读 shè）；贾至《早朝大明宫》「衣冠犹惹御炉香」，早朝初退、官服微沾御炉香气（惹＝沾染，衮衣指朝服）。闻鼓对听钟，塞兵对宫女，方战斗对正梳妆；纱帽对衮衣，邻舍酒对御炉香。妆、香押下平七阳。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
