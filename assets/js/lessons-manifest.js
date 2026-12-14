@@ -17639,5 +17639,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1260-shen-dui-qian-zhong-dui-qing',
+        num: '1260',
+        title: '声律启蒙 · 下卷八庚 · 深对浅，重对轻',
+        subtitle: '声律启蒙课堂 · 第一百三十四课 · 八庚其一开篇 · 浅深轻重成对，天地日月齐辉',
+        path: 'lessons/1260-shen-dui-qian-zhong-dui-qing/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百三十四课 · 《声律启蒙·下卷八庚》其一前半段逐句精讲——「深对浅，重对轻，有影对无声。蜂腰对蝶翅，宿醉对余酲。天北缺，日东生，独卧对同行。寒冰三尺厚，秋月十分明。」深与浅、重与轻是反义相对；有影对无声是一有一无，虚实相对。蜂腰指蜜蜂细窄的腰，蝶翅指蝴蝶轻薄灵巧的翅膀。宿醉读 sù zuì，是隔夜未醒透的酒意；余酲读 yú chéng，是酒醒后残留的困倦不适。天北缺用上古神话：共工怒触不周山，天倾西北（《淮南子·天文训》），女娲炼五色石补天；日东生即日出东方。独卧对同行，「行」读 xíng。寒冰对秋月，三尺对十分，厚对明；俗语「冰冻三尺，非一日之寒」，三尺、十分都是虚指。韵脚轻、声、酲、生、行、明押下平八庚。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
