@@ -17611,5 +17611,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1258-xun-dui-meng-lao-dui-zhuang',
+        num: '1258',
+        title: '声律启蒙 · 下卷七阳 · 荀对孟，老对庄',
+        subtitle: '声律启蒙课堂 · 第一百三十二课 · 七阳其三开篇 · 儒道对举见思想，宫观虫烛映静夜',
+        path: 'lessons/1258-xun-dui-meng-lao-dui-zhuang/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百三十二课 · 《声律启蒙·下卷七阳》其三前半段逐句精讲——「荀对孟，老对庄，亸柳对垂杨。仙宫对梵宇，小阁对长廊。风月窟，水云乡，蟋蟀对螳螂。暖烟香霭霭，寒烛影煌煌。」荀子（荀况）、孟子（孟轲）是儒家，孟子称亚圣；老子（李耳）、庄子（庄周）是道家，儒道四位大师两两相对。亸读 duǒ，下垂，亸柳即垂柳；梵读 fàn，梵宇指佛寺，仙宫这里指道观。风月窟指风月场，水云乡多指隐者居所，一俗一雅。蟋蟀 xī shuài、螳螂 táng láng 都是昆虫。霭霭 ǎi ǎi 写香气弥漫，煌煌 huáng huáng 写烛光明亮。庄、杨、廊、乡、螂、煌押下平七阳。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
