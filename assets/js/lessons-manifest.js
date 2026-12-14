@@ -17541,5 +17541,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1253-chu-da-fu-chen-mi-shui',
+        num: '1253',
+        title: '声律启蒙 · 下卷六麻 · 屈原沉汨水，贾谊谪长沙',
+        subtitle: '声律启蒙课堂 · 第一百二十七课 · 六麻其三收尾 · 六麻全章完结',
+        path: 'lessons/1253-chu-da-fu-chen-mi-shui/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百二十七课 · 《声律启蒙·下卷六麻》其三后半段逐句精讲——「楚国大夫沉汨水，洛阳才子谪长沙。书箧琴囊，乃士流活计；药炉茶鼎，实闲客生涯。」楚国大夫指屈原，忠而见疑、自沉汨罗江；洛阳才子指贾谊，遭谗被贬长沙王太傅，二人同出《史记·屈原贾生列传》。书箧是竹书箱、琴囊是琴袋，乃读书人的本分行当；药炉茶鼎是煎药烹茶的器具，实为闲客生涯。汨读 mì、谪 zhé、箧 qiè；韵脚沙、涯押下平六麻，六麻全章至此完结。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
