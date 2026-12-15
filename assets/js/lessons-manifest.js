@@ -17751,5 +17751,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1268-xing-dui-zuo-zui-dui-xing',
+        num: '1268',
+        title: '声律启蒙 · 下卷九青 · 行对坐，醉对醒，佩紫对纡青',
+        subtitle: '声律启蒙课堂 · 第一百四十二课 · 九青其二前半 · 反对借代同旁对，文章比官位更长久',
+        path: 'lessons/1268-xing-dui-zuo-zui-dui-xing/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百四十二课 · 《声律启蒙·下卷九青》其二前半段逐句精讲——「行对坐，醉对醒，佩紫对纡青。棋枰对笔架，雨雪对雷霆。狂蛱蝶，小蜻蜓，水岸对沙汀。天台孙绰赋，剑阁孟阳铭。」纡读yū＝系结，青紫是古代官印绶带的颜色，汉制公侯紫绶、九卿青绶，成语「纡青拖紫」出扬雄《解嘲》喻显贵；棋枰即棋盘，笔架是搁笔文房，雨、雪、雷、霆四字都带雨字头是「同旁对」；蛱蝶即蝴蝶，沙汀是水边平沙地；天台山台读tāi，东晋孙绰作《游天台山赋》有「掷地有声」之典，剑阁孟阳是西晋张载字、作《剑阁铭》刻石。韵脚醒、青、霆、汀、铭押下平九青。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
