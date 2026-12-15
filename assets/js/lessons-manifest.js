@@ -17793,5 +17793,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1271-han-dai-gong-zhong-sheng-xiu-zuo',
+        num: '1271',
+        title: '声律启蒙 · 下卷九青 · 汉代宫中生秀柞，尧时阶畔长祥蓂',
+        subtitle: '声律启蒙课堂 · 第一百四十五课 · 九青其三后半 · 汉柞尧蓂呈祥，棋画风流收九青',
+        path: 'lessons/1271-han-dai-gong-zhong-sheng-xiu-zuo/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百四十五课 · 《声律启蒙·下卷九青》其三后半段逐句精讲——「汉代宫中生秀柞，尧时阶畔长祥蓂。一枰决胜，棋子分黑白；半幅通灵，画色间丹青。」汉代宫中生秀柞指汉武帝幸盩厔五柞宫，宫有五柞树，古人视为祥瑞；柞读zuò。祥蓂即蓂荚、历荚，尧时夹阶而生的瑞草，初一至十五每日生一荚、十六至月末每日落一荚，可据以确定日期，蓂读míng；枰píng是棋盘，黑白二子决胜负；丹青是红青两色颜料代指绘画，半幅通灵用顾恺之「妙画通灵」典。韵脚蓂、青押下平九青，柞、白古入声属仄。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
