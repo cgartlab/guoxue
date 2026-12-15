@@ -17891,5 +17891,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1278-rong-dui-ru-xi-dui-you',
+        num: '1278',
+        title: '声律启蒙 · 下卷十一尤 · 荣对辱，喜对忧，夜宴对春游',
+        subtitle: '声律启蒙课堂 · 第一百五十二课 · 十一尤开篇 · 蜀犬吴牛藏典，青眼白头见情，史笔传千秋',
+        path: 'lessons/1278-rong-dui-ru-xi-dui-you/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百五十二课 · 《声律启蒙·下卷十一尤》开篇逐句精讲——「荣对辱，喜对忧，夜宴对春游。燕关对楚水，蜀犬对吴牛。茶敌睡，酒消愁，青眼对白头。马迁修史记，孔子作春秋。」蜀犬吠日喻少见多怪（柳宗元），吴牛喘月出《世说新语》满奋；青眼是阮籍青白眼、白头用卓文君《白头吟》；马迁＝司马迁遭李陵之祸作《史记》，孔子据鲁史作《春秋》。韵脚忧、游、牛、愁、头、秋押下平十一尤。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
