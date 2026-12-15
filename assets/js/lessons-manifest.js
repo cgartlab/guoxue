@@ -17877,5 +17877,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1277-yang-zui-kou-zhong-fei-bai-feng',
+        num: '1277',
+        title: '声律启蒙 · 下卷十蒸 · 扬子口中飞白凤，何郎鼻上集青蝇',
+        subtitle: '声律启蒙课堂 · 第一百五十一课 · 十蒸其三后半 · 白凤颂才青蝇戒满，巨鲤颠猿收十蒸',
+        path: 'lessons/1277-yang-zui-kou-zhong-fei-bai-feng/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百五十一课 · 《声律启蒙·下卷十蒸》其三后半段逐句精讲——「扬子口中飞白凤，何郎鼻上集青蝇。巨鲤跃池，翻几重之密藻；颠猿饮涧，挂百尺之垂藤。」扬子＝西汉扬雄，著《太玄经》梦吐白凤，后以吐凤、白凤称颂文才；何郎＝三国魏何晏，梦青蝇集鼻，管辂断为「位峻者颠」的衰败凶兆，后果被司马懿所杀；巨鲤跃池翻密藻用杜牧「惊鱼翻藻叶」，颠猿饮涧挂垂藤用李洞「猿饮倒垂藤」。韵脚蝇、藤押下平十蒸，凤（去声）、藻（上声）不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
