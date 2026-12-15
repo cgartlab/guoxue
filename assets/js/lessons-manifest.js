@@ -17933,5 +17933,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1281-an-dui-si-dian-dui-lou',
+        num: '1281',
+        title: '声律启蒙 · 下卷十一尤 · 庵对寺，殿对楼，酒艇对渔舟',
+        subtitle: '声律启蒙课堂 · 第一百五十五课 · 十一尤其三开篇 · 豮豕童牛藏《易》，峰峦江汉写山川',
+        path: 'lessons/1281-an-dui-si-dian-dui-lou/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百五十五课 · 《声律启蒙·下卷十一尤》其三开篇逐句精讲——「庵对寺，殿对楼，酒艇对渔舟。金龙对彩凤，豮豕对童牛。王郎帽，苏子裘，四季对三秋。峰峦扶地秀，江汉接天流。」庵寺殿楼辨梵宇建筑，酒艇渔舟写一雅一朴；金龙彩凤是祥瑞，豮豕童牛出《周易·大畜》；王郎帽用晋·王濛市人争与帽典，苏子裘用苏秦黑貂之裘敝典；三秋出《诗经》「如三秋兮」；峰峦江汉五言对写山川形胜。韵脚楼舟牛裘秋流押下平十一尤。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
