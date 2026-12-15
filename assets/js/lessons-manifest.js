@@ -17961,5 +17961,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1283-mei-dui-mu-kou-dui-xin',
+        num: '1283',
+        title: '声律启蒙 · 下卷十二侵 · 眉对目，口对心，锦瑟对瑶琴',
+        subtitle: '声律启蒙课堂 · 第一百五十七课 · 十二侵其一开篇 · 锦瑟瑶琴藏雅，击缶挥琴见风骨',
+        path: 'lessons/1283-mei-dui-mu-kou-dui-xin/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百五十七课 · 《声律启蒙·下卷十二侵》其一开篇逐句精讲——「眉对目，口对心，锦瑟对瑶琴。晓耕对寒钓，晚笛对秋砧。松郁郁，竹森森，闵损对曾参。秦王亲击缶，虞帝自挥琴。」锦瑟出李商隐「锦瑟无端五十弦」，瑶琴＝美玉装饰的琴；秋砧＝捣衣石（砧 zhēn）；闵损＝孔子弟子闵子骞（芦衣顺母），曾参＝曾子（参读 shēn，著《孝经》）；秦王击缶出渑池之会蔺相如，虞帝挥琴＝舜弹五弦歌《南风》。韵脚心琴砧森参琴押下平十二侵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
