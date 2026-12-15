@@ -18003,5 +18003,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1286-bu-yu-tang-wang-fang-jian-zhua',
+        num: '1286',
+        title: '声律启蒙 · 下卷十二侵 · 不雨汤王方剪爪，有风楚子正披襟',
+        subtitle: '声律启蒙课堂 · 第一百六十课 · 十二侵其二后半 · 商汤剪爪祈甘雨，楚王披襟当快风',
+        path: 'lessons/1286-bu-yu-tang-wang-fang-jian-zhua/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百六十课 · 《声律启蒙·下卷十二侵》其二后半逐句精讲——「不雨汤王方剪爪，有风楚子正披襟。书生惜壮岁韶华，寸阴尺璧；游子爱良宵光景，一刻千金。」汤王＝商汤剪发断爪祷于桑林（《吕氏春秋·顺民》）；楚子＝楚襄王披襟当风（宋玉《风赋》）；寸阴尺璧出《淮南子·原道训》「不贵尺之璧，而重寸之阴」；一刻千金化用苏轼《春宵》「春宵一刻值千金」。韵脚襟、金押下平十二侵，十二侵其二全篇完结。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
