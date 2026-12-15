@@ -17765,5 +17765,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1269-chuan-xin-zi-qing-qian-li-yan',
+        num: '1269',
+        title: '声律启蒙 · 下卷九青 · 传信子卿千里雁，照书车胤一囊萤',
+        subtitle: '声律启蒙课堂 · 第一百四十三课 · 九青其二后半 · 雁足传书囊萤读，白云遮月碧水星',
+        path: 'lessons/1269-chuan-xin-zi-qing-qian-li-yan/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百四十三课 · 《声律启蒙·下卷九青》其二后半段逐句精讲——「传信子卿千里雁，照书车胤一囊萤。冉冉白云，夜半高遮千里月；澄澄碧水，宵中寒映一天星。」子卿是西汉苏武的字，北海牧羊时把信绑在雁足上传给汉武帝，即「鸿雁传书」；车胤是东晋人，家贫无油点灯，夏夜抓萤火虫装进薄袋照书苦读，即「囊萤夜读」。冉冉＝缓缓飘动，澄澄＝清澈，宵中＝夜里；徐玑「淡云遮月连天白」写白云遮月，秦观「微波澄不动，冷浸一天星」写碧水映星。韵脚萤、星押下平九青。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
