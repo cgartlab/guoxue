@@ -17779,5 +17779,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1270-shu-dui-shi-zhuan-dui-jing',
+        num: '1270',
+        title: '声律启蒙 · 下卷九青 · 书对史，传对经，鹦鹉对鹡鸰',
+        subtitle: '声律启蒙课堂 · 第一百四十四课 · 九青其三前半 · 千朵白莲两行柳，字字有来历',
+        path: 'lessons/1270-shu-dui-shi-zhuan-dui-jing/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百四十四课 · 《声律启蒙·下卷九青》其三前半段逐句精讲——「书对史，传对经，鹦鹉对鹡鸰。黄茅对白荻，绿草对青萍。风绕铎，雨淋铃，水阁对山亭。渚莲千朵白，岸柳两行青。」传读zhuàn，是解释经书的文字（《春秋》三传）；鹡鸰出《诗经·小雅·常棣》「脊令在原，兄弟急难」，象征兄弟友爱；荻读dí似芦苇，青萍即浮萍；铎读duó是悬檐下遇风作响的铃，雨淋铃是唐明皇雨中闻铃悼杨贵妃的乐曲；渚读zhǔ是水边，渚莲即水边荷花。韵脚经、鸰、萍、铃、亭、青押下平九青。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
