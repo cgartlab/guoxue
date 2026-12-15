@@ -17975,5 +17975,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1284-san-xian-bian-he-chang-qi-yu',
+        num: '1284',
+        title: '声律启蒙 · 下卷十二侵 · 三献卞和尝泣玉，四知杨震固辞金',
+        subtitle: '声律启蒙课堂 · 第一百五十八课 · 十二侵其一后半 · 卞和泣玉守贞，杨震辞金清廉',
+        path: 'lessons/1284-san-xian-bian-he-chang-qi-yu/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百五十八课 · 《声律启蒙·下卷十二侵》其一后半逐句精讲——「三献卞和尝泣玉，四知杨震固辞金。寂寂秋朝，庭叶因霜摧嫩色；沉沉春夜，砌花随月转清阴。」三献卞和＝卞和三次献玉璞（厉王、武王、文王），泣尽继之以血（《韩非子·和氏》）；四知杨震＝杨震却金「天知神知我知子知」（《后汉书·杨震传》）；寂寂秋朝、沉沉春夜写霜摧叶色、月转花阴（砌＝台阶，阴＝荫）。韵脚金阴押下平十二侵，玉色不入韵；十二侵其一全篇完结。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
