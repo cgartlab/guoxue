@@ -17919,5 +17919,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1280-chun-dui-chi-jiao-dui-tou',
+        num: '1280',
+        title: '声律启蒙 · 下卷十一尤 · 唇对齿，角对头，策马对骑牛',
+        subtitle: '声律启蒙课堂 · 第一百五十四课 · 十一尤其二开篇 · 策马骑牛藏典，杨柳木兰写风物',
+        path: 'lessons/1280-chun-dui-chi-jiao-dui-tou/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百五十四课 · 《声律启蒙·下卷十一尤》其二开篇逐句精讲——「唇对齿，角对头，策马对骑牛。毫尖对笔底，绮阁对雕镂。杨柳岸，荻芦洲，语燕对啼鸠。客乘金络马，人泛木兰舟。」唇齿相依、崭露头角；策马用孙刘赛马、孟之反殿后典，骑牛用老子青牛出关、骑牛觅牛；毫尖出梅尧臣、笔底出刘禹锡，绮阁出葛洪《抱朴子》；杨柳岸用柳永「晓风残月」，荻芦洲用杜甫「洲前芦荻花」；金络马出胡曾，木兰舟出李峤。韵脚头牛洲鸠舟押下平十一尤。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
