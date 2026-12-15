@@ -18017,5 +18017,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1287-si-dui-zhu-jian-dui-qin',
+        num: '1287',
+        title: '声律启蒙 · 下卷十二侵 · 丝对竹，剑对琴，素志对丹心',
+        subtitle: '声律启蒙课堂 · 第一百六十一课 · 十二侵其三开篇 · 子罕辞玉以不贪为宝，傅说为霖解岁旱',
+        path: 'lessons/1287-si-dui-zhu-jian-dui-qin/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百六十一课 · 《声律启蒙·下卷十二侵》其三开篇逐句精讲——「丝对竹，剑对琴，素志对丹心。千愁对一醉，虎啸对龙吟。子罕玉，不疑金，往古对来今。天寒邹吹律，岁旱傅为霖。」丝竹＝八音中的弦乐器与管乐器，丝对竹、剑对琴一器一武；素志＝平素本志，丹心＝赤诚之心；子罕以不贪为宝、辞玉不受（《左传·襄公十五年》）；直不疑被疑盗金、买金偿还（《史记》）；邹衍吹律生暖（《列子·汤问》），傅说「若岁大旱，用汝作霖雨」（《尚书·说命》）。韵脚琴心吟金今霖押下平十二侵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
