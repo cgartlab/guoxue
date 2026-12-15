@@ -17905,5 +17905,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1279-shi-xing-zi-you-chang-fan-zhao',
+        num: '1279',
+        title: '声律启蒙 · 下卷十一尤 · 适兴子猷常泛棹，思归王粲强登楼',
+        subtitle: '声律启蒙课堂 · 第一百五十三课 · 十一尤其一后半 · 子猷泛棹王粲楼，佳人插鬓舞缠头',
+        path: 'lessons/1279-shi-xing-zi-you-chang-fan-zhao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百五十三课 · 《声律启蒙·下卷十一尤》其一后半段逐句精讲——「适兴子猷常泛棹，思归王粲强登楼。窗下佳人，妆罢重将金插鬓；筵前舞妓，曲终还要锦缠头。」子猷即王徽之，雪夜访戴「乘兴而行，兴尽而返」出《世说新语》；王粲依刘表不得志，作《登楼赋》思归；金插鬓化王维《扶南曲歌词》，锦缠头出杜牧「舞罢锦缠头」，唐时歌舞毕赠锦缎为赏。韵脚楼、头押下平十一尤，棹、鬓不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
