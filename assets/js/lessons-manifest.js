@@ -17723,5 +17723,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1266-hong-dui-zi-bai-dui-qing',
+        num: '1266',
+        title: '声律启蒙 · 下卷九青 · 红对紫，白对青',
+        subtitle: '声律启蒙课堂 · 第一百四十课 · 九青其一开篇 · 红紫白青成色对，渔火禅灯照夜空',
+        path: 'lessons/1266-hong-dui-zi-bai-dui-qing/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百四十课 · 《声律启蒙·下卷九青》其一前半段逐句精讲——「红对紫，白对青，渔火对禅灯。唐诗对汉史，释典对仙经。龟曳尾，鹤梳翎，月榭对风亭。一轮秋夜月，几点晓天星。」红对紫、白对青是颜色对；渔火是渔船灯火，禅灯（chán）是寺院灯火。唐诗对汉史：唐代诗歌对汉代史书（司马迁《史记》、班固《汉书》）；释典是佛经（释迦牟尼），仙经是道经（道教）。龟曳尾出自《庄子·秋水》，神龟宁可拖尾泥中也不愿死后留骨庙堂，喻自由隐居；鹤梳翎是白鹤梳理羽毛（翎 líng 羽毛）；月榭（xiè，高台敞屋）对风亭。一轮对几点是数量对，秋夜对晓天，月对星。韵脚青、灯、经、翎、亭、星押下平九青。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
