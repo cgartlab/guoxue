@@ -18031,5 +18031,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1288-qu-shuo-zi-gui-wei-di-po',
+        num: '1288',
+        title: '声律启蒙 · 下卷十二侵 · 渠说子规为帝魄，侬知孔雀是家禽',
+        subtitle: '声律启蒙课堂 · 第一百六十二课 · 十二侵其三后半 · 望帝春心托子规，端午系粽七夕针',
+        path: 'lessons/1288-qu-shuo-zi-gui-wei-di-po/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百六十二课 · 《声律启蒙·下卷十二侵》其三后半逐句精讲——「渠说子规为帝魄，侬知孔雀是家禽。屈子沉江，处处舟中争系粽；牛郎渡渚，家家台上竞穿针。」渠＝他、侬＝我；子规＝杜鹃，传说是蜀帝望帝杜宇魂魄所化（「望帝春心托杜鹃」）；屈子＝屈原，投汨罗江，端午包粽子、赛龙舟；牛郎渡渚＝七夕牛郎织女相会，家家穿针乞巧。韵脚禽、针押下平十二侵，十二侵其三全篇完结。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
