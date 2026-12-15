@@ -17807,5 +17807,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1272-xin-dui-jiu-jiang-dui-sheng',
+        num: '1272',
+        title: '声律启蒙 · 下卷十蒸 · 新对旧，降对升，白犬对苍鹰',
+        subtitle: '声律启蒙课堂 · 第一百四十六课 · 十蒸开篇 · 白犬苍鹰藏典，燕雀鹍鹏分小大',
+        path: 'lessons/1272-xin-dui-jiu-jiang-dui-sheng/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百四十六课 · 《声律启蒙·下卷十蒸》开篇逐句精讲——「新对旧，降对升，白犬对苍鹰。葛巾对藜杖，涧水对池冰。张兔网，挂鱼罾，燕雀对鹍鹏。炉中煎药火，窗下读书灯。」白犬是犬戎图腾，苍鹰指西汉敢直谏的郅都；葛巾是葛布头巾、藜杖是藜茎手杖，多为老人御寒之物；罾读zēng是方形鱼网；燕雀喻小人物（陈涉「燕雀安知鸿鹄之志」），鹍鹏即鲲鹏出《庄子·逍遥游》喻志向高远。韵脚升、鹰、冰、罾、鹏、灯押下平十蒸。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
