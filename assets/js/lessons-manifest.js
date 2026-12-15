@@ -17989,5 +17989,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1285-qian-dui-hou-gu-dui-jin',
+        num: '1285',
+        title: '声律启蒙 · 下卷十二侵 · 前对后，古对今，野兽对山禽',
+        subtitle: '声律启蒙课堂 · 第一百五十九课 · 十二侵其二开篇 · 戴逵碎琴见风骨，璞玉浑金是本色',
+        path: 'lessons/1285-qian-dui-hou-gu-dui-jin/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百五十九课 · 《声律启蒙·下卷十二侵》其二开篇逐句精讲——「前对后，古对今，野兽对山禽。犍牛对牝马，水浅对山深。曾点瑟，戴逵琴，璞玉对浑金。艳红花弄色，浓绿柳敷阴。」犍牛＝阉过的牛（jiān），牝马＝母马（pìn）；曾点瑟出《论语·先进》「鼓瑟希，铿尔，舍瑟而作」；戴逵琴出戴逵破琴拒为「王门伶人」；璞玉浑金＝未雕之玉、未炼之金，王戎评山涛语（《世说新语·赏誉》）；艳红弄色、浓绿敷阴写春景。韵脚今禽深琴金阴押下平十二侵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
