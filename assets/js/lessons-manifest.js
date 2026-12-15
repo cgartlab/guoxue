@@ -17863,5 +17863,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1276-gui-dui-ju-mo-dui-sheng',
+        num: '1276',
+        title: '声律启蒙 · 下卷十蒸 · 规对矩，墨对绳，独步对同登',
+        subtitle: '声律启蒙课堂 · 第一百五十课 · 十蒸其三开篇 · 规矩墨绳明法度，惊月跃鱼察物候',
+        path: 'lessons/1276-gui-dui-ju-mo-dui-sheng/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百五十课 · 《声律启蒙·下卷十蒸》其三开篇逐句精讲——「规对矩，墨对绳，独步对同登。吟哦对讽咏，访友对寻僧。风绕屋，水襄陵，紫鹄对苍鹰。鸟寒惊夜月，鱼暖上春冰。」规矩墨绳是木匠画方圆直线的工具，引申法度（《荀子》《离骚》）；独步出李白「草书天下称独步」，同登指同榜登科；吟哦讽咏是诵读，寻僧用翁卷诗；水襄陵出《尚书·尧典》「荡荡怀山襄陵」，紫鹄是天鹅；鸟惊月用王维「月出惊山鸟」，鱼上冰出《礼记·月令》。韵脚绳、登、僧、陵、鹰、冰押下平十蒸。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
