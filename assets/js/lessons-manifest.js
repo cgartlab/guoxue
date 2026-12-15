@@ -17709,5 +17709,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1265-lu-yi-hao-hua-pan-yue-xian',
+        num: '1265',
+        title: '声律启蒙 · 下卷八庚 · 露浥好花潘岳县，风搓细柳亚夫营',
+        subtitle: '声律启蒙课堂 · 第一百三十九课 · 八庚其三收尾 · 河阳花满细柳营严，琴弦风雨诗句鬼神',
+        path: 'lessons/1265-lu-yi-hao-hua-pan-yue-xian/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百三十九课 · 《声律启蒙·下卷八庚》其三后半段（收尾）逐句精讲——「露浥好花潘岳县，风搓细柳亚夫营。抚动琴弦，遽觉座中风雨至；哦成诗句，应知窗外鬼神惊。」露浥（yì）是露水润湿；潘岳县指河阳县，西晋潘岳任县令时遍栽桃李，满县花开，称「河阳一县花」；风搓（cuō）是风像手一样揉搓柳条；亚夫营指西汉周亚夫的细柳营，军纪严明，文帝称「真将军」；遽（jù）觉是忽然觉得，师旷为晋平公鼓清角而风雨骤至（《韩非子·十过》）；哦（é）成是吟成，化用杜甫「笔落惊风雨，诗成泣鬼神」赞李白。韵脚营、惊押下平八庚。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
