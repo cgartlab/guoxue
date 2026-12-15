@@ -17849,5 +17849,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1275-ya-fu-fen-sheng-zhuang-yu-dou',
+        num: '1275',
+        title: '声律启蒙 · 下卷十蒸 · 亚父愤生撞玉斗，周公誓死作金縢',
+        subtitle: '声律启蒙课堂 · 第一百四十九课 · 十蒸其二后半 · 撞斗金縢忠臣志，饿虎饥鹰贪吏名',
+        path: 'lessons/1275-ya-fu-fen-sheng-zhuang-yu-dou/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百四十九课 · 《声律启蒙·下卷十蒸》其二后半段逐句精讲——「亚父愤生撞玉斗，周公誓死作金縢。将军元晖，莫怪人讥为饿虎；侍中卢昶，难逃世号作饥鹰。」亚父是范增，鸿门宴刘邦脱身后张良代献玉斗，范增拔剑撞碎，叹「夺项王天下者必沛公也」；周公愿代武王死，祝册封入金縢之柜，成王开柜见书知忠贞；元晖是北魏贪将人称「饿虎将军」，卢昶是北魏贪臣人称「饥鹰侍中」，昶读chǎng。韵脚縢、鹰押下平十蒸，斗、虎上声不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
