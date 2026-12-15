@@ -17947,5 +17947,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1282-yi-wan-lv-shui-yu-cun-xiao',
+        num: '1282',
+        title: '声律启蒙 · 下卷十一尤 · 一湾绿水渔村小，万里青山佛寺幽',
+        subtitle: '声律启蒙课堂 · 第一百五十六课 · 十一尤其三后半 · 河图洛书启文明，全篇收官',
+        path: 'lessons/1282-yi-wan-lv-shui-yu-cun-xiao/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百五十六课 · 《声律启蒙·下卷十一尤》其三后半逐句精讲——「一湾绿水渔村小，万里青山佛寺幽。龙马呈河，羲皇阐微而画卦；神龟出洛，禹王取法以陈畴。」一湾绿水对万里青山，渔村小对佛寺幽，写水乡山寺之景；龙马负图出黄河，伏羲阐微而画八卦（河图），神龟负书出洛水，大禹取法以陈九畴（洛书），「而」「以」虚字相对。韵脚幽畴押下平十一尤，小卦不入韵；十一尤其三全篇完结。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
