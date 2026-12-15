@@ -17835,5 +17835,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1274-ru-dui-shi-fo-dui-seng',
+        num: '1274',
+        title: '声律启蒙 · 下卷十蒸 · 儒对士，佛对僧，面友对心朋',
+        subtitle: '声律启蒙课堂 · 第一百四十八课 · 十蒸其二开篇 · 面友心朋分真假，千里九霄见志向',
+        path: 'lessons/1274-ru-dui-shi-fo-dui-seng/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百四十八课 · 《声律启蒙·下卷十蒸》其二开篇逐句精讲——「儒对士，佛对僧，面友对心朋。春残对夏老，夜寝对晨兴。千里马，九霄鹏，霞蔚对云蒸。寒堆阴岭雪，春泮水池冰。」面友心朋出扬雄《法言·学行》「朋而不心，面朋也；友而不心，面友也」；晨兴用陶渊明「晨兴理荒秽」，千里马用韩愈《马说》伯乐典，九霄鹏出《庄子·逍遥游》；霞蔚云蒸出《世说新语》《淮南子》；阴岭雪用祖咏「终南阴岭秀」，泮读pàn是冰融。韵脚僧、朋、兴、鹏、蒸、冰押下平十蒸。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
