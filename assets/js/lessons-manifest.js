@@ -17737,5 +17737,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1267-jin-shi-shan-jian-zui',
+        num: '1267',
+        title: '声律启蒙 · 下卷九青 · 晋士只知山简醉，楚人谁识屈原醒',
+        subtitle: '声律启蒙课堂 · 第一百四十一课 · 九青其一后半 · 一醉一醒见胸襟，一绣一画显才情',
+        path: 'lessons/1267-jin-shi-shan-jian-zui/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百四十一课 · 《声律启蒙·下卷九青》其一后半段逐句精讲——「晋士只知山简醉，楚人谁识屈原醒。绣倦佳人，慵把鸳鸯文作枕；吮毫画者，思将孔雀写为屏。」山简是西晋名士，镇守襄阳，常在高阳池纵酒，人称「醉山翁」，童谣唱他「日夕倒载归，酩酊无所知」；屈原是楚国爱国诗人，《楚辞·渔父》有「举世皆浊我独清，众人皆醉我独醒」，「醒」此处读平声近「星」，与「醉」相对、押九青韵。绣倦佳人写绣花绣累的女子懒把鸳鸯绣上枕（慵＝懒，文通纹、作动词）；吮毫画者写画师用口润湿笔尖构思，想把孔雀画上屏风（雀屏中选：李渊射中孔雀眼娶窦氏）。韵脚醒、屏押下平九青。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
