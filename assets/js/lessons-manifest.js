@@ -17821,5 +17821,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1273-zhi-jin-zhu-suo-cheng-wu-feng',
+        num: '1273',
+        title: '声律启蒙 · 下卷十蒸 · 织锦逐梭成舞凤，画屏误笔作飞蝇',
+        subtitle: '声律启蒙课堂 · 第一百四十七课 · 十蒸其一后半 · 织凤画蝇传巧艺，三雅九光见盛事',
+        path: 'lessons/1273-zhi-jin-zhu-suo-cheng-wu-feng/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百四十七课 · 《声律启蒙·下卷十蒸》其一后半段逐句精讲——「织锦逐梭成舞凤，画屏误笔作飞蝇。宴客刘公，座上满斟三雅爵；迎仙汉帝，宫中高插九光灯。」织锦逐梭成舞凤写梭子往来织出凤凰纹；画屏误笔作飞蝇用三国吴画家曹不兴典，误落墨点画成苍蝇，孙权以为真用手弹；三雅爵是刘表的伯雅七升、仲雅六升、季雅五升三只酒器（「雅量」由来）；九光灯是汉武帝七月七日燃九光之灯迎西王母。韵脚蝇、灯押下平十蒸，凤、爵不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
