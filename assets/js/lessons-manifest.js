@@ -18185,5 +18185,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1299-feng-dui-yu-yang-dui-zhan',
+        num: '1299',
+        title: '声律启蒙 · 下卷十四盐 · 逢对遇，仰对瞻，市井对闾阎',
+        subtitle: '声律启蒙课堂 · 第一百七十三课 · 十四盐其三前半 · 逢遇仰瞻，典故入对',
+        path: 'lessons/1299-feng-dui-yu-yang-dui-zhan/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百七十三课 · 《声律启蒙·下卷十四盐》其三前半逐句精讲——「逢对遇，仰对瞻，市井对闾阎。投簪对结绶，握发对掀髯。张绣幕，卷珠帘，石碏对江淹。宵征方肃肃，夜饮已厌厌。」逢遇、仰瞻＝同义相对；市井＝街市（因井为市），闾阎＝里巷民间（闾＝里门，阎＝巷门）；投簪＝弃官、结绶＝系印绶做官（一反一正）；握发＝周公一沐三握发礼贤下士（《史记·鲁周公世家》），掀髯＝笑而须动（髯 rán＝颊须）；石碏（què）＝春秋卫国大夫、大义灭亲（《左传》），江淹＝南朝梁文学家、江郎才尽；宵征方肃肃出《诗经·召南·小星》，夜饮已厌厌（厌读 yān）出《诗经·小雅·湛露》；韵脚瞻、阎、髯、帘、淹、厌押下平十四盐，遇、绶、征不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
