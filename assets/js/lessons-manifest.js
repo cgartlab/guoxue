@@ -18059,5 +18059,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1290-chuang-xia-shu-sheng-shi-feng-yong',
+        num: '1290',
+        title: '声律启蒙 · 下卷十三覃 · 窗下书生时讽咏，筵前酒客日耽酣',
+        subtitle: '声律启蒙课堂 · 第一百六十四课 · 十三覃其一后半 · 秋牧春蚕，十三覃其一完结',
+        path: 'lessons/1290-chuang-xia-shu-sheng-shi-feng-yong/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百六十四课 · 《声律启蒙·下卷十三覃》其一后半逐句精讲——「窗下书生时讽咏，筵前酒客日耽酣。白草满郊，秋日牧征人之马；绿桑盈亩，春时供农妇之蚕。」窗下对筵前、书生对酒客、时对日、讽咏对耽酣；白草对绿桑、满郊对盈亩、秋日对春时、牧征人之马对供农妇之蚕；讽咏＝诵读吟咏，筵（yán）＝酒席，耽（dān）＝沉溺，酣（hān）＝饮酒尽兴；白草＝边地牧草，秋枯色白（岑参「北风卷地白草折」），征人＝出征将士；盈＝满，亩（mǔ）＝田地，供（gōng）＝供给。韵脚酣、蚕押下平十三覃，十三覃其一全篇完结。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
