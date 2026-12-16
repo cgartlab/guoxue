@@ -18129,5 +18129,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1295-bei-dui-le-ai-dui-xian',
+        num: '1295',
+        title: '声律启蒙 · 下卷十四盐 · 悲对乐，爱对嫌，玉兔对银蟾',
+        subtitle: '声律启蒙课堂 · 第一百六十九课 · 十四盐其一开篇 · 玉兔银蟾，苦李甜瓜',
+        path: 'lessons/1295-bei-dui-le-ai-dui-xian/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百六十九课 · 《声律启蒙·下卷十四盐》其一开篇逐句精讲——「悲对乐，爱对嫌，玉兔对银蟾。醉侯对诗史，眼底对眉尖。风飁飁，雨绵绵，李苦对瓜甜。画堂施锦帐，酒市舞青帘。」玉兔、银蟾都代指月亮；醉侯＝西晋刘伶，诗史＝杜甫；眼底＝眼里，眉尖＝眉头；飁飁（xí xí）＝风大的样子，雨绵绵＝细雨连绵；李苦＝道旁苦李（王戎识李），瓜甜＝东陵瓜（邵平青门种瓜）；画堂＝华丽的厅堂，施＝张设，青帘＝青色酒旗（代指酒家）。韵脚嫌、蟾、尖、甜、帘押下平十四盐。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
