@@ -18199,5 +18199,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1300-xin-bian-xiao-ren-chang-qi-qi',
+        num: '1300',
+        title: '声律启蒙 · 下卷十四盐 · 心褊小人长戚戚，礼多君子屡谦谦',
+        subtitle: '声律启蒙课堂 · 第一百七十四课 · 十四盐其三后半 · 小人君子对，诗易两经收官',
+        path: 'lessons/1300-xin-bian-xiao-ren-chang-qi-qi/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百七十四课 · 《声律启蒙·下卷十四盐》其三后半逐句精讲——「心褊小人长戚戚，礼多君子屡谦谦。美刺殊文，备三百五篇诗咏；吉凶异画，变六十四卦爻占。」褊 biǎn＝心胸狭窄；戚戚＝忧愁，《论语·述而》「君子坦荡荡，小人长戚戚」；谦谦＝谦逊，《周易·谦卦》「谦谦君子，卑以自牧」；美刺＝赞美与讽刺，是《诗经》三百零五篇的两种笔法；吉凶异画、六十四卦爻占＝《周易》以卦爻占卜吉凶（爻 yáo、占 zhān）；韵脚谦、占押下平十四盐，戚、咏不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
