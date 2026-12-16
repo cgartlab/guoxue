@@ -18073,5 +18073,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1291-jiang-dui-yu-ke-dui-kan',
+        num: '1291',
+        title: '声律启蒙 · 下卷十三覃 · 将对欲，可对堪，德被对恩覃',
+        subtitle: '声律启蒙课堂 · 第一百六十五课 · 十三覃其二开篇 · 权衡对尺度，魏征直谏王衍清谈',
+        path: 'lessons/1291-jiang-dui-yu-ke-dui-kan/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百六十五课 · 《声律启蒙·下卷十三覃》其二开篇逐句精讲——「将对欲，可对堪，德被对恩覃。权衡对尺度，雪寺对云庵。安邑枣，洞庭柑，不愧对无惭。魏征能直谏，王衍善清谈。」将＝将要、欲＝想要，可＝可以、堪＝能够；德被＝恩德遍布（被 bèi＝覆盖），恩覃＝恩泽广施（覃 tán＝延及）；权衡＝秤（权＝秤锤，衡＝秤杆），尺度＝量长短的工具；安邑枣（今山西运城，出《史记·货殖列传》「安邑千树枣」）、洞庭柑（太湖洞庭山名产）；魏征＝唐太宗名臣，直言敢谏（「以人为镜」）；王衍＝西晋名士，善清谈玄理。韵脚堪、覃、庵、柑、惭、谈押下平十三覃。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
