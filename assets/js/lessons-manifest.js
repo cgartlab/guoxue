@@ -18087,5 +18087,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1292-zi-li-zhai-qu-cong-shan-bei',
+        num: '1292',
+        title: '声律启蒙 · 下卷十三覃 · 紫梨摘去从山北，丹荔传来自海南',
+        subtitle: '声律启蒙课堂 · 第一百六十六课 · 十三覃其二后半 · 攘鸡养狙，十三覃其二完结',
+        path: 'lessons/1292-zi-li-zhai-qu-cong-shan-bei/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百六十六课 · 《声律启蒙·下卷十三覃》其二后半逐句精讲——「紫梨摘去从山北，丹荔传来自海南。攘鸡非君子所为，但当月一；养狙是山公之智，止用朝三。」紫梨出《洞冥记》「涂山之背，梨大如升，紫色，千年一花，亦曰紫轻梨」；丹荔＝荔枝，熟时色红，海南远道传来；攘鸡出《孟子·滕文公下》「日攘其邻之鸡」，攘（rǎng）＝偷窃，「月攘一鸡」喻知错不改；养狙出《庄子·齐物论》「狙公赋芧，朝三暮四」，狙（jū）＝猕猴，芧（xù）＝橡子，「名实未亏而喜怒为用」。韵脚南、三押下平十三覃，十三覃其二全篇完结。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
