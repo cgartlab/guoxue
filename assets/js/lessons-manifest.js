@@ -18045,5 +18045,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1289-qian-dui-bai-liang-dui-san',
+        num: '1289',
+        title: '声律启蒙 · 下卷十三覃 · 千对百，两对三，地北对天南',
+        subtitle: '声律启蒙课堂 · 第一百六十三课 · 十三覃其一开篇 · 山泼黛水挼蓝，凤飞翙翙虎视眈眈',
+        path: 'lessons/1289-qian-dui-bai-liang-dui-san/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百六十三课 · 《声律启蒙·下卷十三覃》其一开篇逐句精讲——「千对百，两对三，地北对天南。佛堂对仙洞，道院对禅庵。山泼黛，水挼蓝，雪岭对云潭。凤飞方翙翙，虎视已眈眈。」千对百、两对三为数字对，地北对天南为方位对；佛堂、禅庵属佛，仙洞、道院属道；黛（dài）＝青黑颜料，山色如泼黛；挼（ruá）＝揉搓，水色如揉蓝；翙翙（huì huì）＝鸟飞声，出《诗经·大雅·卷阿》「凤凰于飞，翙翙其羽」；眈眈（dān dān）＝注视貌，出《周易·颐卦》「虎视眈眈」。韵脚三南庵蓝潭眈押下平十三覃。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
