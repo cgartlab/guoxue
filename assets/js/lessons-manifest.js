@@ -18171,5 +18171,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1298-duo-shuo-zhi-san-tang-jing-de',
+        num: '1298',
+        title: '声律启蒙 · 下卷十四盐 · 夺槊至三唐敬德，弈棋第一晋王恬',
+        subtitle: '声律启蒙课堂 · 第一百七十二课 · 十四盐其二后半 · 敬德夺槊王恬棋，十四盐其二完结',
+        path: 'lessons/1298-duo-shuo-zhi-san-tang-jing-de/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百七十二课 · 《声律启蒙·下卷十四盐》其二后半逐句精讲——「夺槊至三唐敬德，弈棋第一晋王恬。南浦客归，湛湛春波千顷净；西楼人悄，弯弯夜月一钩纤。」夺槊至三出《旧唐书·尉迟敬德传》，唐初名将尉迟敬德三次夺下齐王李元吉的长槊；弈棋第一出《晋书·王恬传》，东晋王恬（丞相王导次子）善弈棋、为「中兴第一」；南浦＝南面水边、古诗常作送别之地，湛湛＝水清澈，戴复古「南浦春波碧，东风送客船」；西楼人悄（qiǎo＝寂静），弯弯夜月一钩纤，化用李煜《相见欢》「无言独上西楼，月如钩」；韵脚恬、纤押下平十四盐，德（入声）、净（去声）不入韵，十四盐其二全篇完结。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
