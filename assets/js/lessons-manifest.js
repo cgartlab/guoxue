@@ -18143,5 +18143,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1296-heng-shuo-fu-shi-chuan-meng-de',
+        num: '1296',
+        title: '声律启蒙 · 下卷十四盐 · 横槊赋诗传孟德，引壶酌酒尚陶潜',
+        subtitle: '声律启蒙课堂 · 第一百七十课 · 十四盐其一后半 · 孟德陶潜，十四盐其一完结',
+        path: 'lessons/1296-heng-shuo-fu-shi-chuan-meng-de/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百七十课 · 《声律启蒙·下卷十四盐》其一后半逐句精讲——「横槊赋诗传孟德，引壶酌酒尚陶潜。两曜迭明，日东生而月西出；五行式序，水下润而火上炎。」槊（shuò）＝长矛，孟德＝曹操的字，横槊赋诗出苏轼《前赤壁赋》「酾酒临江，横槊赋诗，固一世之雄也」；陶潜＝陶渊明，「引壶酌酒」化用《归去来兮辞》「引壶觞以自酌，眄庭柯以怡颜」，尚＝推崇；两曜＝日月，迭明＝轮流光明，《礼记·礼器》「大明生于东，月生于西」；五行＝金木水火土，式序＝按次序，《尚书·洪范》「水曰润下，火曰炎上」；韵脚潜、炎押下平十四盐，十四盐其一全篇完结。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
