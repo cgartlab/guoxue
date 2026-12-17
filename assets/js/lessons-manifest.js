@@ -18283,5 +18283,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1306-he-shui-yi-yuan-xing-mi-mi',
+        num: '1306',
+        title: '声律启蒙 · 下卷十五咸 · 河水一源形弥弥，泰山万仞势岩岩',
+        subtitle: '声律启蒙课堂 · 第一百八十课 · 十五咸其三后段 · 缁衣颂德贝锦谗，十五咸韵此全收',
+        path: 'lessons/1306-he-shui-yi-yuan-xing-mi-mi/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百八十课 · 《声律启蒙·下卷十五咸》其三后段逐句精讲——「河水一源形弥弥，泰山万仞势岩岩。郑为武公，赋缁衣而美德；周因巷伯，歌贝锦以伤谗。」河水一源形弥弥＝黄河同源、水势深满（弥弥 mí，《诗经·新台》）；泰山万仞势岩岩＝泰山高万仞、山势巍峨（仞 rèn，岩岩＝高峻，《诗经·节南山》）；郑人赋《诗经·郑风·缁衣》颂郑武公美德（缁 zī＝黑帛朝服）；周人因巷伯（寺人孟子）作《诗经·巷伯》「成是贝锦」伤谗（贝锦喻罗织谗言，谗 chán）；韵脚岩、谗押下平十五咸。配套十道互动测验。十五咸全韵收官。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
