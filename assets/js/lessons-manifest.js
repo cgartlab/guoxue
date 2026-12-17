@@ -18241,5 +18241,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1303-neng-dui-fou-sheng-dui-xian',
+        num: '1303',
+        title: '声律启蒙 · 下卷十五咸 · 能对否，圣对贤，卫瓘对浑瑊',
+        subtitle: '声律启蒙课堂 · 第一百七十七课 · 十五咸其二开篇 · 圣贤名将人物对，蜂采燕衔生机对',
+        path: 'lessons/1303-neng-dui-fou-sheng-dui-xian/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百七十七课 · 《声律启蒙·下卷十五咸》其二开篇逐句精讲——「能对否，圣对贤，卫瓘对浑瑊。雀罗对鱼网，翠巘对苍岩。红罗帐，白布衫，笔格对书函。蕊香蜂竞采，泥软燕争衔。」卫瓘 guàn＝西晋名臣善草书；浑瑊 jiān＝唐代名将、郭子仪部将，两位名将相对；雀罗＝捕雀网（门可罗雀，典出翟公）；鱼网＝捕鱼网（鱼网鸿离，出《诗经·邶风》）；翠巘 yǎn＝青翠山峰（巘＝高山）；红罗帐对白布衫＝富对朴；笔格＝笔架，书函＝书信封套；蕊香蜂采、泥软燕衔写春日生机；韵脚贤、瑊、岩、衫、函、衔押下平十五咸。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
