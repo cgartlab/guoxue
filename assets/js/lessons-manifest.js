@@ -18227,5 +18227,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1302-han-shi-fen-si-xing',
+        num: '1302',
+        title: '声律启蒙 · 下卷十五咸 · 汉室既能分四姓，周朝何用叛三监',
+        subtitle: '声律启蒙课堂 · 第一百七十六课 · 十五咸其一后段 · 四姓三监兴亡对，王济阮咸豪贫对',
+        path: 'lessons/1302-han-shi-fen-si-xing/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百七十六课 · 《声律启蒙·下卷十五咸》其一后段逐句精讲——「汉室既能分四姓，周朝何用叛三监。破的而探牛心，豪矜王济；竖竿以挂犊鼻，贫笑阮咸。」汉室分四姓＝东汉樊、郭、阴、马四大外戚称「四姓小侯」（《汉纪》又分甲乙丙丁四姓）；周朝三监＝武王封武庚于殷、使管叔蔡叔霍叔三人监督，三监反助武庚叛周；破的探牛心＝王济赌射一箭中靶、割牛心而去，矜 jīn＝夸耀（《世说新语·汰侈》）；竖竿挂犊鼻＝阮咸七月七日晒衣、以竹竿挂粗布短裤，笑其贫（《世说新语·任诞》），犊 dú；韵脚监、咸押下平十五咸，姓、心、济不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
