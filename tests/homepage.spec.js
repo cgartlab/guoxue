@@ -367,6 +367,19 @@ test.describe('Regression', () => {
     await expect(page.locator('.slide-viewport')).toBeVisible();
   });
 
+  test('shenglvqimeng.html 目录页可用', async ({ page }) => {
+    await page.goto(`http://localhost:${PORT}/shenglvqimeng.html`, { waitUntil: 'domcontentloaded' });
+
+    await expect(page.locator('.lyd-layer')).toHaveCount(7);
+    await expect(page.locator('.lyd-card')).toHaveCount(181);
+    await expect(page.locator('.lyd-hero__title')).toContainText('七段复习目录');
+
+    // 点第一张卡能进课件
+    await page.locator('.lyd-card').first().click();
+    await page.waitForLoadState('domcontentloaded');
+    await expect(page.locator('.slide-viewport')).toBeVisible();
+  });
+
   test('dizigui.html 目录页可用', async ({ page }) => {
     await page.goto(`http://localhost:${PORT}/dizigui.html`, { waitUntil: 'domcontentloaded' });
 
