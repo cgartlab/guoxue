@@ -18255,5 +18255,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1304-xiong-nie-shi-qing-wen-zu-ti',
+        num: '1304',
+        title: '声律启蒙 · 下卷十五咸 · 凶孽誓清闻祖逖，王家能乂有巫咸',
+        subtitle: '声律启蒙课堂 · 第一百七十八课 · 十五咸其二后段 · 祖逖誓清巫咸能乂，溪叟渔舍山僧梵宫',
+        path: 'lessons/1304-xiong-nie-shi-qing-wen-zu-ti/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百七十八课 · 《声律启蒙·下卷十五咸》其二后段逐句精讲——「凶孽誓清闻祖逖，王家能乂有巫咸。溪叟新居，渔舍清幽临水岸；山僧久隐，梵宫寂寞倚云岩。」凶孽誓清闻祖逖＝东晋祖逖闻鸡起舞、中流击楫立誓收复中原，逖 tì；王家能乂有巫咸＝乂 yì＝治理，巫咸为商代贤臣辅王治国；溪叟＝溪边老翁（叟 sǒu），渔舍临水岸＝渔家小屋清幽；山僧久隐＝山中僧人久居，梵宫＝佛寺（梵 fàn），倚云岩＝高倚云中山岩；韵脚咸、岩押下平十五咸，逖、岸不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
