@@ -18269,5 +18269,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1305-guan-dui-dai-mao-dui-shan',
+        num: '1305',
+        title: '声律启蒙 · 下卷十五咸 · 冠对带，帽对衫，议鲠对言谗',
+        subtitle: '声律启蒙课堂 · 第一百七十九课 · 十五咸其三开篇 · 硕鼠毚兔书册缄，塞角归帆十五咸',
+        path: 'lessons/1305-guan-dui-dai-mao-dui-shan/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百七十九课 · 《声律启蒙·下卷十五咸》其三开篇逐句精讲——「冠对带，帽对衫，议鲠对言谗。行舟对御马，俗弊对民岩。鼠且硕，兔多毚，史册对书缄。塞城闻奏角，江浦认归帆。」议鲠 gěng＝耿直的议论（鲠＝鱼骨引申刚直），言谗 chán＝说人坏话；民岩本作民碞 yán＝民心险恶（《尚书·召诰》）；鼠且硕出《诗经·魏风·硕鼠》喻贪官，兔多毚 chán 出《诗经·巧言》狡兔；书缄 jiān＝书信；塞 sài 城＝边城，奏角＝吹号角，江浦＝江边，认归帆＝辨认归舟；韵脚衫、谗、岩、毚、缄、帆押下平十五咸。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
