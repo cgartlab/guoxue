@@ -18297,5 +18297,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1307-xia-juan-shi-wu-yun-zong-jie',
+        num: '1307',
+        title: '声律启蒙 · 下卷十五韵总结',
+        subtitle: '声律启蒙课堂 · 第一百八十一课 · 一先到十五咸 · 十五韵八十九课一张网',
+        path: 'lessons/1307-xia-juan-shi-wu-yun-zong-jie/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百八十一课 · 《声律启蒙》下卷十五韵总结课——下卷从「一先」到「十五咸」共十五个下平声韵，依平水韵下平先、萧、肴、豪、歌、麻、阳、庚、青、蒸、尤、侵、覃、盐、咸次序排列。本站把下卷逐韵拆讲，共八十九课（一先至十蒸每韵六课、十一尤五课、十二侵至十五咸每韵六课）。本课把十五韵的次序、每韵开头的三字对、押韵规矩、对仗阶梯、下卷的名句与典故一次串起来，帮学生把散着念过的八十九课连成一张网。上卷总结见第1217课，两卷共三十韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
