@@ -18213,5 +18213,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1301-qing-dui-zhuo-ku-dui-xian',
+        num: '1301',
+        title: '声律启蒙 · 下卷十五咸 · 清对浊，苦对咸，一启对三缄',
+        subtitle: '声律启蒙课堂 · 第一百七十五课 · 十五咸其一开篇 · 缄言慎语，扇衫寄情',
+        path: 'lessons/1301-qing-dui-zhuo-ku-dui-xian/index.html',
+        grade: '小学中高年级',
+        description: '声律启蒙课堂第一百七十五课 · 《声律启蒙·下卷十五咸》其一开篇逐句精讲——「清对浊，苦对咸，一启对三缄。烟蓑对雨笠，月榜对风帆。莺睍睆，燕呢喃，柳杞对松杉。情深悲素扇，泪痛湿青衫。」一启对三缄＝一次开口对三次封口，三缄出《说苑·敬慎》孔子观周庙金人「三缄其口」；月榜＝月下行舟（榜 bàng＝船桨、代指船）；睍睆 xiàn huǎn 出《诗经·邶风·凯风》「睍睆黄鸟」，形容鸟声清和圆转；情深悲素扇＝班婕妤《怨歌行》以团扇自比、秋来见弃；泪痛湿青衫＝白居易《琵琶行》「江州司马青衫湿」；韵脚咸、缄、帆、喃、杉、衫押下平十五咸，浊、笠、榜、睆、扇不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'shenglvqimeng',
+        tier: 'core',
+        featured: false
     }
 ];
