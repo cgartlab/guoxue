@@ -18339,5 +18339,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1310-shang-wang-dao-yu-han-zu-ge-feng',
+        num: '1310',
+        title: '龙文鞭影 · 卷一一东 · 商王祷雨，汉祖歌风',
+        subtitle: '龙文鞭影课堂 · 第三课 · 一东典故第二联 · 秀巡河北策据江东',
+        path: 'lessons/1310-shang-wang-dao-yu-han-zu-ge-feng/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第三课 · 《龙文鞭影》卷一「一东」典故第二联逐句精讲——「商王祷雨，汉祖歌风。秀巡河北，策据江东。」商王＝商汤，七年大旱，剪发断爪、以身祷于桑林（出《淮南子·主术训》）；汉祖＝刘邦，还乡沛县击筑高歌《大风歌》（出《史记·高祖本纪》）；秀＝刘秀，奉更始帝命巡行河北，除莽苛政，奠定东汉中兴（出《后汉书·光武帝纪》）；策＝孙策，渡江据有江东，临终托付弟弟孙权（出《三国志·吴书·孙破虏讨逆传》）。商王对汉祖、祷雨对歌风；秀对策、巡河北对据江东；韵脚风、东押上平一东，雨、北不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
