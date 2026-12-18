@@ -18395,5 +18395,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1314-zeng-chu-ding-wei-hao-zhe-jia-chong',
+        num: '1314',
+        title: '龙文鞭影 · 卷一一东 · 曾除丁谓，皓折贾充',
+        subtitle: '龙文鞭影课堂 · 第七课 · 一东典故第六联 · 田骄贫贱赵别雌雄',
+        path: 'lessons/1314-zeng-chu-ding-wei-hao-zhe-jia-chong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第七课 · 《龙文鞭影》卷一「一东」典故第六联逐句精讲——「曾除丁谓，皓折贾充。田骄贫贱，赵别雌雄。」曾除丁谓＝北宋宰相王曾查明丁谓与雷允恭擅移皇陵、隐情不报，丁谓获罪（出《续资治通鉴》）；皓折贾充＝东吴末帝孙皓答贾充酷刑是专对付奸诈不忠之人，贾充惭愧折服；田骄贫贱＝魏文侯师田子方答太子击「贫贱者骄人耳」（出《史记·魏世家》）；赵别雌雄＝东汉赵温「大丈夫当雄飞，安能雌伏」弃官而去（出《后汉书·赵温传》）。韵脚充、雄押上平一东，谓、贱不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
