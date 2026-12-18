@@ -18381,5 +18381,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1313-wang-lun-shi-lu-wei-jiang-he-rong',
+        num: '1313',
+        title: '龙文鞭影 · 卷一一东 · 王伦使虏，魏绛和戎',
+        subtitle: '龙文鞭影课堂 · 第六课 · 一东典故第五联 · 恂留河内何守关中',
+        path: 'lessons/1313-wang-lun-shi-lu-wei-jiang-he-rong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第六课 · 《龙文鞭影》卷一「一东」典故第五联逐句精讲——「王伦使虏，魏绛和戎。恂留河内，何守关中。」王伦使虏＝南宋王伦屡使金国议和、被扣九年不降遇害（出《宋史·王伦传》）；魏绛 jiàng 和戎＝春秋晋大夫陈和戎五利、晋悼公采纳复霸（出《左传·襄公四年》）；恂 xún 留河内＝东汉寇恂经邓禹推荐守河内、筹饷御敌（出《后汉书·寇恂传》）；何守关中＝西汉萧何镇关中供军需、论功第一（出《史记·萧相国世家》）。韵脚戎、中押上平一东，虏、内不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
