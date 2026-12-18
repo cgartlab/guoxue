@@ -18451,5 +18451,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1318-zhan-feng-ling-yin-bian-ri-er-tong',
+        num: '1318',
+        title: '龙文鞭影 · 卷一一东 · 占风令尹，辩日儿童',
+        subtitle: '龙文鞭影课堂 · 第十一课 · 一东典故第十联 · 敝履东郭粗服张融',
+        path: 'lessons/1318-zhan-feng-ling-yin-bian-ri-er-tong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第十一课 · 《龙文鞭影》卷一「一东」典故第十联逐句精讲——「占风令尹，辩日儿童。敝履东郭，粗服张融。」占风令尹＝关令尹喜望紫气浮关，迎老子请著《道德经》（出《列仙传》等）；辩日儿童＝孔子东游遇两小儿争太阳远近，不能决（出《列子·汤问》）；敝履东郭＝西汉东郭先生鞋有上无下雪中自若，后因直谏任郡都尉（出《史记·滑稽列传》）；粗服张融＝南齐张融衣服粗旧，齐高帝赐自己穿过的旧衣按身材改裁（出《南齐书·张融传》）。韵脚童、融押上平一东，尹、郭不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
