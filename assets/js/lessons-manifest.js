@@ -18325,5 +18325,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1309-zhong-hua-da-xiao-wu-mu-jing-zhong',
+        num: '1309',
+        title: '龙文鞭影 · 卷一一东 · 重华大孝，武穆精忠',
+        subtitle: '龙文鞭影课堂 · 第二课 · 一东典故第一联 · 尧眉八彩舜目重瞳',
+        path: 'lessons/1309-zhong-hua-da-xiao-wu-mu-jing-zhong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第二课 · 《龙文鞭影》卷一「一东」典故第一联逐句精讲——「重华大孝，武穆精忠。尧眉八彩，舜目重瞳。」重华＝舜（光华并尧，出《尚书》），舜父顽母嚣弟傲仍和以孝，孔孟称大孝（《史记·五帝本纪》）；武穆＝岳飞谥号，精忠＝忠心报国（背刺「精忠报国」为通说，《宋史》作「尽忠报国」）；尧眉八彩＝传说尧眉八色，出《论衡·骨相》；舜目重瞳＝一眼两个瞳仁，重读 chóng（出《史记正义》《史记·项羽本纪》）。孝对忠、眉对目；韵脚忠、瞳押上平一东，孝、彩不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
