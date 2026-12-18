@@ -18437,5 +18437,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1317-he-ning-yi-bo-ren-jie-yao-long',
+        num: '1317',
+        title: '龙文鞭影 · 卷一一东 · 和凝衣钵，仁杰药笼',
+        subtitle: '龙文鞭影课堂 · 第十课 · 一东典故第九联 · 义伦清节展获和风',
+        path: 'lessons/1317-he-ning-yi-bo-ren-jie-yao-long/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第十课 · 《龙文鞭影》卷一「一东」典故第九联逐句精讲——「和凝衣钵，仁杰药笼。义伦清节，展获和风。」和凝衣钵＝五代后晋宰相和凝中进士第十三，后主考把欣赏的范质也定为第十三，约定传衣钵，范质后果为相（出《渑水燕谈录》）；仁杰药笼＝元行冲以良药自比，狄仁杰称他「药笼中物，不可一日无」（出《旧唐书·元行冲传》）；义伦清节＝北宋沈义伦灭蜀后不搜刮，回京箱中只有图书（出《宋史·沈伦传》）；展获和风＝柳下惠被孟子称为「圣之和者也」，风范使鄙夫宽、薄夫敦（出《孟子·万章下》）。韵脚笼、风押上平一东，钵、节不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
