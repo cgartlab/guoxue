@@ -18423,5 +18423,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1316-ju-bo-gao-yi-xu-shu-yin-gong',
+        num: '1316',
+        title: '龙文鞭影 · 卷一一东 · 巨伯高谊，许叔阴功',
+        subtitle: '龙文鞭影课堂 · 第九课 · 一东典故第八联 · 代雨李靖止雹王崇',
+        path: 'lessons/1316-ju-bo-gao-yi-xu-shu-yin-gong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第九课 · 《龙文鞭影》卷一「一东」典故第八联逐句精讲——「巨伯高谊，许叔阴功。代雨李靖，止雹王崇。」巨伯高谊＝东汉荀巨伯远道探病友，胡人攻城不肯逃，愿以身代友死，胡人惭愧撤兵（出《世说新语·德行》）；许叔阴功＝南宋名医许叔微行医济世积阴德，梦神预告后果以第五名授官（出《夷坚志》等）；代雨李靖＝唐李靖代龙王行雨，不知一滴一尺，连滴二十余滴淹了家乡（出《续玄怪录》）；止雹王崇＝北魏孝子王崇居丧哀毁，冰雹至田边倏止，十顷无损（出《魏书·孝感传》）。韵脚功、崇押上平一东，谊、靖不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
