@@ -18353,5 +18353,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1311-tai-zong-huai-yao-huan-dian-cheng-cong',
+        num: '1311',
+        title: '龙文鞭影 · 卷一一东 · 太宗怀鹞，桓典乘骢',
+        subtitle: '龙文鞭影课堂 · 第四课 · 一东典故第三联 · 嘉宾赋雪圣祖吟虹',
+        path: 'lessons/1311-tai-zong-huai-yao-huan-dian-cheng-cong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第四课 · 《龙文鞭影》卷一「一东」典故第三联逐句精讲——「太宗怀鹞，桓典乘骢。嘉宾赋雪，圣祖吟虹。」太宗怀鹞 yào＝唐太宗把鹞藏入怀中听魏徵进谏，鹞竟闷死（出《隋唐嘉话》《资治通鉴》）；桓典乘骢 cōng＝东汉侍御史桓典常骑青白色骢马，京师称「避骢马御史」（出《后汉书·桓典传》）；嘉宾赋雪＝谢惠连《雪赋》写梁孝王兔园赏雪、命司马相如作赋；圣祖吟虹＝明太祖朱元璋微服见彩虹口占两句，彭友信续成全诗（出《碧里杂存》）。韵脚骢、虹押上平一东，鹞、雪不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
