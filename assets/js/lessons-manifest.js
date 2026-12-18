@@ -18479,5 +18479,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1320-wei-wen-zhu-wu-yang-xiao-zun-zhong',
+        num: '1320',
+        title: '龙文鞭影 · 卷一一东 · 韦文朱武，阳孝尊忠',
+        subtitle: '龙文鞭影课堂 · 第十三课 · 一东典故第十二联 · 倚闾贾母投阁扬雄',
+        path: 'lessons/1320-wei-wen-zhu-wu-yang-xiao-zun-zhong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第十三课 · 《龙文鞭影》卷一「一东」典故第十二联逐句精讲——「韦文朱武，阳孝尊忠。倚闾贾母，投阁扬雄。」韦文＝前秦韦逞母宋氏隔绛纱帐授《周礼》号宣文君（出《晋书·列女传》）；朱武＝东晋朱序母韩氏筑夫人城退敌（出《晋书·朱序传》）；阳孝尊忠＝王阳过九折坂惜身辞官为孝，王尊过此呵车而进为忠（出《汉书·王尊传》）；倚闾贾母＝王孙贾母倚门倚闾责子勤王，贾诛淖齿定齐（出《战国策·齐策》）；投阁扬雄＝扬雄校书天禄阁，因门人刘棻获罪怕株连跳阁几死（出《汉书·扬雄传》）。韵脚忠、雄押上平一东，武、母不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
