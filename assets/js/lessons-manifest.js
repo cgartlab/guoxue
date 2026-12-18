@@ -18311,5 +18311,19 @@ window.GUOXUE_LESSONS = [
         subject: 'shenglvqimeng',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1308-cu-cheng-si-zi-hai-er-tong-meng',
+        num: '1308',
+        title: '龙文鞭影 · 卷一一东 · 粗成四字，诲尔童蒙',
+        subtitle: '龙文鞭影课堂 · 第一课 · 卷一一东开篇 · 经书暇日子史须通',
+        path: 'lessons/1308-cu-cheng-si-zi-hai-er-tong-meng/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第一课 · 《龙文鞭影》卷一「一东」开篇四句逐句精讲——「粗成四字，诲尔童蒙。经书暇日，子史须通。」粗成四字＝作者自谦，全书大致编成四字一句的韵语；诲尔童蒙＝用来教导你们这些初学孩童（诲 huì，童蒙出《易经·蒙卦》）；经书暇日＝读完四书五经等正课剩下的空闲时间（暇 xiá）；子史须通＝诸子百家与史书也须读懂贯通。前两句讲体例与对象，后两句讲读法与范围；蒙、通押上平一东。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];

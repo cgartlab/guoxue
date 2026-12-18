@@ -275,5 +275,13 @@ window.GUOXUE_CATEGORIES = [
         description: '《声律启蒙》逐韵精讲 · 云对雨，雪对风',
         status: 'ready',
         order: 33
+    },
+    {
+        key: 'longwenbianying',
+        label: '龙文鞭影课堂',
+        num: '34',
+        description: '《龙文鞭影》四字韵语 · 一卷故事一部典故库',
+        status: 'ready',
+        order: 34
     }
 ];
