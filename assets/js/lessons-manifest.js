@@ -18465,5 +18465,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1319-lu-qi-chu-huan-peng-chong-yan-gong',
+        num: '1319',
+        title: '龙文鞭影 · 卷一一东 · 卢杞除患，彭宠言功',
+        subtitle: '龙文鞭影课堂 · 第十二课 · 一东典故第十一联 · 放歌渔者鼓枻诗翁',
+        path: 'lessons/1319-lu-qi-chu-huan-peng-chong-yan-gong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第十二课 · 《龙文鞭影》卷一「一东」典故第十一联逐句精讲——「卢杞除患，彭宠言功。放歌渔者，鼓枻诗翁。」卢杞除患＝唐虢州刺史请分官猪三千赐贫民、不移祸他州，德宗赞其有宰相胸怀，但后为奸臣，看人不可因一事定终身（出《新唐书》）；彭宠言功＝东汉彭宠运粮有功自夸，朱浮以「辽东白豕」讽其见识浅（出《后汉书》）；放歌渔者＝唐崔铉问楚江渔者是否隐士，答姜子牙严子陵「钓其名耳」（出《尚友录》）；鼓枻诗翁＝宋卓彦恭夜遇洞庭老翁，答「无鱼有诗」，敲桨而歌不告姓名（出《明语林》）。韵脚功、翁押上平一东，患、者不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
