@@ -18367,5 +18367,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1312-ye-xian-qiu-shui-xuan-sheng-chun-feng',
+        num: '1312',
+        title: '龙文鞭影 · 卷一一东 · 邺仙秋水，宣圣春风',
+        subtitle: '龙文鞭影课堂 · 第五课 · 一东典故第四联 · 恺崇斗富浑濬争功',
+        path: 'lessons/1312-ye-xian-qiu-shui-xuan-sheng-chun-feng/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第五课 · 《龙文鞭影》卷一「一东」典故第四联逐句精讲——「邺仙秋水，宣圣春风。恺崇斗富，浑濬争功。」邺仙＝唐代李泌（bì），封邺侯、好神仙之术，贺知章称其「目如秋水」（出《邺侯外传》）；宣圣＝孔子，东方朔答汉武帝「孔子如春风，至则万物生」（出《尚友录》）；恺崇斗富＝西晋王恺与石崇比富，石崇击碎珊瑚另出六七株（出《世说新语·汰侈》）；浑濬争功＝灭吴之役王浑迟疑不渡、王濬先入建业，王浑上表争功（出《晋书·王濬传》）。韵脚风、功押上平一东，水、富不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
