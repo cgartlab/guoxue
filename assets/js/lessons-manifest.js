@@ -18409,5 +18409,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1315-wang-rong-jian-yao-pei-kai-qing-tong',
+        num: '1315',
+        title: '龙文鞭影 · 卷一一东 · 王戎简要，裴楷清通',
+        subtitle: '龙文鞭影课堂 · 第八课 · 一东典故第七联 · 子尼名士少逸神童',
+        path: 'lessons/1315-wang-rong-jian-yao-pei-kai-qing-tong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第八课 · 《龙文鞭影》卷一「一东」典故第七联逐句精讲——「王戎简要，裴楷清通。子尼名士，少逸神童。」王戎简要、裴楷清通＝钟会评两位西晋名臣：王戎简约扼要、裴楷清明通达，后来同任吏部尚书（出《世说新语·赏誉》）；子尼名士＝蔡克（字子尼）被陈留郡推为名士，看品格不看官位（出《晋书·蔡谟传》）；少逸神童＝北宋刘少逸十一岁联句惊倒王禹偁、罗处约，赐进士及第（出《诗话总龟·幼敏门》）。韵脚通、童押上平一东，要、士不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
