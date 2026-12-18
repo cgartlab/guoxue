@@ -18493,5 +18493,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1321-liang-ji-zhi-hu-feng-hou-dang-xiong',
+        num: '1321',
+        title: '龙文鞭影 · 卷一一东 · 梁姬值虎，冯后当熊',
+        subtitle: '龙文鞭影课堂 · 第十四课 · 一东典故第十三联 · 罗敷陌上通德宫中',
+        path: 'lessons/1321-liang-ji-zhi-hu-feng-hou-dang-xiong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第十四课 · 《龙文鞭影》卷一「一东」典故第十三联逐句精讲——「梁姬值虎，冯后当熊。罗敷陌上，通德宫中。」梁姬值虎＝南宋韩世忠妻梁氏未嫁时见廊下卧「虎」识英雄，后封梁国夫人（出《鹤林玉露》）；冯后当熊＝汉元帝观斗兽熊出，冯婕妤（jié yú）以身挡熊护帝（出《汉书·外戚传》）；罗敷陌上＝汉乐府《陌上桑》秦罗敷采桑，以「使君自有妇，罗敷自有夫」拒诱；通德宫中＝赵飞燕宫人樊通德述宫中旧事，伶玄写成《飞燕外传》。韵脚熊、中押上平一东，虎、敷不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
