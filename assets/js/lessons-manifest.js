@@ -18745,5 +18745,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1339-bo-yu-qi-zhang-mo-di-bei-si',
+        num: '1339',
+        title: '龙文鞭影 · 卷一四支 · 伯俞泣杖，墨翟悲丝',
+        subtitle: '龙文鞭影课堂 · 第三十二课 · 四支第十一、十二联 · 能文曹植，善辩张仪',
+        path: 'lessons/1339-bo-yu-qi-zhang-mo-di-bei-si/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第三十二课 · 《龙文鞭影》卷一「四支」第十一、十二联逐句精讲——「伯俞泣杖，墨翟悲丝。能文曹植，善辩张仪。」伯俞泣杖＝汉代孝子韩伯俞（俞读 yú）被母亲杖打而泣，因杖不疼知母力衰，出《说苑·建本》；墨翟悲丝＝墨子（名翟，读 dí）见染丝而叹「染于苍则苍，染于黄则黄」，推及治国，出《墨子·所染》；能文曹植＝三国曹植（字子建）十岁余善属文，曹操疑其倩人，他答言出为论、下笔成文，出《三国志·陈思王传》；善辩张仪＝战国张仪被诬盗璧遭打，问妻「舌在否」，曰「舌在足矣」，后以连横说六国事秦，出《史记·张仪列传》。四句前联说孝与教，后联说文与辩。韵脚丝、仪押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
