@@ -18591,5 +18591,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1328-gu-di-feng-ge-ci-shi-ji-chuang',
+        num: '1328',
+        title: '龙文鞭影 · 卷一三江 · 古帝凤阁，刺史鸡窗',
+        subtitle: '龙文鞭影课堂 · 第二十一课 · 三江开篇前两联 · 亡秦胡亥，兴汉刘邦',
+        path: 'lessons/1328-gu-di-feng-ge-ci-shi-ji-chuang/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第二十一课 · 《龙文鞭影》卷一「三江」开篇前两联逐句精讲——「古帝凤阁，刺史鸡窗。亡秦胡亥，兴汉刘邦。」古帝凤阁＝黄帝时凤凰在阿阁筑巢，出《文选》卷二十九李善注引《尚书中候》；刺史鸡窗＝晋兖州刺史宋处宗养长鸣鸡于窗前，鸡作人语与谈玄理，出《幽明录》，后以「鸡窗」代指书斋；亡秦胡亥＝秦二世暴政失国；兴汉刘邦＝刘邦胜项羽建立汉朝。前两联一写祥瑞清谈，一写兴亡对照；韵脚窗、邦押上平三江。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
