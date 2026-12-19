@@ -18619,5 +18619,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1330-yu-shan-jing-zhi-lu-men-yin-pang',
+        num: '1330',
+        title: '龙文鞭影 · 卷一三江 · 鱼山警植，鹿门隐庞',
+        subtitle: '龙文鞭影课堂 · 第二十三课 · 三江第五、六联 · 浩从床匿，崧避杖撞',
+        path: 'lessons/1330-yu-shan-jing-zhi-lu-men-yin-pang/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第二十三课 · 《龙文鞭影》卷一「三江」第五、六联逐句精讲——「鱼山警植，鹿门隐庞。浩从床匿，崧避杖撞。」鱼山警植＝曹植登鱼山闻岩岫诵经声，肃然起敬；鹿门隐庞＝东汉庞德公不受荆州刺史刘表之请，携妻子登鹿门山采药不返，出《后汉书·逸民列传》；浩从床匿＝唐代孟浩然在王维内署遇唐玄宗，躲入床下，后因「不才明主弃」一句被放还，出《新唐书·文艺传》；崧避杖撞＝汉明帝杖打郎药崧，药崧逃入床下，以「未闻人君，自起撞郎」提醒天子守礼，出《后汉书·钟离意传》。四句写四种处世姿态：起敬、隐居、仓皇、直谏。韵脚庞、撞押上平三江（撞读 chuáng）。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
