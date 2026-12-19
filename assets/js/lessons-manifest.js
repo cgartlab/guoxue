@@ -18661,5 +18661,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1333-ling-zheng-chu-gou-shi-huo-hua-mang',
+        num: '1333',
+        title: '龙文鞭影 · 卷一三江 · 灵征刍狗，诗祸花尨',
+        subtitle: '龙文鞭影课堂 · 第二十六课 · 三江第十一、十二联 · 嘉贞丝幔，鲁直彩缸',
+        path: 'lessons/1333-ling-zheng-chu-gou-shi-huo-hua-mang/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第二十六课 · 《龙文鞭影》卷一「三江」第十一、十二联逐句精讲——「灵征刍狗，诗祸花尨。嘉贞丝幔，鲁直彩缸。」灵征刍狗＝三国魏周宣善解梦，刍狗（草扎的狗）三梦三应，梦兆灵验；诗祸花尨＝明初诗人高启因《题宫女图》诗句「小犬隔花空吠影」触怒明太祖被杀，花尨指花间小犬，尨读 máng；嘉贞丝幔＝唐代张嘉贞为五女择婿，令各持一丝于幕后，郭元振牵红丝得第三女；鲁直彩缸＝北宋黄庭坚字鲁直，其子求婚苏迈之女，纳吉以红彩缠缸作彩礼。四句前联说梦与诗（一灵一祸），后联说两桩姻缘（牵丝择婿、彩缸纳吉）。韵脚尨、缸押上平三江。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
