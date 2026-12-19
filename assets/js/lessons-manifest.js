@@ -18689,5 +18689,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1335-gao-feng-bai-di-yu-meng-xuan-yi',
+        num: '1335',
+        title: '龙文鞭影 · 卷一四支 · 高逢白帝，禹梦玄彝',
+        subtitle: '龙文鞭影课堂 · 第二十八课 · 四支第三、四联 · 寅陈七策，光进五规',
+        path: 'lessons/1335-gao-feng-bai-di-yu-meng-xuan-yi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第二十八课 · 《龙文鞭影》卷一「四支」第三、四联逐句精讲——「高逢白帝，禹梦玄彝。寅陈七策，光进五规。」高逢白帝＝汉高祖刘邦醉行斩白蛇，老妇哭告「吾子白帝子也，化为蛇当道，今为赤帝子斩之」，出《史记·高祖本纪》；禹梦玄彝＝大禹登衡山梦见玄夷苍水使者（彝读 yí），依言斋戒凿石得金简玉字之书，出《吴越春秋》；寅陈七策＝南宋胡寅（寅读 yín）上《上皇帝万言书》向宋高宗陈富国强兵、抗金复国之七策；光进五规＝北宋司马光任谏官时上《五规》劝宋仁宗改革弊政。四句前联说帝王受命之瑞（刘邦、大禹），后联说名臣进谏之忠（胡寅、司马光）。韵脚彝、规押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
