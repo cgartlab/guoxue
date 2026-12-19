@@ -18703,5 +18703,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1336-lu-gong-san-yi-yang-zhen-si-zhi',
+        num: '1336',
+        title: '龙文鞭影 · 卷一四支 · 鲁恭三异，杨震四知',
+        subtitle: '龙文鞭影课堂 · 第二十九课 · 四支第五、六联 · 邓攸弃子，郭巨埋儿',
+        path: 'lessons/1336-lu-gong-san-yi-yang-zhen-si-zhi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第二十九课 · 《龙文鞭影》卷一「四支」第五、六联逐句精讲——「鲁恭三异，杨震四知。邓攸弃子，郭巨埋儿。」鲁恭三异＝东汉鲁恭为中牟县令，蝗不入境、鸟兽亲人、童子有仁心，出《后汉书·鲁恭传》；杨震四知＝东汉杨震拒王密夜赠十金，曰「天知、地知、你知、我知」，出《后汉书·杨震传》；邓攸弃子＝西晋邓攸（攸读 yōu）逃难，为存弟遗孤邓绥而弃己子，出《晋书·邓攸传》；郭巨埋儿＝汉代郭巨家贫孝母，欲埋子奉母，掘地得釜（fǔ）金，出《搜神记》。四句前联颂德政与清廉，后联记孝友与至孝。韵脚知、儿押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
