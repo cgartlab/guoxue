@@ -18731,5 +18731,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1338-shi-qian-jiao-jie-zhu-hai-xiong-qi',
+        num: '1338',
+        title: '龙文鞭影 · 卷一四支 · 石虔矫捷，朱亥雄奇',
+        subtitle: '龙文鞭影课堂 · 第三十一课 · 四支第九、十联 · 平叔傅粉，弘治凝脂',
+        path: 'lessons/1338-shi-qian-jiao-jie-zhu-hai-xiong-qi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第三十一课 · 《龙文鞭影》卷一「四支」第九、十联逐句精讲——「石虔矫捷，朱亥雄奇。平叔傅粉，弘治凝脂。」石虔矫捷＝东晋桓石虔（虔读 qián）随父打猎，从受伤猛虎身上拔箭，跳得比虎还高，出《晋书·桓石虔传》；朱亥雄奇＝战国勇士朱亥奉信陵君之命使秦，被投入虎圈，怒目瞪虎令虎不敢动，出《列士传》；平叔傅粉＝三国魏何晏（字平叔）肤白，魏明帝赐热汤饼试之，拭汗后更白，出《世说新语·容止》；弘治凝脂＝东晋杜乂（乂读 yì，字弘治）容貌秀美，王羲之赞「面如凝脂，眼如点漆」，出《晋书·杜乂传》。四句前联说勇武（矫捷、雄奇），后联说容貌（傅粉、凝脂）。韵脚奇、脂押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
