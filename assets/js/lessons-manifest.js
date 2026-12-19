@@ -18759,5 +18759,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1340-wen-gong-jing-zhen-dong-zi-xia-wei',
+        num: '1340',
+        title: '龙文鞭影 · 卷一四支 · 温公警枕，董子下帷',
+        subtitle: '龙文鞭影课堂 · 第三十三课 · 四支第十三、十四联 · 会书张旭，善画王维',
+        path: 'lessons/1340-wen-gong-jing-zhen-dong-zi-xia-wei/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第三十三课 · 《龙文鞭影》卷一「四支」第十三、十四联逐句精讲——「温公警枕，董子下帷。会书张旭，善画王维。」温公警枕＝北宋司马光（封温国公）以圆木为警枕，小睡则枕转而觉，乃起读书，出范祖禹《司马温公布衾铭》；董子下帷＝西汉董仲舒下帷讲诵，弟子以久次相授业，或莫见其面，三年不窥园，出《史记·儒林列传》；会书张旭＝唐代张旭善草书，醉后挥毫，世称草圣，文宗时与李白诗歌、裴旻剑舞并称三绝，出《新唐书·文艺传》；善画王维＝唐代王维（字摩诘）善画山水，独得天机，苏轼赞「诗中有画，画中有诗」，出《新唐书·文艺传》。四句前联说勤与专，后联说书与画。韵脚帷、维押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
