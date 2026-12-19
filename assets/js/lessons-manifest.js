@@ -18787,5 +18787,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1342-yi-chuan-zhuan-yi-jue-fan-lun-shi',
+        num: '1342',
+        title: '龙文鞭影 · 卷一四支 · 伊川传易，觉范论诗',
+        subtitle: '龙文鞭影课堂 · 第三十五课 · 四支第十七、十八联 · 董昭救蚁，毛宝放龟',
+        path: 'lessons/1342-yi-chuan-zhuan-yi-jue-fan-lun-shi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第三十五课 · 《龙文鞭影》卷一「四支」第十七、十八联逐句精讲——「伊川传易，觉范论诗。董昭救蚁，毛宝放龟。」伊川传易＝北宋程颐（字正叔，洛阳伊川人，世称伊川先生）著《伊川易传》，以理解说《周易》，《宋史·道学传》有传；觉范论诗＝宋代诗僧惠洪（字觉范）著《冷斋夜话》《天厨禁脔》，其弟超然论诗谓好诗「得于天趣」，出《冷斋夜话》；董昭救蚁＝董昭之过钱塘江救起浮蚁，夜梦蚁王致谢，后蒙冤入狱，群蚁咬断枷锁、掘洞相救，出《齐谐记》（一作《搜神记》）；毛宝放龟＝东晋毛宝部下军人买白龟养大放归江中，后兵败投江，白龟托之登岸，出《搜神后记》。四句前联说文与论诗，后联说善有善报。韵脚诗、龟押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
