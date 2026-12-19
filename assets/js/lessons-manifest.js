@@ -18633,5 +18633,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1331-liu-shi-bu-fou-han-wen-ding-gang',
+        num: '1331',
+        title: '龙文鞭影 · 卷一三江 · 刘诗瓿覆，韩文鼎扛',
+        subtitle: '龙文鞭影课堂 · 第二十四课 · 三江第七、八联 · 愿归盘谷，杨忆石淙',
+        path: 'lessons/1331-liu-shi-bu-fou-han-wen-ding-gang/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第二十四课 · 《龙文鞭影》卷一「三江」第七、八联逐句精讲——「刘诗瓿覆，韩文鼎扛。愿归盘谷，杨忆石淙。」刘诗瓿覆＝刘基有《覆瓿集》，「覆瓿」出《汉书·扬雄传》刘歆语，本是谦词，喻著述价值不高，刘基却以之名集，辅佐明朝成就帝业；韩文鼎扛＝韩愈《病中赠张十八》「龙文百斛鼎，笔力可独扛」，形容文章笔力雄健；愿归盘谷＝唐李愿隐居河南济源盘谷，韩愈作《送李愿归盘谷序》；杨忆石淙＝明代杨一清祖籍云南安宁，在镇江丁卯桥建石淙精舍，寄寓乡思。四句两写文、两写隐：文章有扛鼎之力，退隐有山水可归。韵脚扛、淙押上平三江。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
