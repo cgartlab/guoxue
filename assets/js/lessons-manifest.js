@@ -18605,5 +18605,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1329-dai-sheng-du-bu-xu-zi-wu-shuang',
+        num: '1329',
+        title: '龙文鞭影 · 卷一三江 · 戴生独步，许子无双',
+        subtitle: '龙文鞭影课堂 · 第二十二课 · 三江第三、四联 · 柳眠汉苑，枫落吴江',
+        path: 'lessons/1329-dai-sheng-du-bu-xu-zi-wu-shuang/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第二十二课 · 《龙文鞭影》卷一「三江」第三、四联逐句精讲——「戴生独步，许子无双。柳眠汉苑，枫落吴江。」戴生独步＝东汉戴良字叔鸾，议论高奇，自称「独步天下，无与为偶」，出《后汉书·逸民列传》；许子无双＝东汉许慎字叔重，博学经籍，时人称「五经无双许叔重」，著《说文解字》，出《后汉书·儒林列传》；柳眠汉苑＝汉苑人柳一日三眠三起，出《三辅旧事》；枫落吴江＝唐代崔信明「枫落吴江冷」佳句，郑世翼未见全篇便投文江中，出《唐才子传》。前联写人：自称独步与被推无双；后联写景：一柔一冷。韵脚双、江押上平三江。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
