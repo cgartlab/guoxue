@@ -18717,5 +18717,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1337-gong-yu-jia-bi-chu-dao-huan-ji',
+        num: '1337',
+        title: '龙文鞭影 · 卷一四支 · 公瑜嫁婢，处道还姬',
+        subtitle: '龙文鞭影课堂 · 第三十课 · 四支第七、八联 · 允诛董卓，玠杀王夔',
+        path: 'lessons/1337-gong-yu-jia-bi-chu-dao-huan-ji/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第三十课 · 《龙文鞭影》卷一「四支」第七、八联逐句精讲——「公瑜嫁婢，处道还姬。允诛董卓，玠杀王夔。」公瑜嫁婢＝北宋钟离瑾（字公瑜）买婢女为女陪嫁，得知是前任县令之女，按女儿规格嫁出，出《括异志》；处道还姬＝隋朝杨素（字处道）破镜重圆，将乐昌公主归还其夫徐德言，出《本事诗》；允诛董卓＝东汉王允结吕布为内应，诛杀专权董卓，出《后汉书·王允传》；玠杀王夔＝南宋余玠（玠读 jiè）设计斩杀骄悍害民的王夔（夔读 kuí），出《宋史·余玠传》。四句前联说成人之美、破镜重圆，后联说诛除奸恶、为民除害。韵脚姬、夔押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
