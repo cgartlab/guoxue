@@ -18647,5 +18647,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1332-nu-ming-ke-di-cheng-zhu-shou-jiang',
+        num: '1332',
+        title: '龙文鞭影 · 卷一三江 · 弩名克敌，城筑受降',
+        subtitle: '龙文鞭影课堂 · 第二十五课 · 三江第九、十联 · 韦曲杜曲，梦窗草窗',
+        path: 'lessons/1332-nu-ming-ke-di-cheng-zhu-shou-jiang/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第二十五课 · 《龙文鞭影》卷一「三江」第九、十联逐句精讲——「弩名克敌，城筑受降。韦曲杜曲，梦窗草窗。」弩名克敌＝宋代韩世忠造弓取名「克敌」，射程百步、可透重甲，用来抵挡金人骑兵；城筑受降＝受降城，旧注在山西大同西北，为汉代公孙敖所筑，另有唐代张仁愿筑中东西三受降城一说；韦曲杜曲＝唐代韦安石、杜佑（杜岐公）在长安城南各建花园，韦曲、杜曲成为城南两大望族的代称；梦窗草窗＝南宋词人吴文英号梦窗、周密号草窗，并称「二窗」，以词名世。四句前联写武备（一弓一城），后联说文苑（两曲两窗）。韵脚降、窗押上平三江。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
