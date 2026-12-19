@@ -18521,5 +18521,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1323-wei-gong-qie-zhi-shi-de-kuan-rong',
+        num: '1323',
+        title: '龙文鞭影 · 卷一二冬 · 魏公切直，师德宽容',
+        subtitle: '龙文鞭影课堂 · 第十六课 · 二冬典故第二联 · 祢衡一鹗，路斯九龙',
+        path: 'lessons/1323-wei-gong-qie-zhi-shi-de-kuan-rong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第十六课 · 《龙文鞭影》卷一「二冬」典故第二联逐句精讲——「魏公切直，师德宽容。祢衡一鹗，路斯九龙。」魏公切直＝宋代魏国公韩琦进言以明得失、正纪纲、亲忠直、远邪佞为要，前后七十余疏，宰相王曾赞其「切而不迂」，出《宋史·韩琦传》；师德宽容＝唐代娄师德宽厚容人，有「唾面自干」之训，荐狄仁杰反被排挤而不计较，出《新唐书·娄师德传》；祢衡一鹗＝祢（mí）衡才高，孔融以「鸷鸟累百，不如一鹗」荐之，出《后汉书·祢衡传》；路斯九龙＝张路斯自称是龙，与郑祥远争居，九子助战皆化为龙，出苏轼《张龙公祠记》。韵脚容、龙押上平二冬，直、鹗仄声不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
