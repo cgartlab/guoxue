@@ -18549,5 +18549,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1325-le-yang-qi-zai-fang-shuo-san-dong',
+        num: '1325',
+        title: '龙文鞭影 · 卷一二冬 · 乐羊七载，方朔三冬',
+        subtitle: '龙文鞭影课堂 · 第十八课 · 二冬典故第五、六联 · 郊祁并第，谭尚相攻',
+        path: 'lessons/1325-le-yang-qi-zai-fang-shuo-san-dong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第十八课 · 《龙文鞭影》卷一「二冬」典故第五、六联逐句精讲——「乐羊七载，方朔三冬。郊祁并第，谭尚相攻。」乐羊七载＝东汉乐羊子求学中途思归，妻引刀断织劝其终业，遂七年不返，出《后汉书·列女传·乐羊子妻》；方朔三冬＝西汉东方朔上书自荐，称十二学书、三冬文史足用，出《汉书·东方朔传》；郊祁并第＝北宋宋郊（后改名宋庠）与宋祁兄弟同榜进士，出《宋史·宋庠传》；谭尚相攻＝袁绍死后子袁谭、袁尚争冀州相攻，被曹操各个击破，出《三国志·魏书·袁绍传》。韵脚冬属上平二冬、攻属上平一东，东冬相邻通押；载、第仄声不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
