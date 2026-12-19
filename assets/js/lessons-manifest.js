@@ -18535,5 +18535,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1324-chun-ren-zhu-mai-ding-gu-meng-song',
+        num: '1324',
+        title: '龙文鞭影 · 卷一二冬 · 纯仁助麦，丁固梦松',
+        subtitle: '龙文鞭影课堂 · 第十七课 · 二冬典故第三、四联 · 韩琦芍药，李固芙蓉',
+        path: 'lessons/1324-chun-ren-zhu-mai-ding-gu-meng-song/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第十七课 · 《龙文鞭影》卷一「二冬」典故第三、四联逐句精讲——「纯仁助麦，丁固梦松。韩琦芍药，李固芙蓉。」纯仁助麦＝北宋范纯仁（范仲淹之子）运麦途中遇石曼卿家有三丧未葬，尽以麦助之，又赠舟助其嫁女，出《范文正公集·言行拾遗录》；丁固梦松＝三国吴人丁固梦松生腹上，解为「十八公」，后果十八年官至司徒，出《三国志·吴书》；韩琦芍药＝北宋韩琦家芍药开四朵「金缠腰」，请王安石、王珪、陈升之同赏各簪一朵，后三十年间四人皆至宰相，出《梦溪笔谈·补笔谈》；李固芙蓉＝唐代李固落第游蜀，老妇预言「芙蓉镜下及第」，次年果中状元，出《酉阳杂俎·续集》。韵脚松、蓉押上平二冬，麦、药（入声）不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
