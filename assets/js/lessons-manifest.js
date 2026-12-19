@@ -18675,5 +18675,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1334-wang-liang-ce-ma-fu-yue-qi-ji',
+        num: '1334',
+        title: '龙文鞭影 · 卷一四支 · 王良策马，傅说骑箕',
+        subtitle: '龙文鞭影课堂 · 第二十七课 · 四支第一、二联 · 伏羲画卦，宣父删诗',
+        path: 'lessons/1334-wang-liang-ce-ma-fu-yue-qi-ji/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第二十七课 · 《龙文鞭影》卷一「四支」第一、二联逐句精讲——「王良策马，傅说骑箕。伏羲画卦，宣父删诗。」王良策马＝星名，出《史记·天官书》「汉中四星曰天驷，旁一星曰王良，王良策马，车骑满野」，策星移到王良前主兵事；傅说骑箕＝商王武丁贤相傅说（读 yuè）死后为星，跨骑箕宿与尾宿之间；伏羲画卦＝伏羲仰观俯察画八卦，以八卦象征天地雷风水火山泽；宣父删诗＝孔子（汉谥褒成宣尼公，故称宣父，读 fǔ）删诗三千余篇为三百零五篇，即今《诗经》。四句前联说天上星象，后联说人间文教。韵脚箕、诗押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
