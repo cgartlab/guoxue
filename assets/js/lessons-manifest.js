@@ -18563,5 +18563,33 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1326-tao-wei-wu-bao-han-bi-yun-long',
+        num: '1326',
+        title: '龙文鞭影 · 卷一二冬 · 陶违雾豹，韩比云龙',
+        subtitle: '龙文鞭影课堂 · 第十九课 · 二冬典故第七、八联 · 洗儿妃子，校士昭容',
+        path: 'lessons/1326-tao-wei-wu-bao-han-bi-yun-long/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第十九课 · 《龙文鞭影》卷一「二冬」典故第七、八联逐句精讲——「陶违雾豹，韩比云龙。洗儿妃子，校士昭容。」陶违雾豹＝周时陶答子治陶三年，家富而名衰，妻以南山玄豹雾隐七日、欲泽毛衣成文章为喻劝其藏身避害，答子不听后果被诛，出《列女传·贤明》；韩比云龙＝唐代韩愈与孟郊为忘年交，韩愈《醉留东野》诗云「吾愿身为云，东野变为龙」，愿与友人相逐不离；洗儿妃子＝唐杨贵妃收安禄山为养子，行三日洗儿礼，玄宗往观并赐洗儿钱，出《资治通鉴·唐纪》；校士昭容＝唐中宗昭容上官婉儿掌诏令、品评天下诗文，称量士人、赐赏有差，出《新唐书·后妃传》。韵脚龙、容押上平二冬，豹、妃仄平不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
+    },
+    {
+        id: '1327-cai-luan-shu-yun-qin-cao-can-zong',
+        num: '1327',
+        title: '龙文鞭影 · 卷一二冬 · 彩鸾书韵，琴操参宗',
+        subtitle: '龙文鞭影课堂 · 第二十课 · 二冬典故末联 · 全卷完结',
+        path: 'lessons/1327-cai-luan-shu-yun-qin-cao-can-zong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第二十课 · 《龙文鞭影》卷一「二冬」典故末联逐句精讲兼全卷总结——「彩鸾书韵，琴操参宗。」彩鸾书韵＝唐代仙女吴彩鸾嫁书生文萧，家贫，日写《唐韵》一部售钱自给，出《太平广记·仙传拾遗》；琴操参宗＝北宋钱塘歌妓琴操与苏轼谈禅，问答之间大悟，削发为尼，出《东坡志林》《冷斋夜话》。两句写两个女子：一个凭一支笔养家，一个凭一念之悟转身。韵脚「宗」押上平二冬；二冬全卷十一联至此讲完，下一卷进入「三江」。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
