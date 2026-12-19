@@ -18773,5 +18773,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1341-zhou-xiong-wu-hui-ji-shu-bu-chi',
+        num: '1341',
+        title: '龙文鞭影 · 卷一四支 · 周兄无慧，济叔不痴',
+        subtitle: '龙文鞭影课堂 · 第三十四课 · 四支第十五、十六联 · 杜畿国士，郭泰人师',
+        path: 'lessons/1341-zhou-xiong-wu-hui-ji-shu-bu-chi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第三十四课 · 《龙文鞭影》卷一「四支」第十五、十六联逐句精讲——「周兄无慧，济叔不痴。杜畿国士，郭泰人师。」周兄无慧＝周子（晋悼公）之兄智力低下，不能辨菽麦，故不可立，出《左传·成公十八年》；济叔不痴＝西晋王湛（字处冲）初被侄王济看作痴叔，后论《周易》精微、骑术亦佳，王济答晋武帝「臣叔不痴」，出《晋书·王湛传》；杜畿国士＝三国魏杜畿（畿读 jī）与耿纪夜谈，邻舍荀彧（彧读 yù）听闻，谓「有国士而不进，何以居位」，后荐于曹操，出《傅子》；郭泰人师＝东汉郭泰（字林宗）博学善教，魏昭求为洒扫，曰「经师易遇，人师难遭」，出《后汉纪·灵帝纪》。四句前联说看人不可只看表面，后联说识才与尊师。韵脚痴、师押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
