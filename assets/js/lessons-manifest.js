@@ -18507,5 +18507,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1322-han-cheng-qi-zhi-tang-xian-san-zong',
+        num: '1322',
+        title: '龙文鞭影 · 卷一二冬 · 汉称七制，唐羡三宗',
+        subtitle: '龙文鞭影课堂 · 第十五课 · 二冬典故第一联 · 杲卿断舌，高祖伤胸',
+        path: 'lessons/1322-han-cheng-qi-zhi-tang-xian-san-zong/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第十五课 · 《龙文鞭影》卷一「二冬」典故第一联逐句精讲——「汉称七制，唐羡三宗。杲卿断舌，高祖伤胸。」汉称七制＝隋代王通《文中子》称两汉七位治国明君（西汉高祖、文帝、武帝、宣帝，东汉光武、明帝、章帝）；唐羡三宗＝唐代三位最有作为的皇帝（太宗贞观之治、玄宗开元盛世、宪宗元和中兴），羡是羡慕推重；杲卿断舌＝颜杲卿（gǎo）安史之乱任常山太守，被俘骂贼不屈，割舌而死，出《新唐书·忠义传》；高祖伤胸＝刘邦广武被弩射中胸，按脚谎称中趾以安军心，出《汉书·高帝纪》。韵脚宗、胸押上平二冬，制、舌仄声不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
