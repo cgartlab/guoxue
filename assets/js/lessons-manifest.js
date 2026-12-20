@@ -18899,5 +18899,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1350-yan-kuang-mo-ji-shan-qi-nan-zhi',
+        num: '1350',
+        title: '龙文鞭影 · 卷一四支 · 颜狂莫及，山器难知',
+        subtitle: '龙文鞭影课堂 · 第四十三课 · 四支第三十三、三十四联 · 懒残煨芋，李泌烧梨',
+        path: 'lessons/1350-yan-kuang-mo-ji-shan-qi-nan-zhi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第四十三课 · 《龙文鞭影》卷一「四支」第三十三、三十四联逐句精讲——「颜狂莫及，山器难知。懒残煨芋，李泌烧梨。」颜狂莫及＝南朝宋颜延之倚仗文才常有狂放之举，自道其狂无人能及，出《宋书·颜延之传》；山器难知＝西晋王戎称山涛如未剖之玉、未冶之金，人知是宝却莫测其才，出《世说新语·赏誉》；懒残煨芋＝唐代僧明瓒号懒残，李泌夜访，懒残拨火煨芋相赠，许以「领取十年宰相」，出《邺侯外传》；李泌烧梨＝唐肃宗召诸王与李泌围炉，因李泌不吃肉，肃宗亲自烧梨赐之并联句，出《邺侯外传》。四句前联写两种识人——一狂放自道、一器识难量，后联写两段君臣方外之遇——一煨芋许相、一烧梨赐食。韵脚知、梨押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
