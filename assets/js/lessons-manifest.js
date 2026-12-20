@@ -18801,5 +18801,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1343-cheng-feng-zong-que-li-xue-yang-shi',
+        num: '1343',
+        title: '龙文鞭影 · 卷一四支 · 乘风宗悫，立雪杨时',
+        subtitle: '龙文鞭影课堂 · 第三十六课 · 四支第十九、二十联 · 阮籍青眼，马良白眉',
+        path: 'lessons/1343-cheng-feng-zong-que-li-xue-yang-shi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第三十六课 · 《龙文鞭影》卷一「四支」第十九、二十联逐句精讲——「乘风宗悫，立雪杨时。阮籍青眼，马良白眉。」乘风宗悫＝南朝宋名将宗悫少时叔父宗炳问志，对曰「愿乘长风破万里浪」，出《宋书·宗悫传》；立雪杨时＝北宋杨时、游酢拜程颐，侍立门外雪深一尺（程门立雪），出《宋史·杨时传》；阮籍青眼＝魏晋阮籍能为青白眼，见嵇喜白眼、见嵇康青眼，出《晋书·阮籍传》；马良白眉＝三国蜀马良眉间有白毛，乡谚「马氏五常，白眉最良」，出《三国志·蜀志·马良传》。四句前联写少年志向与尊师重道，后联写待人眼力与兄弟才名。韵脚时、眉押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
