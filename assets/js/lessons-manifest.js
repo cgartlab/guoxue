@@ -19025,5 +19025,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1359-zi-fang-bi-gu-gong-xin-cai-wei',
+        num: '1359',
+        title: '龙文鞭影 · 卷一五微 · 子房辟谷，公信采薇',
+        subtitle: '龙文鞭影课堂 · 第五十二课 · 五微第三、四联 · 卜商闻过，伯玉知非',
+        path: 'lessons/1359-zi-fang-bi-gu-gong-xin-cai-wei/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第五十二课 · 《龙文鞭影》卷一「五微」第三、四联逐句精讲——「子房辟谷，公信采薇。卜商闻过，伯玉知非。」子房辟谷＝汉代张良字子房，助刘邦建汉封留侯，功成身退、辟谷学道，出《史记·留侯世家》；公信采薇＝伯夷字公信，与叔齐互让君位、耻食周粟，隐首阳山采薇而食终至饿死，出《史记·伯夷列传》；卜商闻过＝孔子弟子卜商字子夏，丧子丧明，曾子吊之数其三大罪，子夏投杖而拜「吾过矣，吾过矣」，出《礼记·檀弓上》；伯玉知非＝春秋卫国大夫蘧伯玉年五十而知四十九年之非，出《淮南子·原道训》。四句前联两位高士——一退一守皆守高节，后联两位贤人——一闻一省皆在修身。韵脚薇、非押上平五微，五微韵继续。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
