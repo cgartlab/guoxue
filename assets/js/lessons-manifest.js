@@ -18829,5 +18829,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1345-yin-zhi-mai-quan-jing-bo-peng-ci',
+        num: '1345',
+        title: '龙文鞭影 · 卷一四支 · 隐之卖犬，井伯烹雌',
+        subtitle: '龙文鞭影课堂 · 第三十八课 · 四支第二十三、二十四联 · 枚皋敏捷，司马淹迟',
+        path: 'lessons/1345-yin-zhi-mai-quan-jing-bo-peng-ci/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第三十八课 · 《龙文鞭影》卷一「四支」第二十三、二十四联逐句精讲——「隐之卖犬，井伯烹雌。枚皋敏捷，司马淹迟。」隐之卖犬＝东晋清官吴隐之家贫嫁女，家人牵犬卖钱办喜事，出《晋书·吴隐之传》；井伯烹雌＝春秋百里奚（字井伯）为秦相，其妻为洗衣妇弹琴歌「百里奚，五羊皮，忆别时，烹伏雌，炊扊扅」，夫妻相认，出《风俗通》《乐府诗集·琴曲歌辞》；枚皋敏捷＝西汉枚皋为文敏速，扬雄谓「军旅之际，飞书驰檄用枚皋」，出《西京杂记》；司马淹迟＝西汉司马相如为文迟慢而通篇温丽，扬雄谓「廊庙之下，高文典册用相如」，出《西京杂记》。四句前联写贫不改操、富贵不忘本，后联写为文一快一慢各有所长。韵脚雌、迟押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
