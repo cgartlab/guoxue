@@ -18815,5 +18815,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1344-han-zi-gu-fen-liang-hong-wu-yi',
+        num: '1344',
+        title: '龙文鞭影 · 卷一四支 · 韩子孤愤，梁鸿五噫',
+        subtitle: '龙文鞭影课堂 · 第三十七课 · 四支第二十一、二十二联 · 钱昆嗜蟹，崔谌乞糜',
+        path: 'lessons/1344-han-zi-gu-fen-liang-hong-wu-yi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第三十七课 · 《龙文鞭影》卷一「四支」第二十一、二十二联逐句精讲——「韩子孤愤，梁鸿五噫。钱昆嗜蟹，崔谌乞糜。」韩子孤愤＝战国韩非见韩国削弱，数以书谏韩王而不用，悲愤作《孤愤》《五蠹》，出《史记·老子韩非列传》；梁鸿五噫＝东汉隐士梁鸿过洛阳，见宫室侈丽，作《五噫歌》讽世，妻孟光举案齐眉，出《后汉书·逸民列传》；钱昆嗜蟹＝北宋钱昆性嗜蟹，求外任「但得有蟹、无通判处，足慰素愿」，出欧阳修《归田录》；崔谌乞糜＝北齐崔谌恃弟崔暹势向李绘索麋角、鸽羽，李绘以「翎飞冲天、麋走入海」婉拒，出《北齐书·李绘传》。四句前联写才士忧世——韩非发愤著书、梁鸿作歌讽世；后联写士人性情——钱昆率真嗜蟹、李绘刚正拒求。韵脚噫、糜押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
