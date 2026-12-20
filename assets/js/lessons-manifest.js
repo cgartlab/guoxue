@@ -18983,5 +18983,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1356-wang-hu-suo-shi-luo-you-qi-ci',
+        num: '1356',
+        title: '龙文鞭影 · 卷一四支 · 王胡索食，罗友乞祠',
+        subtitle: '龙文鞭影课堂 · 第四十九课 · 四支第四十五、四十六联 · 召父杜母，雍友杨师',
+        path: 'lessons/1356-wang-hu-suo-shi-luo-you-qi-ci/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第四十九课 · 《龙文鞭影》卷一「四支」第四十五、四十六联逐句精讲——「王胡索食，罗友乞祠。召父杜母，雍友杨师。」王胡索食＝东晋王胡之辞陶范一船米，称「饥当自诣谢仁祖」，出《世说新语·方正》；罗友乞祠＝东晋罗友到人家祭神处讨祭余酒食，早到候于门外达旦，出《世说新语·任诞》；召父杜母＝西汉召信臣、东汉杜诗先后任南阳太守，爱民兴利，民称「前有召父，后有杜母」，出《汉书·循吏传》《后汉书·杜诗传》；雍友杨师＝南宋杨用中答张浚问兴元人士，称杨仲远可为师、雍退翁可为友，出《方舆胜览》。四句前联两则晋人轶事——一清高一旷达，后联两组称誉——一爱民一重友。韵脚祠、师押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
