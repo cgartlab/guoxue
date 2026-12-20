@@ -18885,5 +18885,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1349-han-qi-fen-shu-jia-dao-ji-shi',
+        num: '1349',
+        title: '龙文鞭影 · 卷一四支 · 韩琦焚疏，贾岛祭诗',
+        subtitle: '龙文鞭影课堂 · 第四十二课 · 四支第三十一、三十二联 · 康侯训侄，良弼课儿',
+        path: 'lessons/1349-han-qi-fen-shu-jia-dao-ji-shi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第四十二课 · 《龙文鞭影》卷一「四支」第三十一、三十二联逐句精讲——「韩琦焚疏，贾岛祭诗。康侯训侄，良弼课儿。」韩琦焚疏＝北宋韩琦任谏官，本想焚尽谏疏草稿，为显皇帝纳谏之美而整理成《谏垣存稿》，出《谏垣存稿序》；贾岛祭诗＝唐代贾岛每年除夕以酒肉祭一年所作诗篇，谓写诗耗费心力，以酒肉相补偿，出《云仙杂记》；康侯训侄＝南宋胡安国字康侯，侄胡寅难管教，闭之阁楼置书数千卷，一年后读熟并中进士，出《宋史·胡寅传》；良弼课儿＝南宋进士余良弼作教子诗劝儿勤学，出《万姓统谱》。四句前联写两种对待文字的态度——一慎存谏稿、一敬惜诗篇，后联写两种教子弟的方式——一闭阁课读、一赋诗劝学。韵脚诗、儿押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
