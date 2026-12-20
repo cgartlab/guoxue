@@ -18913,5 +18913,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1351-gan-shen-yang-pei-jiao-fan-chen-yi',
+        num: '1351',
+        title: '龙文鞭影 · 卷一四支 · 干椹杨沛，焦饭陈遗',
+        subtitle: '龙文鞭影课堂 · 第四十四课 · 四支第三十五、三十六联 · 文舒戒子，安石求师',
+        path: 'lessons/1351-gan-shen-yang-pei-jiao-fan-chen-yi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第四十四课 · 《龙文鞭影》卷一「四支」第三十五、三十六联逐句精讲——「干椹杨沛，焦饭陈遗。文舒戒子，安石求师。」干椹杨沛＝三国魏地方官杨沛教百姓晒干桑椹、豆子贮以备荒，出《三国志·魏志·贾逵传》注引《魏略·杨沛传》；焦饭陈遗＝东晋孝子陈遗为母亲收集焦饭（锅巴），随军战败逃入深山靠焦饭活命，人谓纯孝之报，出《世说新语·德行》；文舒戒子＝三国魏王昶字文舒，作书诫子侄重德行、远浮华、勿自以为是，出《三国志·魏志·王昶传》；安石求师＝北宋王安石认为启蒙老师须博学有德，谓「先入者为之主」，出《晁氏客语》。四句前联写两件善行——一备荒济民、一纯孝感天，后联写两种为学育人——一作书诫子、一慎择良师。韵脚遗、师押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
