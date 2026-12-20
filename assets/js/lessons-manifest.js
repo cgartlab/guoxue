@@ -18843,5 +18843,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1346-zi-ying-cheng-sheng-pan-yue-cheng-qi',
+        num: '1346',
+        title: '龙文鞭影 · 卷一四支 · 祖莹称圣，潘岳诚奇',
+        subtitle: '龙文鞭影课堂 · 第三十九课 · 四支第二十五、二十六联 · 紫芝眉宇，思曼风姿',
+        path: 'lessons/1346-zi-ying-cheng-sheng-pan-yue-cheng-qi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第三十九课 · 《龙文鞭影》卷一「四支」第二十五、二十六联逐句精讲——「祖莹称圣，潘岳诚奇。紫芝眉宇，思曼风姿。」祖莹称圣＝北魏祖莹字元珍，八岁诵《诗》《书》，十二为中书学生，昼夜苦读被内外亲属呼为「圣小儿」，出《魏书·祖莹传》；潘岳诚奇＝西晋潘岳字安仁（即潘安），少年以才颖见称，乡邑号为「奇童」，又美姿仪有掷果盈车之美谈，出《晋书·潘岳传》；紫芝眉宇＝唐代隐士元德秀字紫芝，房琯每见之叹「见紫芝眉宇，使人名利之心都尽」，出《新唐书·卓行传》；思曼风姿＝南朝齐名士张绪字思曼，风姿清雅，齐武帝赏柳赞「此柳风流可爱，似张绪当年」，出《南史·张绪传》。四句前联写两位神童才俊，后联写两种高洁风姿。韵脚奇、姿押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
