@@ -18955,5 +18955,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1354-dong-yang-qiao-dui-ru-xi-qi-shi',
+        num: '1354',
+        title: '龙文鞭影 · 卷一四支 · 东阳巧对，汝锡奇诗',
+        subtitle: '龙文鞭影课堂 · 第四十七课 · 四支第四十一、四十二联 · 启期三乐，藏用五知',
+        path: 'lessons/1354-dong-yang-qiao-dui-ru-xi-qi-shi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第四十七课 · 《龙文鞭影》卷一「四支」第四十一、四十二联逐句精讲——「东阳巧对，汝锡奇诗。启期三乐，藏用五知。」东阳巧对＝明代李东阳年少善对，以「天子门高」对「神童足短」、以「蜘蛛满腹经纶」对「螃蟹浑身甲胄」，出《尧山堂外纪》；汝锡奇诗＝北宋陈汝锡幼作「闲愁莫浪遣，留为痛饮资」，黄庭坚赞「我辈人也」，出《括苍汇纪》；启期三乐＝春秋荣启期鹿裘带索、鼓琴而歌，自述得为人、得为男、行年九十三乐，出《列子·天瑞》；藏用五知＝宋代李若拙字藏用，作《五知先生传》标举知时、知难、知命、知退、知足。四句前联两位才俊——一神童巧对、一少年奇诗，后联两位达人——一安贫乐道、一知止知足。韵脚诗、知押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
