@@ -18969,5 +18969,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1355-duo-zeng-shu-da-fa-weng-zhong-li',
+        num: '1355',
+        title: '龙文鞭影 · 卷一四支 · 堕甑叔达，发瓮钟离',
+        subtitle: '龙文鞭影课堂 · 第四十八课 · 四支第四十三、四十四联 · 一钱诛吏，半臂怜姬',
+        path: 'lessons/1355-duo-zeng-shu-da-fa-weng-zhong-li/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第四十八课 · 《龙文鞭影》卷一「四支」第四十三、四十四联逐句精讲——「堕甑叔达，发瓮钟离。一钱诛吏，半臂怜姬。」堕甑叔达＝东汉孟敏字叔达，甑堕地摔碎头也不回，答郭泰「甑已破矣，视之何益」，出《后汉书·郭泰传》；发瓮钟离＝东汉钟离意修孔子庙，发悬瓮得帛书查出张伯私藏玉璧，出《搜神记》；一钱诛吏＝北宋张咏知崇阳，小吏窃一库钱，以「一日一钱，千日千钱；锯木断，水滴石穿」斩之，出《鹤林玉露》；半臂怜姬＝宋代宋祁赴宴微寒，遣取半臂，众姬各送十余件，恐有厚薄之嫌忍冻不穿，出宋人笔记。四句前联两桩奇闻——一果断一明察，后联两则轶事——一严正一体恤。韵脚离、姬押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
