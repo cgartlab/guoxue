@@ -18871,5 +18871,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1348-liu-gong-dian-hu-zhuang-zi-tu-gui',
+        num: '1348',
+        title: '龙文鞭影 · 卷一四支 · 刘公殿虎，庄子涂龟',
+        subtitle: '龙文鞭影课堂 · 第四十一课 · 四支第二十九、三十联 · 唐举善相，扁鹊名医',
+        path: 'lessons/1348-liu-gong-dian-hu-zhuang-zi-tu-gui/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第四十一课 · 《龙文鞭影》卷一「四支」第二十九、三十联逐句精讲——「刘公殿虎，庄子涂龟。唐举善相，扁鹊名医。」刘公殿虎＝北宋刘安世（字器之）为谏官，敢与皇帝争辩，帝怒则退、怒解复争，朝臣称「殿上虎」，出《宋名臣言行录》；庄子涂龟＝楚王聘庄子，庄子以神龟作比，宁生而曳尾于涂中，不愿死后留骨庙堂，出《庄子·秋水》；唐举善相＝战国相士唐举为蔡泽相面，许以「四十三年」，蔡泽后果为秦相，出《史记·范雎蔡泽列传》；扁鹊名医＝扁鹊本名秦越人，少年得奇术，望闻问切治病有神效，出《史记·扁鹊仓公列传》。四句前联写两种立身——一忠直敢谏、一淡泊辞官，后联写两种本领——一相人知命、一医病救人。韵脚龟、医押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
