@@ -18857,5 +18857,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1347-yu-hui-qie-yin-chen-ji-cheng-mi',
+        num: '1347',
+        title: '龙文鞭影 · 卷一四支 · 毓会窃饮，谌纪成糜',
+        subtitle: '龙文鞭影课堂 · 第四十课 · 四支第二十七、二十八联 · 韩康卖药，周术茹芝',
+        path: 'lessons/1347-yu-hui-qie-yin-chen-ji-cheng-mi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第四十课 · 《龙文鞭影》卷一「四支」第二十七、二十八联逐句精讲——「毓会窃饮，谌纪成糜。韩康卖药，周术茹芝。」毓会窃饮＝三国钟毓、钟会（钟繇之子）趁父昼寝偷饮药酒，毓拜而后饮、会饮而不拜，出《世说新语·言语》；谌纪成糜＝东汉陈谌（季方）、陈纪（元方）听父亲陈寔与客论议，忘了加箅，饭煮成粥，兄弟复述无遗漏，出《世说新语·夙惠》；韩康卖药＝东汉韩康字伯休，长安市卖药口不二价三十余年，被女子识破后遁入霸陵山，出《后汉书·逸民列传》；周术茹芝＝周术字元道即甪里先生，商山四皓之一，采芝而食隐居山林，出《乐府诗集·琴曲歌辞·采芝操》。四句前联写两则聪慧少年的故事，后联写两位避世高人的操守。韵脚糜、芝押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
