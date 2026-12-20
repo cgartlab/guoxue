@@ -18997,5 +18997,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1357-zhi-yan-jie-fa-jing-zhao-hua-mei',
+        num: '1357',
+        title: '龙文鞭影 · 卷一四支 · 直言解发，京兆画眉',
+        subtitle: '龙文鞭影课堂 · 第五十课 · 四支第四十七、四十八联 · 美姬工笛，老婢吹篪',
+        path: 'lessons/1357-zhi-yan-jie-fa-jing-zhao-hua-mei/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第五十课 · 《龙文鞭影》卷一「四支」第四十七、四十八联逐句精讲——「直言解发，京兆画眉。美姬工笛，老婢吹篪。」直言解发＝唐代贾直言流放南海，妻董氏束发封帛「非君手不解」，二十年后解封发已尽脱，出《新唐书·列女传》；京兆画眉＝西汉张敞任京兆尹为妻画眉，答皇帝「闺房之内，夫妇之私，有过于画眉者」，出《汉书·张敞传》；美姬工笛＝西晋石崇爱妾绿珠善吹笛，孙秀索之不得，绿珠堕楼殉主，出《晋书·石崇传》；老婢吹篪＝北魏元琛歌女朝云善吹篪，扮贫妇阵前吹篪乞讨，羌人感泣归降，出《洛阳伽蓝记》。四句前联两则夫妻故事——一忠贞一深情，后联两位奇女子——一刚烈一智勇。韵脚眉、篪押上平四支，四支韵至此完结。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
