@@ -18941,5 +18941,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1353-zhou-shi-yuan-hu-liang-xiang-yuan-chi',
+        num: '1353',
+        title: '龙文鞭影 · 卷一四支 · 周师猿鹄，梁相鹓鸱',
+        subtitle: '龙文鞭影课堂 · 第四十六课 · 四支第三十九、四十联 · 临洮大汉，琼崖小儿',
+        path: 'lessons/1353-zhou-shi-yuan-hu-liang-xiang-yuan-chi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第四十六课 · 《龙文鞭影》卷一「四支」第三十九、四十联逐句精讲——「周师猿鹄，梁相鹓鸱。临洮大汉，琼崖小儿。」周师猿鹄＝周穆王南征君子化为猿鹄、小人化为虫沙，出《抱朴子》；梁相鹓鸱＝惠子相梁，庄子以鹓雏自比、以鸱衔腐鼠相讥，出《庄子·秋水》；临洮大汉＝秦始皇时临洮出现五丈巨人，收兵器铸十二金人，出《汉书·五行志》；琼崖小儿＝宋李守忠使琼州，见杨氏九代祖如小儿、不语不食，出《洞微志》。四句前联两则奇闻——一神话一寓言，后联一巨一寿——一巨人一寿星，无奇不有。韵脚鸱、儿押上平四支。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
