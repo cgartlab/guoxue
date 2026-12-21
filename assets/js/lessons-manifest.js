@@ -19109,5 +19109,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1365-xi-hou-zhu-ma-zong-meng-yin-yu',
+        num: '1365',
+        title: '龙文鞭影 · 卷一六鱼 · 细侯竹马，宗孟银鱼',
+        subtitle: '龙文鞭影课堂 · 第五十八课 · 六鱼第七、八联 · 管宁割席，和峤专车',
+        path: 'lessons/1365-xi-hou-zhu-ma-zong-meng-yin-yu/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第五十八课 · 《龙文鞭影》卷一「六鱼」第七、八联逐句精讲——「细侯竹马，宗孟银鱼。管宁割席，和峤专车。」细侯竹马＝东汉郭伋字细侯，任并州牧有恩于民，巡察途中数百儿童骑竹马迎拜，出《后汉书·郭伋传》；宗孟银鱼＝北宋蒲宗孟任翰林学士，宋神宗特准翰林学士佩银鱼符，自蒲宗孟始，出《东都事略·蒲宗孟传》；管宁割席＝三国管宁与华歆同席读书，因华歆慕富贵、志向不同，管宁割席分坐曰「子非吾友也」，出《世说新语·德行》；和峤专车＝西晋和峤任中书令，按制与中书监荀勖同车入朝，因鄙其为人而独自专车，出《晋书·和峤传》。四句前联两桩美事——一得民心一蒙帝恩，后联两桩傲事——一绝友一傲僚。韵脚鱼、车押上平六鱼，六鱼韵继续。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
