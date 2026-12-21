@@ -19067,5 +19067,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1362-shao-di-zuo-xi-tai-zi-qian-ju',
+        num: '1362',
+        title: '龙文鞭影 · 卷一六鱼 · 少帝坐膝，太子牵裾',
+        subtitle: '龙文鞭影课堂 · 第五十五课 · 六鱼第一、二联 · 卫懿好鹤，鲁隐观鱼',
+        path: 'lessons/1362-shao-di-zuo-xi-tai-zi-qian-ju/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第五十五课 · 《龙文鞭影》卷一「六鱼」第一、二联逐句精讲——「少帝坐膝，太子牵裾。卫懿好鹤，鲁隐观鱼。」少帝坐膝＝晋明帝幼时坐元帝膝上，答「举头见日不见长安」，出《世说新语·夙惠》；太子牵裾＝西晋愍怀太子五岁时宫中失火，牵武帝衣裾引他入暗处以备非常，出《晋书·愍怀太子传》；卫懿好鹤＝卫懿公爱鹤使鹤乘大夫之车，狄人伐卫时将士不肯出战，卫败懿公被杀，出《左传·闵公二年》；鲁隐观鱼＝鲁隐公将去棠地观鱼，臧僖伯以「非礼」劝谏而隐公不听，出《左传·隐公五年》。四句前联两桩聪慧——一机敏一沉着，后联两桩昏聩——一玩物一游观。韵脚裾、鱼押上平六鱼，六鱼开篇。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
