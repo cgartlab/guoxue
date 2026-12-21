@@ -19081,5 +19081,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1363-cai-lun-zao-zhi-liu-xiang-jiao-shu',
+        num: '1363',
+        title: '龙文鞭影 · 卷一六鱼 · 蔡伦造纸，刘向校书',
+        subtitle: '龙文鞭影课堂 · 第五十六课 · 六鱼第三、四联 · 朱云折槛，禽息击车',
+        path: 'lessons/1363-cai-lun-zao-zhi-liu-xiang-jiao-shu/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第五十六课 · 《龙文鞭影》卷一「六鱼」第三、四联逐句精讲——「蔡伦造纸，刘向校书。朱云折槛，禽息击车。」蔡伦造纸＝东汉蔡伦字敬仲改进造纸术，以树皮麻头破布旧渔网造出轻便廉价的「蔡侯纸」，出《后汉书·蔡伦传》；刘向校书＝西汉刘向奉成帝命校定群书，写成定本并撰提要编《别录》，子刘歆继成《七略》，出《汉书·刘向传》；朱云折槛＝西汉朱云请成帝斩佞臣张禹，攀殿槛大呼致槛断，成帝命勿换以旌直臣，出《汉书·朱云传》；禽息击车＝春秋秦大夫禽息荐百里奚于秦穆公，穆公不用，禽息以头击车死谏，穆公感悟而用百里奚，出《韩诗外传》。四句前联两桩文治——一造载体一理典籍皆在传承，后联两桩忠直——一折槛一击车皆在进谏。韵脚书、车押上平六鱼，六鱼韵继续。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
