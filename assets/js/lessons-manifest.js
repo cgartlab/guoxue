@@ -19039,5 +19039,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1360-shi-zhi-yuan-zhi-bai-yue-dang-gui',
+        num: '1360',
+        title: '龙文鞭影 · 卷一五微 · 仕治远志，伯约当归',
+        subtitle: '龙文鞭影课堂 · 第五十三课 · 五微第五、六联 · 商安鹑服，章泣牛衣',
+        path: 'lessons/1360-shi-zhi-yuan-zhi-bai-yue-dang-gui/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第五十三课 · 《龙文鞭影》卷一「五微」第五、六联逐句精讲——「仕治远志，伯约当归。商安鹑服，章泣牛衣。」仕治远志＝东晋郝隆字仕治，借药名远志（根入药、苗叫小草）一语双关，讥谢安隐居时志高、出仕后志消，出《世说新语·排调》；伯约当归＝三国姜维字伯约，母寄当归催归，维报「良田百顷，不在一亩；但有远志，不在当归」，明报国之志，出《三国志·蜀书·姜维传》；商安鹑服＝孔子弟子卜商字子夏，家贫衣破如鹑尾百结而安心守道，出《荀子·大略》；章泣牛衣＝西汉王章字仲卿，贫病无被卧牛衣中与妻泣别，妻怒斥激励，后官至京兆尹，出《汉书·王章传》。四句前联两位借药明志——一讥一表皆关出处，后联两位处贫——一安一激皆守本心。韵脚归、衣押上平五微，五微韵继续。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
