@@ -19053,5 +19053,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1361-cai-chen-shan-xue-wang-ge-jiao-ji',
+        num: '1361',
+        title: '龙文鞭影 · 卷一五微 · 蔡陈善谑，王葛交讥',
+        subtitle: '龙文鞭影课堂 · 第五十四课 · 五微第七、八联 · 陶公运甓，孟母断机',
+        path: 'lessons/1361-cai-chen-shan-xue-wang-ge-jiao-ji/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第五十四课 · 《龙文鞭影》卷一「五微」第七、八联逐句精讲——「蔡陈善谑，王葛交讥。陶公运甓，孟母断机。」蔡陈善谑＝北宋蔡襄与陈亚善诗好戏谑，以姓名拆字相嘲「陈亚有心便是恶，蔡襄无口便成衰」，闻者绝倒，出《齐东野语》；王葛交讥＝晋丞相王导与诸葛恢争姓族先后，王导「何不言葛王而言王葛」，诸葛恢以「驴马」之喻反讥，出《世说新语·排调》；陶公运甓＝东晋陶侃任广州刺史，朝运百甓于斋外、暮运于斋内，励志勤苦以防优逸废事，出《晋书·陶侃传》；孟母断机＝孟子少时厌学归家，孟母以刀断织喻「子之废学，若我断斯织」，孟子惧而旦夕勤学，遂成亚圣，出《列女传》。四句前联两桩雅谑——一拆字一争姓皆见机锋，后联两桩勤勉——一自励一教子皆在励志。韵脚讥、机押上平五微，五微韵收束。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
