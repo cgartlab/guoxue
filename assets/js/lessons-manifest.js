@@ -19207,5 +19207,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1372-jun-mo-long-pian-wang-su-lao-nu',
+        num: '1372',
+        title: '龙文鞭影 · 卷一七虞 · 君谟龙片，王肃酪奴',
+        subtitle: '龙文鞭影课堂 · 第六十五课 · 七虞第五、六联 · 蔡衡辨凤，义府题乌',
+        path: 'lessons/1372-jun-mo-long-pian-wang-su-lao-nu/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第六十五课 · 《龙文鞭影》卷一「七虞」第五、六联逐句精讲——「君谟龙片，王肃酪奴。蔡衡辨凤，义府题乌。」君谟龙片＝北宋蔡襄，字君谟，任福建转运使，创制小龙团茶，二十余饼重一斤、值金二两，为茶中极品；王肃酪奴＝北魏王肃初不食羊肉酪浆，后好茶，谓「羊比齐鲁大邦，鱼比邾莒小国，惟茗不中，与酪作奴」，人称茶为「酪奴」，出《洛阳伽蓝记》；蔡衡辨凤＝东汉太史令蔡衡辨华阴所集五色多青之鸟乃鸾非凤，出《后汉书》注引《三辅决录》；义府题乌＝唐李义府以「乌」题诗「日里扬朝彩，琴中伴夜啼。上林多少树，不借一枝栖」，太宗嘉之，出《唐诗纪事》《新唐书》。四句前联两桩茶事——一贵一贱，后联两桩鸟事——一辨一题。韵脚奴、乌押上平七虞。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
