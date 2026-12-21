@@ -19179,5 +19179,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1370-xi-shan-jing-wei-dong-hai-ma-gu',
+        num: '1370',
+        title: '龙文鞭影 · 卷一七虞 · 西山精卫，东海麻姑',
+        subtitle: '龙文鞭影课堂 · 第六十三课 · 七虞第一、二联 · 楚英信佛，秦政坑儒',
+        path: 'lessons/1370-xi-shan-jing-wei-dong-hai-ma-gu/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第六十三课 · 《龙文鞭影》卷一「七虞」第一、二联逐句精讲——「西山精卫，东海麻姑。楚英信佛，秦政坑儒。」西山精卫＝炎帝之女女娃游东海溺亡，化为精卫鸟，常衔西山木石以填东海，出《山海经·北山经》；东海麻姑＝仙女麻姑见东海三为桑田，沧海桑田之典，出葛洪《神仙传·麻姑传》；楚英信佛＝东汉楚王刘英，汉明帝异母弟，好黄老、信佛教，为中国早期佛教传播代表人物，出《后汉书·楚王英传》；秦政坑儒＝秦始皇嬴政为统一思想焚书，又在咸阳坑杀方士儒生四百六十余人，出《史记·秦始皇本纪》。四句前联两桩神话——一填海一桑田，后联两桩信仰——一信佛一坑儒。韵脚姑、儒押上平七虞，七虞卷开篇。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
