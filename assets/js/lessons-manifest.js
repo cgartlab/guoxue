@@ -19165,5 +19165,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1369-cang-jie-zao-zi-yu-qing-zhu-shu',
+        num: '1369',
+        title: '龙文鞭影 · 卷一六鱼 · 仓颉造字，虞卿著书',
+        subtitle: '龙文鞭影课堂 · 第六十二课 · 六鱼第十五、十六联 · 班姬辞辇，冯诞同舆',
+        path: 'lessons/1369-cang-jie-zao-zi-yu-qing-zhu-shu/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第六十二课 · 《龙文鞭影》卷一「六鱼」第十五、十六联逐句精讲——「仓颉造字，虞卿著书。班姬辞辇，冯诞同舆。」仓颉造字＝黄帝史官仓颉观鸟兽足迹创制文字，神农结绳记事已不够用，出《说文解字序》；虞卿著书＝战国虞卿两见赵孝成王，一赐黄金百镒、一拜上卿，著书八篇世称《虞氏春秋》，出《史记·平原君虞卿列传》；班姬辞辇＝汉成帝欲与班婕妤同辇，班婕妤以「圣贤之君身边皆名臣，亡国之君身边才嫔妃」辞之，出《汉书·外戚传》；冯诞同舆＝北魏冯诞与孝文帝同岁、幼时陪读，又娶帝妹乐安公主，孝文帝常与他同舆而载、同案而食、同席坐卧，出《魏书·外戚传》。四句前联两桩文事——一造字一著书，后联两桩车事——一辞辇一同舆。韵脚书、舆押上平六鱼，六鱼卷至此收官。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
