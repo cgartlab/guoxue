@@ -19095,5 +19095,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1364-geng-gong-bai-jing-zheng-guo-chuan-qu',
+        num: '1364',
+        title: '龙文鞭影 · 卷一六鱼 · 耿恭拜井，郑国穿渠',
+        subtitle: '龙文鞭影课堂 · 第五十七课 · 六鱼第五、六联 · 国华取印，添丁抹书',
+        path: 'lessons/1364-geng-gong-bai-jing-zheng-guo-chuan-qu/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第五十七课 · 《龙文鞭影》卷一「六鱼」第五、六联逐句精讲——「耿恭拜井，郑国穿渠。国华取印，添丁抹书。」耿恭拜井＝东汉耿恭据守疏勒城，匈奴断水，掘地十五丈无水，耿恭对天祈祷而泉涌，匈奴以为神遂解围，出《后汉书·耿恭传》；郑国穿渠＝战国韩国派水工郑国劝秦修渠以疲秦，秦王发觉欲杀之，郑国曰「始臣为间，然渠成亦秦之利也」，渠成灌田万亩、秦以富强，出《史记·河渠书》；国华取印＝北宋曹彬字国华，周岁抓周左手持干戈、右手持俎豆，又取一印，人皆异之，后封鲁国公，出《宋史·曹彬传》；添丁抹书＝唐代卢仝为子取名添丁，作《示添丁》诗「忽来案上翻墨汁，涂抹诗书如老鸦」，出卢仝诗集。四句前联两桩伟业——一守城一兴邦皆关家国，后联两桩家事——一抓周一弄墨皆在期望。韵脚渠、书押上平六鱼，六鱼韵继续。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
