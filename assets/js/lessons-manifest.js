@@ -19123,5 +19123,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1366-wei-yang-yuan-zhan-zhai-xiang-wei-shu',
+        num: '1366',
+        title: '龙文鞭影 · 卷一六鱼 · 渭阳袁湛，宅相魏舒',
+        subtitle: '龙文鞭影课堂 · 第五十九课 · 六鱼第九、十联 · 永和拥卷，次道藏书',
+        path: 'lessons/1366-wei-yang-yuan-zhan-zhai-xiang-wei-shu/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第五十九课 · 《龙文鞭影》卷一「六鱼」第九、十联逐句精讲——「渭阳袁湛，宅相魏舒。永和拥卷，次道藏书。」渭阳袁湛＝东晋袁湛的外甥谢绚在座上对其无礼，袁湛责备说「汝父昔已轻舅，汝今复来加我，可谓世无渭阳情也」，渭阳为舅父代称，出《南史·袁湛传》；宅相魏舒＝西晋魏舒少时住外家，相宅者言「必出贤甥」，魏舒自负说「当为外家成此宅相」，后果官至司徒，出《晋阳秋》；永和拥卷＝北魏李谧字永和，好学不仕，说「丈夫拥书万卷，何暇南面百城」，出《魏书·逸士传》；次道藏书＝北宋宋敏求字次道，藏书丰富且校雠三五遍，士大夫争在其家附近租房借书，房租因此倍贵，出《曲洧旧闻》。四句前联两桩甥舅事——一责无礼一争争气，后联两桩书事——一拥万卷一藏善本。韵脚舒、书押上平六鱼，六鱼韵继续。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
