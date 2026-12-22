@@ -19291,5 +19291,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1378-wei-shu-qi-zi-lu-zhi-kai-mo',
+        num: '1378',
+        title: '龙文鞭影 · 卷一七虞 · 韦述杞梓，卢植楷模',
+        subtitle: '龙文鞭影课堂 · 第七十一课 · 七虞第十七、十八联 · 士衡黄耳，子寿飞奴',
+        path: 'lessons/1378-wei-shu-qi-zi-lu-zhi-kai-mo/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第七十一课 · 《龙文鞭影》卷一「七虞」第十七、十八联逐句精讲——「韦述杞梓，卢植楷模。士衡黄耳，子寿飞奴。」韦述杞梓＝唐代韦述任史官，韦氏兄弟五人皆历官，名相张说赞「韦家兄弟，人之杞梓」，杞、梓皆良木，喻兄弟才俊，出《旧唐书·韦述传》；卢植楷模＝东汉卢植刚毅有大节、学为儒宗，曹操过涿郡祭其墓，称「士之楷模，国之桢干」，出《后汉书·卢植传》；士衡黄耳＝西晋陆机（字士衡）有犬名黄耳，能从洛阳往返吴中为主人传递家书，出《晋书·陆机传》；子寿飞奴＝唐代张九龄（字子寿）养鸽传书，为鸽取名「飞奴」，出《开元天宝遗事》。四句前联一才俊一师表，后联一犬一鸽皆传书雅趣。韵脚模、奴押上平七虞。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
