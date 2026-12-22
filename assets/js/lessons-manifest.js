@@ -19375,5 +19375,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1384-zi-jin-mu-shi-xian-weng-zhu-ji',
+        num: '1384',
+        title: '龙文鞭影 · 卷二八齐 · 子晋牧豕，仙翁祝鸡',
+        subtitle: '龙文鞭影课堂 · 第七十七课 · 八齐第一、二联 · 八齐开篇',
+        path: 'lessons/1384-zi-jin-mu-shi-xian-weng-zhu-ji/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第七十七课 · 《龙文鞭影》卷二「八齐」第一、二联逐句精讲——「子晋牧豕，仙翁祝鸡。武王归马，裴度还犀。」子晋牧豕＝汉商丘子晋（一作商丘子胥）牧猪吹竽，七十不娶、不老，食白术菖蒲根饮水，前后几代见过他者合计三百余年，出《列仙传》；仙翁祝鸡＝祝鸡翁洛阳人，尸乡北山下养鸡百余年、千余只，鸡皆有名字，呼名即至，出《列仙传》；武王归马＝周武王灭商后归马华山之阳、放牛桃林之野，偃武修文，示天下不复用兵，出《史记·周本纪》；裴度还犀＝唐裴度于香山寺拾得妇人遗失的玉带犀带，守候归还、不受酬谢，相士称其积阴德，后果位至宰相，出《唐摭言》。四句前联两位仙家——一牧豕一祝鸡，后联一王一相——一归马一还犀。韵脚鸡、犀押上平八齐，卷二八齐开篇。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
