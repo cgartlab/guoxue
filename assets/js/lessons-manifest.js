@@ -19389,5 +19389,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1385-chong-er-ba-jin-xiao-bai-xing-qi',
+        num: '1385',
+        title: '龙文鞭影 · 卷二八齐 · 重耳霸晋，小白兴齐',
+        subtitle: '龙文鞭影课堂 · 第七十八课 · 八齐第三、四联',
+        path: 'lessons/1385-chong-er-ba-jin-xiao-bai-xing-qi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第七十八课 · 《龙文鞭影》卷二「八齐」第三、四联逐句精讲——「重耳霸晋，小白兴齐。景公禳彗，窦俨占奎。」重耳霸晋＝晋文公姬重耳因骊姬之乱流亡十九年，六十二岁得秦穆公之助返国即位，尊周王、败楚军，一战而霸，出《史记·晋世家》；小白兴齐＝齐桓公姜小白任用管仲为相，通鱼盐之利、尊王攘夷，九合诸侯、一匡天下，为春秋首霸，出《史记·齐太公世家》；景公禳彗＝齐景公时彗星见，欲祈禳消灾，晏子谏以「君无秽德，又何禳焉」，不如修德爱民，出《史记·齐太公世家》《晏子春秋》；窦俨占奎＝北宋窦俨（窦燕山次子）善星占，预言丁卯年五星聚奎、天下太平，后果验，出《宋史·窦俨传》。四句前联两位霸主，后联一君一臣。韵脚齐、奎押上平八齐。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
