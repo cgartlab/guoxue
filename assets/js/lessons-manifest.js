@@ -19319,5 +19319,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1380-xie-ming-hu-die-zheng-hao-zhe-gu',
+        num: '1380',
+        title: '龙文鞭影 · 卷一七虞 · 谢名蝴蝶，郑号鹧鸪',
+        subtitle: '龙文鞭影课堂 · 第七十三课 · 七虞第二十一、二十二联 · 戴和书简，郑侠呈图',
+        path: 'lessons/1380-xie-ming-hu-die-zheng-hao-zhe-gu/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第七十三课 · 《龙文鞭影》卷一「七虞」第二十一、二十二联逐句精讲——「谢名蝴蝶，郑号鹧鸪。戴和书简，郑侠呈图。」谢名蝴蝶＝宋代谢逸（字无逸）屡试不第，以诗自娱，作蝴蝶诗三百首，时人称「谢蝴蝶」，出《宋史·谢逸传》《冷斋夜话》；郑号鹧鸪＝唐代郑谷（字守愚）七岁能诗，作《鹧鸪》诗传诵一时，人称「郑鹧鸪」，出《唐诗纪事》；戴和书简＝汉代戴和每交得挚友，必焚香告于先祖，将友人姓名书于竹简，以示敬重，出《龙文鞭影》吕注；郑侠呈图＝宋代进士郑侠见旱灾饥民流离，请画工绘《流民图》呈宋神宗，帝览之动容、下诏责己，三日后果雨，出《宋史·郑侠传》。前联两位诗人以咏物诗句得雅号，后联一记挚友、一呈民艰，见古人情谊与赤心。韵脚鸪、图押上平七虞。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
