@@ -19431,5 +19431,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1388-lie-yi-ke-hu-wen-qiao-ran-xi',
+        num: '1388',
+        title: '龙文鞭影 · 卷二八齐 · 烈裔刻虎，温峤燃犀',
+        subtitle: '龙文鞭影课堂 · 第八十一课 · 八齐第九、十联（收官）',
+        path: 'lessons/1388-lie-yi-ke-hu-wen-qiao-ran-xi/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第八十一课 · 《龙文鞭影》卷二「八齐」第九、十联（收官联）逐句精讲——「烈裔刻虎，温峤燃犀。梁公训雀，茅容割鸡。」烈裔刻虎＝秦代画工烈裔刻玉为虎而不点睛，点睛则虎飞去，次年南郡献独眼白虎即玉虎，去目睛乃不能去，出《拾遗记》；温峤燃犀＝东晋温峤都督江州军事，过牛渚矶，燃犀牛角照水，见奇形怪状、赤衣乘马者，须臾水族覆灭，出《晋书·温峤传》《异闻集》（峤读 jiào）；梁公训雀＝唐狄仁杰封梁国公，居母丧有白雀（一作白鹊）驯扰之祥，出《新唐书·狄仁杰传》；茅容割鸡＝东汉茅容耕于野、避雨独危坐，郭林宗异而留宿，容杀鸡奉母、自以草蔬待客，林宗叹其贤而劝学，出《后汉书·郭太传》。前联神异、后联孝德，为八齐收官。韵脚犀、鸡押上平八齐。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
