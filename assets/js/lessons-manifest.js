@@ -19403,5 +19403,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1386-zhuo-jing-feng-hu-xi-ba-shi-ni',
+        num: '1386',
+        title: '龙文鞭影 · 卷二八齐 · 卓敬冯虎，西巴释麑',
+        subtitle: '龙文鞭影课堂 · 第七十九课 · 八齐第五、六联',
+        path: 'lessons/1386-zhuo-jing-feng-hu-xi-ba-shi-ni/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第七十九课 · 《龙文鞭影》卷二「八齐」第五、六联逐句精讲——「卓敬冯虎，西巴释麑。信陵捕鹞，祖逖闻鸡。」卓敬冯虎＝明代卓敬十五岁山中读书，夜归遇暴雨山洪，借隐士「逍遥翁」的牛骑归，到家牛化为黑虎而去，出《涌幢小品》，冯通「凭」读 píng；西巴释麑＝战国秦西巴奉孟孙之命送小鹿，怜母鹿哀鸣而放生，孟孙感其仁而任为太子师，出《韩非子·说林》；信陵捕鹞＝战国信陵君魏无忌因斑鸠被鹞鹰捕食而自责，捕三百余鹞、按剑辨罪，独杀真凶而释其余，出《列士传》《史记·魏公子列传》；祖逖闻鸡＝东晋祖逖与刘琨共寝，中夜闻鸡鸣即起舞励志，后渡江击楫誓复中原，出《晋书·祖逖传》。四句皆含禽兽，前联一孝一仁，后联一仁一志。韵脚麑、鸡押上平八齐。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
