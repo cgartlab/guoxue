@@ -19361,5 +19361,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1383-zheng-jia-shi-bi-xi-shi-wen-nu',
+        num: '1383',
+        title: '龙文鞭影 · 卷一七虞 · 郑家诗婢，郗氏文奴',
+        subtitle: '龙文鞭影课堂 · 第七十六课 · 七虞第二十七联（收官）',
+        path: 'lessons/1383-zheng-jia-shi-bi-xi-shi-wen-nu/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第七十六课 · 《龙文鞭影》卷一「七虞」第二十七联（收官联）逐句精讲——「郑家诗婢，郗氏文奴。」郑家诗婢＝《世说新语·文学》载东汉经学大师郑玄家奴婢皆读书，一婢执事不谨被罚跪泥中，另一婢经过以《诗经》「胡为乎泥中」相问，跪者以「薄言往愬，逢彼之怒」作答，问答皆出《诗经》，故称「诗婢」；郗氏文奴＝《世说新语·品藻》载东晋郗愔家有一奴仆精于文章、颇有识见，王羲之尝向刘惔称道之。两则皆写门第书香、奴仆亦通文墨，为本卷「七虞」一韵的收官之联。韵脚「奴」押上平七虞。配套十道互动测验，并附七虞全韵回顾。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
