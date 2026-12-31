@@ -20509,5 +20509,19 @@ window.GUOXUE_LESSONS = [
         subject: 'longwenbianying',
         tier: 'core',
         featured: false
+    },
+    {
+        id: '1465-yu-cheng-yu-shun-yue-xiang-yin-gao',
+        num: '1465',
+        title: '龙文鞭影 · 卷三四豪 · 禹承虞舜，说相殷高',
+        subtitle: '龙文鞭影课堂 · 第一百五十八课 · 四豪第一、二联',
+        path: 'lessons/1465-yu-cheng-yu-shun-yue-xiang-yin-gao/index.html',
+        grade: '小学中高年级',
+        description: '龙文鞭影课堂第一百五十八课 · 《龙文鞭影》卷三「四豪」第一、二联逐句精讲——「禹承虞舜，说相殷高。韩侯敝袴，张禄绨袍。」禹承虞舜＝大禹治水十三年、三过家门不入，舜禅位于禹，禹开夏后氏之基，出《史记·夏本纪》；「舜」不入韵；说相殷高＝傅说（读 fù yuè）在傅岩版筑为役，殷高宗武丁梦得圣人，访求得之，举以为相，殷国大治，出《史记·殷本纪》；「高」押下平四豪；韩侯敝袴＝韩昭侯藏破裤不轻赐人，「明主爱一嚬一笑」，留待有功者赏，出《韩非子·内储说上》；「袴」读 kù，不入韵；张禄绨袍＝范雎（读 fàn jū）逃秦改名张禄为相，须贾使秦，范雎敝衣往见，须贾怜寒赠以绨袍；后范雎念一袍之情不加害，出《史记·范雎蔡泽列传》；「袍」押下平四豪。前联一让一求（舜禅让／武丁举贤），后联一惜一赠（敝袴惜赏／绨袍念旧）。高、袍押下平四豪，舜、袴不入韵。配套十道互动测验。',
+        status: 'ready',
+        duration: '约 18 分钟',
+        subject: 'longwenbianying',
+        tier: 'core',
+        featured: false
     }
 ];
